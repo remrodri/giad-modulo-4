@@ -1,0 +1,113 @@
+{
+  "version": "1.1.0",
+  "diagrams": [
+    {
+      "ordinal": 0,
+      "scrollPosition": {
+        "x": 535,
+        "y": 0
+      },
+      "nodes": [
+        {
+          "location": {
+            "x": 532,
+            "y": 305
+          },
+          "nodeIndex": "fact_ordenes_silver",
+          "nodeLineageTag": "3799b17f-b264-5f75-b461-348673c2a499",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 650,
+            "y": 14
+          },
+          "nodeIndex": "produccion_dia_activo",
+          "nodeLineageTag": "83dc03d7-52d4-5bfe-8a69-becee212335b",
+          "size": {
+            "height": 224,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1136,
+            "y": 50
+          },
+          "nodeIndex": "telemetria",
+          "nodeLineageTag": "0724c1c2-eca5-5407-897b-5f2cef5e4e7e",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 843,
+            "y": 317
+          },
+          "nodeIndex": "dim_activo",
+          "nodeLineageTag": "60e43869-67d8-4bee-ae7a-cb4a76ac6281",
+          "size": {
+            "height": 176,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1420,
+            "y": 86
+          },
+          "nodeIndex": "dim_turno",
+          "nodeLineageTag": "33815321-4e42-4c71-b0f9-1cbdcee2ec74",
+          "size": {
+            "height": 128,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1585,
+            "y": 401
+          },
+          "nodeIndex": "dim_fecha",
+          "nodeLineageTag": "300d3e27-c68f-44d6-b64b-45cae387100e",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1236,
+            "y": 355
+          },
+          "nodeIndex": "fact_produccion_turno",
+          "nodeLineageTag": "14941931-edca-4b8f-b4d0-92354dfe8bc4",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        }
+      ],
+      "name": "All tables",
+      "zoomValue": 100,
+      "pinKeyFieldsToTop": false,
+      "showExtraHeaderInfo": false,
+      "hideKeyFieldsWhenCollapsed": false,
+      "tablesLocked": false
+    }
+  ],
+  "selectedDiagram": "All tables",
+  "defaultDiagram": "All tables"
+}

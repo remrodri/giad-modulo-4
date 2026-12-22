@@ -1,0 +1,66 @@
+table andinalog_warehouse_costs_silver
+	lineageTag: 1e453ab1-749d-4317-b476-3f84d050b43f
+
+	column centro_distribucion
+		dataType: string
+		lineageTag: 54e5634a-1d00-4cfd-ad5c-5e5e843d158d
+		summarizeBy: none
+		sourceColumn: centro_distribucion
+
+		annotation SummarizationSetBy = Automatic
+
+	column rotacion_stock_dias
+		dataType: double
+		lineageTag: 8e46b480-a6ed-4bf3-ba92-012c2d30401a
+		summarizeBy: sum
+		sourceColumn: rotacion_stock_dias
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column perdida_mermas_bob
+		dataType: double
+		lineageTag: eb62817f-4fbf-404d-8f9c-1ed7709abeef
+		summarizeBy: sum
+		sourceColumn: perdida_mermas_bob
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column periodo_mes
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: bd7be029-85a7-4db6-83e4-5ab9891ad07e
+		summarizeBy: none
+		sourceColumn: periodo_mes
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column costo_almacenamiento_mensual_bob
+		dataType: double
+		lineageTag: 58062e0a-66a5-44cd-ab95-58cb6aa34e11
+		summarizeBy: sum
+		sourceColumn: costo_almacenamiento_mensual_bob
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition andinalog_warehouse_costs_silver = m
+		mode: import
+		source =
+				let
+				    Origen = Csv.Document(File.Contents(RutaSilver & "andinalog_warehouse_costs_silver.csv"),[Delimiter=",", Columns=5, Encoding=1252, QuoteStyle=QuoteStyle.None]),
+				    #"Usar la primera fila como encabezado" = Table.PromoteHeaders(Origen, [PromoteAllScalars=true]),
+				    #"Cambiar tipo" = Table.TransformColumnTypes(#"Usar la primera fila como encabezado",{{"centro_distribucion", type text}, {"rotacion_stock_dias", type number}, {"perdida_mermas_bob", type number}, {"periodo_mes", type date}, {"costo_almacenamiento_mensual_bob", type number}})
+				in
+				    #"Cambiar tipo"
+
+	annotation PBI_NavigationStepName = Navegación
+
+	annotation PBI_ResultType = Table
+

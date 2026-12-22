@@ -1,0 +1,88 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "f56ab4fa653642bba654",
+  "position": {
+    "x": 30,
+    "y": 1160,
+    "z": 4,
+    "height": 250,
+    "width": 1840,
+    "tabOrder": 4
+  },
+  "visual": {
+    "visualType": "pivotTable",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_iot_telemetry_silver"
+                    }
+                  },
+                  "Property": "Control diferencia lecturas global"
+                }
+              },
+              "queryRef": "andinalog_iot_telemetry_silver.Control diferencia lecturas global",
+              "nativeQueryRef": "Control diferencia lecturas global"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_iot_telemetry_silver"
+                    }
+                  },
+                  "Property": "Control lecturas invalidas global"
+                }
+              },
+              "queryRef": "andinalog_iot_telemetry_silver.Control lecturas invalidas global",
+              "nativeQueryRef": "Control lecturas invalidas global"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_inventory_tracking_silver"
+                    }
+                  },
+                  "Property": "Control balance inventario"
+                }
+              },
+              "queryRef": "andinalog_inventory_tracking_silver.Control balance inventario",
+              "nativeQueryRef": "Control balance inventario"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Controles de integridad del modelo'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

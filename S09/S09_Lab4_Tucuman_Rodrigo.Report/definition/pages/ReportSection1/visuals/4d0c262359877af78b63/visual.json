@@ -1,0 +1,65 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "4d0c262359877af78b63",
+  "position": {
+    "x": 225.55555555555554,
+    "y": 414.44444444444446,
+    "z": 4,
+    "height": 305.55555555555554,
+    "width": 281.11111111111109,
+    "tabOrder": 4
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "perfiles_activos_kmeans_v1"
+                    }
+                  },
+                  "Property": "id_activo"
+                }
+              },
+              "queryRef": "perfiles_activos_kmeans_v1.id_activo",
+              "nativeQueryRef": "id_activo"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "perfiles_activos_kmeans_v1"
+                    }
+                  },
+                  "Property": "perfil_id"
+                }
+              },
+              "queryRef": "perfiles_activos_kmeans_v1.perfil_id",
+              "nativeQueryRef": "perfil_id"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "perfiles_activos_kmeans_v1"
+                    }
+                  },
+                  "Property": "perfil"
+                }
+              },
+              "queryRef": "perfiles_activos_kmeans_v1.perfil",
+              "nativeQueryRef": "perfil"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

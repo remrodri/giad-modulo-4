@@ -1,0 +1,65 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "a1c01a00000000000001",
+  "position": {
+    "x": 20,
+    "y": 20,
+    "z": 0,
+    "height": 500,
+    "width": 800,
+    "tabOrder": 0
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_activo"
+                    }
+                  },
+                  "Property": "id_activo"
+                }
+              },
+              "queryRef": "dim_activo.id_activo",
+              "nativeQueryRef": "id_activo"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_activo"
+                    }
+                  },
+                  "Property": "Es Critico"
+                }
+              },
+              "queryRef": "dim_activo.Es Critico",
+              "nativeQueryRef": "Es Critico"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_produccion_turno"
+                    }
+                  },
+                  "Property": "Toneladas"
+                }
+              },
+              "queryRef": "fact_produccion_turno.Toneladas",
+              "nativeQueryRef": "Toneladas"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

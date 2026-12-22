@@ -1,0 +1,152 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "07a3b2026c21d7e90001",
+  "position": {
+    "x": 178.67507886435331,
+    "y": 130.22082018927446,
+    "z": 0,
+    "height": 230.15772870662462,
+    "width": 962.01892744479494,
+    "tabOrder": 0
+  },
+  "visual": {
+    "visualType": "pivotTable",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_iot_telemetry_silver"
+                    }
+                  },
+                  "Property": "% Viajes con Desviacion"
+                }
+              },
+              "queryRef": "andinalog_iot_telemetry_silver.% Viajes con Desviacion",
+              "nativeQueryRef": "% de viajes con desviación térmica",
+              "displayName": "% de viajes con desviación térmica"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_inventory_tracking_silver"
+                    }
+                  },
+                  "Property": "Merma %"
+                }
+              },
+              "queryRef": "andinalog_inventory_tracking_silver.Merma %",
+              "nativeQueryRef": "Merma sobre la cantidad ingresada",
+              "displayName": "Merma sobre la cantidad ingresada"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_inventory_tracking_silver"
+                    }
+                  },
+                  "Property": "% Lotes Salidos Vencidos"
+                }
+              },
+              "queryRef": "andinalog_inventory_tracking_silver.% Lotes Salidos Vencidos",
+              "nativeQueryRef": "% de lotes despachados vencidos",
+              "displayName": "% de lotes despachados vencidos"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Resultados generales del periodo analizado'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "dropShadow": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "shadowBlur": {
+              "expr": {
+                "Literal": {
+                  "Value": "10D"
+                }
+              }
+            },
+            "shadowDistance": {
+              "expr": {
+                "Literal": {
+                  "Value": "10D"
+                }
+              }
+            },
+            "angle": {
+              "expr": {
+                "Literal": {
+                  "Value": "45D"
+                }
+              }
+            },
+            "shadowSpread": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Resultados generales y datos utilizados para comprobar los cálculos'"
+                }
+              }
+            },
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

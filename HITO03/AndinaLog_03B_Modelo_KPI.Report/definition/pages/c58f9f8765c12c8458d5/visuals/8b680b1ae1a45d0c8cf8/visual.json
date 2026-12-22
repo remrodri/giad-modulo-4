@@ -1,0 +1,74 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "8b680b1ae1a45d0c8cf8",
+  "position": {
+    "x": 43.911671924290225,
+    "y": 399.74763406940065,
+    "z": 0,
+    "height": 280.12618296529968,
+    "width": 299.81072555205049,
+    "tabOrder": 0
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_wms_orders_silver"
+                    }
+                  },
+                  "Property": "OTIF (%)"
+                }
+              },
+              "queryRef": "andinalog_wms_orders_silver.OTIF (%)",
+              "nativeQueryRef": "OTIF (%)"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "andinalog_wms_orders_silver"
+                  }
+                },
+                "Property": "OTIF (%)"
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": true
+      }
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "07a16a9753cef0c12cef",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "andinalog_wms_orders_silver"
+              }
+            },
+            "Property": "OTIF (%)"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}

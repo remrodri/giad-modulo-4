@@ -1,0 +1,26 @@
+table '% Beneficio'
+	lineageTag: 8f4720c2-aa11-43f6-ab84-65f25697771c
+
+	measure '% Beneficio Value' = SELECTEDVALUE('% Beneficio'[% Beneficio], 100)
+		formatString: 0
+		lineageTag: 227a9182-703e-4ec8-9820-a9a26feee9b3
+
+	column '% Beneficio'
+		formatString: 0
+		lineageTag: 3589f946-d23d-43ed-9488-f8a236befcfd
+		summarizeBy: none
+		sourceColumn: [Value]
+
+		extendedProperty ParameterMetadata =
+				{
+				  "version": 0
+				}
+
+		annotation SummarizationSetBy = User
+
+	partition '% Beneficio' = calculated
+		mode: import
+		source = GENERATESERIES(50, 100, 5)
+
+	annotation PBI_Id = e65dd4cafb9e4391830abd7eb6b62970
+

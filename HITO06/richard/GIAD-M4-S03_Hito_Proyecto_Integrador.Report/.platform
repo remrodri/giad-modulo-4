@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "GIAD-M4-S03_Hito_Proyecto_Integrador"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "4841b9fd-b1a5-4a38-babe-6952d4de8533"
+  }
+}

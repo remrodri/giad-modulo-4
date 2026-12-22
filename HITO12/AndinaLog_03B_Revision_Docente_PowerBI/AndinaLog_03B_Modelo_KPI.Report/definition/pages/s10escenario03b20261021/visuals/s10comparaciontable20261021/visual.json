@@ -1,0 +1,122 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "s10comparaciontable20261021",
+  "position": {
+    "x": 250,
+    "y": 640,
+    "z": 4000,
+    "height": 280,
+    "width": 1420,
+    "tabOrder": 5000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_iot_telemetry_silver"
+                    }
+                  },
+                  "Property": "Precision Regla Variacion 0.5"
+                }
+              },
+              "queryRef": "andinalog_iot_telemetry_silver.Precision Regla Variacion 0.5",
+              "nativeQueryRef": "Precisión variación >0,5 °C"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_iot_telemetry_silver"
+                    }
+                  },
+                  "Property": "Cobertura Regla Variacion 0.5"
+                }
+              },
+              "queryRef": "andinalog_iot_telemetry_silver.Cobertura Regla Variacion 0.5",
+              "nativeQueryRef": "Cobertura variación >0,5 °C"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_iot_telemetry_silver"
+                    }
+                  },
+                  "Property": "Precision Regla Desviacion Actual"
+                }
+              },
+              "queryRef": "andinalog_iot_telemetry_silver.Precision Regla Desviacion Actual",
+              "nativeQueryRef": "Precisión desviación actual"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_iot_telemetry_silver"
+                    }
+                  },
+                  "Property": "Cobertura Regla Desviacion Actual"
+                }
+              },
+              "queryRef": "andinalog_iot_telemetry_silver.Cobertura Regla Desviacion Actual",
+              "nativeQueryRef": "Cobertura desviación actual"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_iot_telemetry_silver"
+                    }
+                  },
+                  "Property": "Precision Regla Combinada"
+                }
+              },
+              "queryRef": "andinalog_iot_telemetry_silver.Precision Regla Combinada",
+              "nativeQueryRef": "Precisión combinada"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_iot_telemetry_silver"
+                    }
+                  },
+                  "Property": "Cobertura Regla Combinada"
+                }
+              },
+              "queryRef": "andinalog_iot_telemetry_silver.Cobertura Regla Combinada",
+              "nativeQueryRef": "Cobertura combinada"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "general": [
+        {
+          "properties": {
+            "altText": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Comparación de precisión y cobertura de las tres reglas térmicas.'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

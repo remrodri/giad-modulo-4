@@ -1,0 +1,56 @@
+/// Tabla de autorizacion desconectada para RLS dinamico. Correos ficticios del dominio .example.
+table usuarios_rls
+	lineageTag: d08b7a25-6052-4854-8e86-ab54d5bf150f
+
+	column correo
+		dataType: string
+		lineageTag: e37215a4-c22c-452a-a132-1e69b15027c4
+		summarizeBy: none
+		sourceColumn: correo
+
+		annotation SummarizationSetBy = Automatic
+
+	column rol
+		dataType: string
+		lineageTag: 7e5cf540-751e-41ba-872a-f49b482debdc
+		summarizeBy: none
+		sourceColumn: rol
+
+		annotation SummarizationSetBy = Automatic
+
+	column valor_autorizado
+		dataType: string
+		lineageTag: 17d06536-a425-4d51-897d-0d008fe18652
+		summarizeBy: none
+		sourceColumn: valor_autorizado
+
+		annotation SummarizationSetBy = Automatic
+
+	partition usuarios_rls = m
+		mode: import
+		source =
+				let
+				    Origen = Table.FromRows(
+				        Json.Document(
+				            Binary.Decompress(
+				                Binary.FromText(
+				                    "ldCxCsIwEMbxVwmZi88gdHARFO0WOnxNj1pJc+HSgPTpTaM4uWQLd/z+BzFGTyTk7Ywj/Dh7OJ4O9MISHOlGn77L/Ox45Kj7xmjL9oEBy/Df3CgG9hGDIzWSsuRX4Txvf6xUHAK2qsAZ6oqtYJYkXIUvuyg2wq+wkuqO33el2sw+kWSF6gK7KHaFzM+6v+sK0X3/Bg==",
+				                    BinaryEncoding.Base64
+				                ),
+				                Compression.Deflate
+				            )
+				        ),
+				        let
+				            _t = ((type nullable text) meta [Serialized.Text = true])
+				        in
+				            type table [correo = _t, rol = _t, valor_autorizado = _t]
+				    ),
+				    Tipos = Table.TransformColumnTypes(
+				        Origen,
+				        {{"correo", type text}, {"rol", type text}, {"valor_autorizado", type text}}
+				    )
+				in
+				    Tipos
+
+	annotation PBI_ResultType = Table
+

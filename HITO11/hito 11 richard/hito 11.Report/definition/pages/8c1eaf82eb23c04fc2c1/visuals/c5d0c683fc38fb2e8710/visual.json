@@ -1,0 +1,170 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "c5d0c683fc38fb2e8710",
+  "position": {
+    "x": 0,
+    "y": 312.5,
+    "z": 5002,
+    "height": 340,
+    "width": 790,
+    "tabOrder": 5002
+  },
+  "visual": {
+    "visualType": "clusteredBarChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_centro"
+                    }
+                  },
+                  "Property": "centro_distribucion"
+                }
+              },
+              "queryRef": "dim_centro.centro_distribucion",
+              "nativeQueryRef": "centro_distribucion",
+              "active": true
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_inventory_tracking_silver"
+                    }
+                  },
+                  "Property": "Merma %"
+                }
+              },
+              "queryRef": "andinalog_inventory_tracking_silver.Merma %",
+              "nativeQueryRef": "Merma %"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_inventory_tracking_silver"
+                    }
+                  },
+                  "Property": "% Lotes Salidos Vencidos"
+                }
+              },
+              "queryRef": "andinalog_inventory_tracking_silver.% Lotes Salidos Vencidos",
+              "nativeQueryRef": "% Lotes Salidos Vencidos"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "andinalog_inventory_tracking_silver"
+                  }
+                },
+                "Property": "Merma %"
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": true
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Merma % y Lotes Vencidos % por Centro de Distribución'"
+                }
+              }
+            },
+            "bold": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "visualTooltip": [
+        {
+          "properties": {
+            "section": {
+              "expr": {
+                "Literal": {
+                  "Value": "'65ada2b61255e18ce03d'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "01808da66af1bf6e2753",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "dim_centro"
+              }
+            },
+            "Property": "centro_distribucion"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "c8b4fcfcccfaf846d595",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "andinalog_inventory_tracking_silver"
+              }
+            },
+            "Property": "Merma %"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "e1064bd0078f9ca64033",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "andinalog_inventory_tracking_silver"
+              }
+            },
+            "Property": "% Lotes Salidos Vencidos"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}

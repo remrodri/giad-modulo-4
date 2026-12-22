@@ -1,0 +1,152 @@
+table andinalog_inventory_tracking_silver
+	lineageTag: b303e8b5-d46d-41d3-a4d3-93d7a8c0cd42
+
+	column movimiento_id
+		dataType: string
+		lineageTag: 348fa205-f7c2-447d-84fa-38512ee0739b
+		summarizeBy: none
+		sourceColumn: movimiento_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column lote_id
+		dataType: string
+		lineageTag: e868d487-deca-4624-8704-febdcd37c50a
+		summarizeBy: none
+		sourceColumn: lote_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column producto_id
+		dataType: string
+		lineageTag: 558c1aba-95de-40ed-aa11-24a9d03ce757
+		summarizeBy: none
+		sourceColumn: producto_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column centro_distribucion
+		dataType: string
+		lineageTag: ba391329-cdb6-488b-9c1a-2f1a86336e5c
+		summarizeBy: none
+		sourceColumn: centro_distribucion
+
+		annotation SummarizationSetBy = Automatic
+
+	column fecha_ingreso
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 4614bf5e-de06-4164-bbb3-e114ddc2cf16
+		summarizeBy: none
+		sourceColumn: fecha_ingreso
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column fecha_salida
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: d86efe7f-f3bc-4220-81e3-5952c543c148
+		summarizeBy: none
+		sourceColumn: fecha_salida
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column fecha_vencimiento
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: fc1858f3-7dd1-4a7b-9e7c-153587c50eb7
+		summarizeBy: none
+		sourceColumn: fecha_vencimiento
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column cantidad_ingreso
+		dataType: int64
+		formatString: 0
+		lineageTag: b197360c-959c-40f6-b16e-763dec0b0c28
+		summarizeBy: sum
+		sourceColumn: cantidad_ingreso
+
+		annotation SummarizationSetBy = Automatic
+
+	column cantidad_salida
+		dataType: int64
+		formatString: 0
+		lineageTag: 5fe12793-afb9-404e-b462-e1450fc70581
+		summarizeBy: sum
+		sourceColumn: cantidad_salida
+
+		annotation SummarizationSetBy = Automatic
+
+	column cantidad_merma
+		dataType: int64
+		formatString: 0
+		lineageTag: ad36dacd-6692-4bcb-88fa-773508cc668b
+		summarizeBy: sum
+		sourceColumn: cantidad_merma
+
+		annotation SummarizationSetBy = Automatic
+
+	column dias_en_almacen
+		dataType: int64
+		formatString: 0
+		lineageTag: f8da1a21-1c5f-4699-8da0-e8de84a420c8
+		summarizeBy: sum
+		sourceColumn: dias_en_almacen
+
+		annotation SummarizationSetBy = Automatic
+
+	column costo_unitario_bob
+		dataType: double
+		lineageTag: fe8aee5e-5e1a-41e0-9c55-7e4f37dcad7e
+		summarizeBy: sum
+		sourceColumn: costo_unitario_bob
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column centro_por_revisar_flag
+		dataType: int64
+		formatString: 0
+		lineageTag: 090ce0e8-c2ad-4fc1-951b-39fc4d308001
+		summarizeBy: sum
+		sourceColumn: centro_por_revisar_flag
+
+		annotation SummarizationSetBy = Automatic
+
+	partition andinalog_inventory_tracking_silver = m
+		mode: import
+		source =
+				let
+				    Origen = Csv.Document(
+				        File.Contents(RutaSilver & "andinalog_inventory_tracking_silver.csv"),
+				        [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]
+				    ),
+				    Encabezados = Table.PromoteHeaders(Origen, [PromoteAllScalars=true]),
+				    Tipos_iniciales = Table.TransformColumnTypes(
+				        Encabezados,
+				        {{"movimiento_id", type text}, {"lote_id", type text}, {"producto_id", type text}, {"centro_distribucion", type text}, {"fecha_ingreso", type datetime}, {"fecha_salida", type datetime}, {"fecha_vencimiento", type datetime}, {"cantidad_ingreso", Int64.Type}, {"cantidad_salida", Int64.Type}, {"cantidad_merma", Int64.Type}, {"dias_en_almacen", Int64.Type}, {"costo_unitario_bob", type number}},
+				        "en-US"
+				    ),
+				    Fechas_sin_hora = Table.TransformColumns(
+				        Tipos_iniciales,
+				        {{"fecha_ingreso", Date.From, type date}, {"fecha_salida", Date.From, type date}, {"fecha_vencimiento", Date.From, type date}}
+				    ),
+				    Marcar_centro_por_revisar = Table.AddColumn(
+				        Fechas_sin_hora,
+				        "centro_por_revisar_flag",
+				        each if [centro_distribucion] = "Tarija" then 1 else 0,
+				        Int64.Type
+				    )
+				in
+				    Marcar_centro_por_revisar
+
+	annotation PBI_ResultType = Table
+

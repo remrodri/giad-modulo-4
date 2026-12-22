@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "HITO S06"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "4ae3435e-e544-48f3-80b0-f2ef3a8e85c4"
+  }
+}

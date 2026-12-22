@@ -1,0 +1,61 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "409532ce58fa5ab47976",
+  "position": {
+    "x": 386.62460567823342,
+    "y": 144.35331230283913,
+    "z": 1000,
+    "height": 280,
+    "width": 280,
+    "tabOrder": 1000
+  },
+  "visual": {
+    "visualType": "pivotTable",
+    "query": {
+      "queryState": {
+        "Rows": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_turno"
+                    }
+                  },
+                  "Property": "turno"
+                }
+              },
+              "queryRef": "dim_turno.turno",
+              "nativeQueryRef": "turno",
+              "active": true
+            }
+          ]
+        },
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "fact_produccion_turno"
+                        }
+                      },
+                      "Property": "toneladas_buenas"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "Sum(fact_produccion_turno.toneladas_buenas)",
+              "nativeQueryRef": "toneladas_buenas"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

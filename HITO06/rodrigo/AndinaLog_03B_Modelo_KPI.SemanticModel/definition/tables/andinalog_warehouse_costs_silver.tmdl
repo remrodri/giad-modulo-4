@@ -1,0 +1,74 @@
+table andinalog_warehouse_costs_silver
+	description: Una fila es un centro y periodo mensual.
+	lineageTag: b4a7b79a-34c3-4fc4-b267-8b9ae5d5e004
+
+	measure 'Registros costos' = COUNTROWS(andinalog_warehouse_costs_silver)
+		formatString: #,0
+		lineageTag: 657811c0-19f3-4366-9eca-bef23c9be8fb
+
+	measure 'Costo almacenamiento' = SUM(andinalog_warehouse_costs_silver[costo_almacenamiento_mensual_bob])
+		formatString: #,0
+		lineageTag: 161daa57-c53d-4c49-86e7-88a014f12694
+
+	column centro_distribucion
+		dataType: string
+		lineageTag: 775f8f9c-0b4d-43d6-8313-c0ca7d72d001
+		summarizeBy: none
+		sourceColumn: centro_distribucion
+
+		annotation SummarizationSetBy = Automatic
+
+	column rotacion_stock_dias
+		dataType: double
+		lineageTag: 775f8f9c-0b4d-43d6-8313-c0ca7d72d002
+		summarizeBy: sum
+		sourceColumn: rotacion_stock_dias
+
+		annotation SummarizationSetBy = Automatic
+
+	column perdida_mermas_bob
+		dataType: double
+		lineageTag: 775f8f9c-0b4d-43d6-8313-c0ca7d72d003
+		summarizeBy: sum
+		sourceColumn: perdida_mermas_bob
+
+		annotation SummarizationSetBy = Automatic
+
+	column periodo_mes
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 775f8f9c-0b4d-43d6-8313-c0ca7d72d004
+		summarizeBy: none
+		sourceColumn: periodo_mes
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column costo_almacenamiento_mensual_bob
+		dataType: double
+		lineageTag: 775f8f9c-0b4d-43d6-8313-c0ca7d72d005
+		summarizeBy: sum
+		sourceColumn: costo_almacenamiento_mensual_bob
+
+		annotation SummarizationSetBy = Automatic
+
+	partition andinalog_warehouse_costs_silver = m
+		mode: import
+		source =
+				let
+				    Origen = Csv.Document(
+				        File.Contents(RutaSilver & "andinalog_warehouse_costs_silver.csv"),
+				        [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]
+				    ),
+				    Encabezados = Table.PromoteHeaders(Origen, [PromoteAllScalars=true]),
+				    Tipos = Table.TransformColumnTypes(
+				        Encabezados,
+				        {{"centro_distribucion", type text}, {"rotacion_stock_dias", type number}, {"perdida_mermas_bob", type number}, {"periodo_mes", type date}, {"costo_almacenamiento_mensual_bob", type number}},
+				        "en-US"
+				    )
+				in
+				    Tipos
+
+	annotation PBI_ResultType = Table
+

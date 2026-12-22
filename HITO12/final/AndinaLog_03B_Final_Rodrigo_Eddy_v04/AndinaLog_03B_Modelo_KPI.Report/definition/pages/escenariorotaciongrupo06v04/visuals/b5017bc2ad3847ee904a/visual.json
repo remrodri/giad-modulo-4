@@ -1,0 +1,83 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "b5017bc2ad3847ee904a",
+  "position": {
+    "x": 35,
+    "y": 430,
+    "width": 1820,
+    "height": 170,
+    "z": 1000,
+    "tabOrder": 1000
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_inventory_tracking_silver"
+                    }
+                  },
+                  "Property": "Lotes Salvables Escenario"
+                }
+              },
+              "queryRef": "andinalog_inventory_tracking_silver.Lotes Salvables Escenario",
+              "nativeQueryRef": "Lotes Salvables Escenario",
+              "displayName": "Lotes Salvables Escenario"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_inventory_tracking_silver"
+                    }
+                  },
+                  "Property": "Lotes Vencidos Residuales"
+                }
+              },
+              "queryRef": "andinalog_inventory_tracking_silver.Lotes Vencidos Residuales",
+              "nativeQueryRef": "Lotes Vencidos Residuales",
+              "displayName": "Lotes Vencidos Residuales"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_inventory_tracking_silver"
+                    }
+                  },
+                  "Property": "Lotes en Alerta Refrigerados"
+                }
+              },
+              "queryRef": "andinalog_inventory_tracking_silver.Lotes en Alerta Refrigerados",
+              "nativeQueryRef": "Lotes en Alerta Refrigerados",
+              "displayName": "Lotes en Alerta Refrigerados"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_inventory_tracking_silver"
+                    }
+                  },
+                  "Property": "Valor Potencial Protegible BOB"
+                }
+              },
+              "queryRef": "andinalog_inventory_tracking_silver.Valor Potencial Protegible BOB",
+              "nativeQueryRef": "Valor Potencial Protegible BOB",
+              "displayName": "Exposición potencialmente protegible"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

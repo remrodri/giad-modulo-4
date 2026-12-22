@@ -1,0 +1,108 @@
+/// Una fila es un producto de catalogo; clave unica producto_id.
+table andinalog_productos_silver
+	lineageTag: 582621df-d377-433b-b4d0-15da74dfdbaa
+
+	column producto_id
+		dataType: string
+		lineageTag: 8e0c7099-c4a2-4038-bd81-3d95b0490991
+		summarizeBy: none
+		sourceColumn: producto_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column nombre_producto
+		dataType: string
+		lineageTag: 877f000f-6330-461e-b75a-c59f47d5b159
+		summarizeBy: none
+		sourceColumn: nombre_producto
+
+		annotation SummarizationSetBy = Automatic
+
+	column categoria_logistica
+		dataType: string
+		lineageTag: 2cda86e0-192a-4e4a-8c8c-87bf2b01eb21
+		summarizeBy: none
+		sourceColumn: categoria_logistica
+
+		annotation SummarizationSetBy = Automatic
+
+	column temperatura_conservacion_requerida_c
+		dataType: int64
+		formatString: 0
+		lineageTag: d1d563f4-12bf-4f80-8895-d3919a8b1ef0
+		summarizeBy: none
+		sourceColumn: temperatura_conservacion_requerida_c
+
+		annotation SummarizationSetBy = Automatic
+
+	column tolerancia_temperatura_c
+		dataType: int64
+		formatString: 0
+		lineageTag: 6cf95670-550a-46f2-ba96-98b0ac8f2cad
+		summarizeBy: none
+		sourceColumn: tolerancia_temperatura_c
+
+		annotation SummarizationSetBy = Automatic
+
+	column costo_unitario_bob
+		dataType: double
+		lineageTag: 650b8dc7-6700-4fd6-b987-96e7dbc4d48a
+		summarizeBy: none
+		sourceColumn: costo_unitario_bob
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column precio_unitario_bob
+		dataType: double
+		lineageTag: 1143e17b-0b63-4f01-9c82-4688ab49660f
+		summarizeBy: none
+		sourceColumn: precio_unitario_bob
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition andinalog_productos_silver = m
+		mode: import
+		source =
+				let
+				    Origen = Csv.Document(
+				        File.Contents(RutaSilver & "andinalog_productos_silver.csv"),
+				        [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]
+				    ),
+				    Encabezados = Table.PromoteHeaders(
+				        Origen,
+				        [PromoteAllScalars=true]
+				    ),
+				    Tipos = Table.TransformColumnTypes(
+				        Encabezados,
+				        {
+				            {"producto_id", type text},
+				            {"nombre_producto", type text},
+				            {"categoria_logistica", type text},
+				            {"temperatura_conservacion_requerida_c", Int64.Type},
+				            {"tolerancia_temperatura_c", Int64.Type},
+				            {"costo_unitario_bob", type number},
+				            {"precio_unitario_bob", type number}
+				        },
+				        "en-US"
+				    ),
+				    Validacion =
+				        if Table.RowCount(Tipos)
+				            = List.Count(List.Distinct(Table.Column(Tipos, "producto_id")))
+				            and List.AllTrue(
+				                List.Transform(
+				                    Table.Column(Tipos, "producto_id"),
+				                    each _ <> null and Text.Trim(Text.From(_)) <> ""
+				                )
+				            )
+				        then Tipos
+				        else error "Clave producto_id duplicada o vacía",
+				    Salida = Validacion
+				in
+				    Salida
+
+	annotation PBI_ResultType = Table
+

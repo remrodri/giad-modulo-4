@@ -1,0 +1,7 @@
+capa_datos,caso,empresa,modelo_minimo,variable_objetivo,unidad_observacion,archivo_principal,archivos_adicionales,predictoras_minimas
+SILVER,01A,AITSA,Regresión lineal,margen_post_sla_pct,proyecto,aitsa_erp_projects_silver.csv,aitsa_financial_cashflow_silver.csv; aitsa_support_tickets_silver.csv,presupuesto_bob; costo_base_bob; duración planificada; mes de inicio
+SILVER,01B,AITSA,Regresión logística,incumplimiento_sla_flag,ticket,aitsa_support_tickets_silver.csv,aitsa_technicians_silver.csv,severidad; sla_objetivo_horas; especialidad compatible; certificación suficiente
+SILVER,02A,RedNexo,Regresión logística,churn_90d,abonado-mes,rednexo_crm_billing_silver.csv,,tecnologia; consumo_gb_mes; tarifa_mensual_bob; reclamos_cortes; antigüedad
+SILVER,02B,RedNexo,Regresión lineal,mttr_horas,ticket,rednexo_support_log_silver.csv,rednexo_crm_billing_silver.csv,tecnologia; zona; reclamos; hora; día de semana
+SILVER,03A,AndinaLog,Regresión logística,otif,orden,andinalog_wms_orders_silver.csv,andinalog_clientes_silver.csv; andinalog_productos_silver.csv,tipo_cliente; zona; categoria_logistica; cantidad_solicitada; tiempo_prometido; centro
+SILVER,03B,AndinaLog,Regresión logística,desviacion_proximos_60min_flag,lectura,andinalog_iot_telemetry_silver.csv,,temperatura; humedad; desviación actual; rezago; tendencia 30 min

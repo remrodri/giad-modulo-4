@@ -1,0 +1,22 @@
+relationship AutoDetected_759d9db5-53ef-4245-b3e1-46ccf4e6f602
+	fromColumn: andinalog_iot_telemetry_silver.producto_id
+	toColumn: andinalog_productos_silver.producto_id
+
+relationship AutoDetected_d511f739-2446-4872-b5a7-b34fb9423eb7
+	crossFilteringBehavior: bothDirections
+	fromCardinality: one
+	fromColumn: comprobacion_productos_iot.producto_id
+	toColumn: andinalog_productos_silver.producto_id
+
+relationship AutoDetected_3e7f555a-7676-477f-9ee3-9b0cfaebc4b0
+	fromColumn: andinalog_productos_silver.categoria_logistica
+	toColumn: revision_cobertura_productos.categoria_logistica
+
+relationship AutoDetected_05e35071-ed5c-4028-aeea-b6d446c2d7cd
+	fromColumn: andinalog_iot_telemetry_silver.camion_id
+	toColumn: andinalog_flota_silver.camion_id
+
+relationship AutoDetected_f62399e5-a3f6-4467-b860-050fb9254e22
+	fromColumn: andinalog_inventory_tracking_silver.producto_id
+	toColumn: andinalog_productos_silver.producto_id
+

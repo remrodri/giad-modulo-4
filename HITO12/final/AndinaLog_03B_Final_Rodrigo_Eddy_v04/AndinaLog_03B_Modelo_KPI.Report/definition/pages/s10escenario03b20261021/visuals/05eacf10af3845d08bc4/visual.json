@@ -1,0 +1,36 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "05eacf10af3845d08bc4",
+  "position": {
+    "x": 35,
+    "y": 710,
+    "width": 1840,
+    "height": 120,
+    "z": 1000,
+    "tabOrder": 1000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Decision propuesta: validar en piloto la regla actual O variacion > 0,5 C. Ganancia de cobertura frente a actual: 10,00 pp; 4.132 falsas lecturas adicionales. Agrupar episodios y registrar atencion.",
+                    "textStyle": {
+                      "fontSize": "16pt",
+                      "color": "#16324F"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

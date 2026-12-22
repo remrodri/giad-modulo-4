@@ -1,0 +1,29 @@
+relationship 5ffb72d1-aeeb-5e4c-a1d4-d58e82cd6b90
+	fromColumn: fact_produccion_turno.fecha
+	toColumn: dim_fecha.fecha
+
+relationship c27d8990-ffea-5020-ad0c-3afc3b2357c2
+	fromColumn: fact_produccion_turno.turno
+	toColumn: dim_turno.turno
+
+relationship d7acb3fc-d0c7-5f33-8581-9f5d0aa8cdbd
+	fromColumn: fact_produccion_turno.id_activo
+	toColumn: dim_activo.id_activo
+
+relationship 79396237-973a-5cb6-92aa-91b2fb25e2c2
+	fromColumn: fact_eventos_parada.fecha
+	toColumn: dim_fecha.fecha
+
+relationship bae5b6a0-793c-5774-98b7-b31460128a06
+	fromColumn: fact_eventos_parada.turno
+	toColumn: dim_turno.turno
+
+relationship e722831a-9f57-59ce-a879-e57a6a7cc3ab
+	fromColumn: fact_eventos_parada.id_activo
+	toColumn: dim_activo.id_activo
+
+relationship deca8509-35ed-53fa-aef1-898b62860205
+	crossFilteringBehavior: bothDirections
+	fromColumn: perfiles_activos_kmeans_v1.id_activo
+	toColumn: dim_activo.id_activo
+

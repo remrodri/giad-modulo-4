@@ -1,0 +1,74 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "1df75ea3aecfe4f5de14",
+  "position": {
+    "x": 725.29968454258676,
+    "y": 399.74763406940065,
+    "z": 6000,
+    "height": 300,
+    "width": 300,
+    "tabOrder": 6000
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_inventory_tracking_silver"
+                    }
+                  },
+                  "Property": "Merma (%)"
+                }
+              },
+              "queryRef": "andinalog_inventory_tracking_silver.Merma (%)",
+              "nativeQueryRef": "Merma (%)"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "andinalog_inventory_tracking_silver"
+                  }
+                },
+                "Property": "Merma (%)"
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": true
+      }
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "6ded981d4be8fc5a22ae",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "andinalog_inventory_tracking_silver"
+              }
+            },
+            "Property": "Merma (%)"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "s08ExecutiveNote20261026",
+  "position": {
+    "x": 1355.7142857142858,
+    "y": 257.14285714285717,
+    "z": 13000,
+    "height": 104.28571428571429,
+    "width": 494.28571428571433,
+    "tabOrder": 13000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "✕ Intervención requerida: ",
+                    "textStyle": {
+                      "fontWeight": "bold",
+                      "fontSize": "13pt",
+                      "color": "#b93636"
+                    }
+                  },
+                  {
+                    "value": "el 13,74% de los lotes con salida estaba vencido, frente a una meta máxima de 1%. Los filtros en Todos muestran el resultado global, no la ausencia de alertas.",
+                    "textStyle": {
+                      "fontSize": "12pt",
+                      "color": "#30343b"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

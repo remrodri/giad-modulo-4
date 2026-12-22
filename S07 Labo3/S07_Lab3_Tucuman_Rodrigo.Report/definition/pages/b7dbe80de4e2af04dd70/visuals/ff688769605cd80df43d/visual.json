@@ -1,0 +1,112 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "ff688769605cd80df43d",
+  "position": {
+    "x": 10,
+    "y": 20,
+    "z": 0,
+    "height": 146,
+    "width": 481,
+    "tabOrder": 0
+  },
+  "visual": {
+    "visualType": "pivotTable",
+    "query": {
+      "queryState": {
+        "Rows": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_activo"
+                    }
+                  },
+                  "Property": "id_activo"
+                }
+              },
+              "queryRef": "dim_activo.id_activo",
+              "nativeQueryRef": "id_activo",
+              "active": true
+            }
+          ]
+        },
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_produccion_turno"
+                    }
+                  },
+                  "Property": "Disponibilidad"
+                }
+              },
+              "queryRef": "fact_produccion_turno.Disponibilidad",
+              "nativeQueryRef": "Disponibilidad"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_produccion_turno"
+                    }
+                  },
+                  "Property": "Rendimiento"
+                }
+              },
+              "queryRef": "fact_produccion_turno.Rendimiento",
+              "nativeQueryRef": "Rendimiento"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_produccion_turno"
+                    }
+                  },
+                  "Property": "Calidad"
+                }
+              },
+              "queryRef": "fact_produccion_turno.Calidad",
+              "nativeQueryRef": "Calidad"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_produccion_turno"
+                    }
+                  },
+                  "Property": "OEE"
+                }
+              },
+              "queryRef": "fact_produccion_turno.OEE",
+              "nativeQueryRef": "OEE"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_produccion_turno"
+                    }
+                  },
+                  "Property": "OEE Año Anterior"
+                }
+              },
+              "queryRef": "fact_produccion_turno.OEE Año Anterior",
+              "nativeQueryRef": "OEE Año Anterior"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "365ff2c18ed992abaece",
+  "position": {
+    "x": 681.42857142857144,
+    "y": 148.57142857142858,
+    "z": 7000,
+    "height": 153,
+    "width": 201,
+    "tabOrder": 5000
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_produccion_turno"
+                    }
+                  },
+                  "Property": "Brecha OEE"
+                }
+              },
+              "queryRef": "fact_produccion_turno.Brecha OEE",
+              "nativeQueryRef": "Brecha OEE"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "fact_produccion_turno"
+                  }
+                },
+                "Property": "Brecha OEE"
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": true
+      }
+    },
+    "visualContainerObjects": {
+      "general": [
+        {
+          "properties": {
+            "altText": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Tarjeta que muestra la diferencia entre el OEE real y la meta, expresada en puntos porcentuales. Un valor negativo indica que no se alcanzó el objetivo.'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "ccf6f7d020a748fd0cd3",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "fact_produccion_turno"
+              }
+            },
+            "Property": "Brecha OEE"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}

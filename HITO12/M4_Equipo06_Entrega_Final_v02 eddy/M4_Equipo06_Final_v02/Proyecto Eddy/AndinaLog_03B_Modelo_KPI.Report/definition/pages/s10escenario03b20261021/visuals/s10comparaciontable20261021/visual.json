@@ -1,0 +1,154 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "s10comparaciontable20261021",
+  "position": {
+    "x": 250,
+    "y": 640,
+    "z": 4000,
+    "height": 280,
+    "width": 1420,
+    "tabOrder": 3000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_iot_telemetry_silver"
+                    }
+                  },
+                  "Property": "Prob Desviacion Observada 0.5"
+                }
+              },
+              "queryRef": "andinalog_iot_telemetry_silver.Prob Desviacion Observada 0.5",
+              "nativeQueryRef": "Precision historica regla 0,5 C"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_iot_telemetry_silver"
+                    }
+                  },
+                  "Property": "Cobertura Observada 0.5"
+                }
+              },
+              "queryRef": "andinalog_iot_telemetry_silver.Cobertura Observada 0.5",
+              "nativeQueryRef": "Cobertura observada"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_iot_telemetry_silver"
+                    }
+                  },
+                  "Property": "Prob Desviacion Escenario"
+                }
+              },
+              "queryRef": "andinalog_iot_telemetry_silver.Prob Desviacion Escenario",
+              "nativeQueryRef": "Precision escenario"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_iot_telemetry_silver"
+                    }
+                  },
+                  "Property": "Cobertura Escenario"
+                }
+              },
+              "queryRef": "andinalog_iot_telemetry_silver.Cobertura Escenario",
+              "nativeQueryRef": "Cobertura escenario"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "general": [
+        {
+          "properties": {
+            "altText": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Comparación tabular de resultados observados y simulados.'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "47cd0d8b840e97152150",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "andinalog_iot_telemetry_silver"
+              }
+            },
+            "Property": "Prob Desviacion Observada 0.5"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "c85bd97f8a253d02b225",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "andinalog_iot_telemetry_silver"
+              }
+            },
+            "Property": "Cobertura Observada 0.5"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "fcc6a94edd34fb30b621",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "andinalog_iot_telemetry_silver"
+              }
+            },
+            "Property": "Prob Desviacion Escenario"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "ff189b60af1ee848e88e",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "andinalog_iot_telemetry_silver"
+              }
+            },
+            "Property": "Cobertura Escenario"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "810300646ceb50c2c455",
+  "position": {
+    "x": 11,
+    "y": 199.5,
+    "z": 1,
+    "height": 150,
+    "width": 310,
+    "tabOrder": 1
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_iot_telemetry_silver"
+                    }
+                  },
+                  "Property": "% Viajes con Desviación"
+                }
+              },
+              "queryRef": "andinalog_iot_telemetry_silver.% Viajes con Desviación",
+              "nativeQueryRef": "% Viajes con Desviación"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "andinalog_iot_telemetry_silver"
+                  }
+                },
+                "Property": "% Viajes con Desviación"
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": true
+      }
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "f290ee9912d5a4da8a17",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "andinalog_iot_telemetry_silver"
+              }
+            },
+            "Property": "% Viajes con Desviación"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}

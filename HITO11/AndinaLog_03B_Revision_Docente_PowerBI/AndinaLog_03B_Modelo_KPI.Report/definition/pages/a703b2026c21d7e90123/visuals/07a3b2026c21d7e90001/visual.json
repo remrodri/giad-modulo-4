@@ -1,0 +1,88 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "07a3b2026c21d7e90001",
+  "position": {
+    "x": 60,
+    "y": 70,
+    "z": 0,
+    "height": 230,
+    "width": 1160,
+    "tabOrder": 0
+  },
+  "visual": {
+    "visualType": "pivotTable",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_iot_telemetry_silver"
+                    }
+                  },
+                  "Property": "% Viajes con Desviacion"
+                }
+              },
+              "queryRef": "andinalog_iot_telemetry_silver.% Viajes con Desviacion",
+              "nativeQueryRef": "% Viajes con Desviacion"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_inventory_tracking_silver"
+                    }
+                  },
+                  "Property": "Merma %"
+                }
+              },
+              "queryRef": "andinalog_inventory_tracking_silver.Merma %",
+              "nativeQueryRef": "Merma %"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_inventory_tracking_silver"
+                    }
+                  },
+                  "Property": "% Lotes Salidos Vencidos"
+                }
+              },
+              "queryRef": "andinalog_inventory_tracking_silver.% Lotes Salidos Vencidos",
+              "nativeQueryRef": "% Lotes Salidos Vencidos"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'S07 - Tres KPI validados - periodo completo sin filtros'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

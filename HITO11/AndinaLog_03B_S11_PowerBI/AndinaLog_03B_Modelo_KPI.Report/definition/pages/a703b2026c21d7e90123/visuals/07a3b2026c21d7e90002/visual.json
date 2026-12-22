@@ -1,0 +1,218 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "07a3b2026c21d7e90002",
+  "position": {
+    "x": 60,
+    "y": 360,
+    "z": 1000,
+    "height": 280,
+    "width": 1160,
+    "tabOrder": 1000
+  },
+  "visual": {
+    "visualType": "pivotTable",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_iot_telemetry_silver"
+                    }
+                  },
+                  "Property": "Viajes con Desviacion"
+                }
+              },
+              "queryRef": "andinalog_iot_telemetry_silver.Viajes con Desviacion",
+              "nativeQueryRef": "Viajes con Desviacion"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_iot_telemetry_silver"
+                    }
+                  },
+                  "Property": "N Viajes"
+                }
+              },
+              "queryRef": "andinalog_iot_telemetry_silver.N Viajes",
+              "nativeQueryRef": "N Viajes"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_inventory_tracking_silver"
+                    }
+                  },
+                  "Property": "Cantidad merma"
+                }
+              },
+              "queryRef": "andinalog_inventory_tracking_silver.Cantidad merma",
+              "nativeQueryRef": "Cantidad merma"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_inventory_tracking_silver"
+                    }
+                  },
+                  "Property": "Cantidad ingreso"
+                }
+              },
+              "queryRef": "andinalog_inventory_tracking_silver.Cantidad ingreso",
+              "nativeQueryRef": "Cantidad ingreso"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_inventory_tracking_silver"
+                    }
+                  },
+                  "Property": "Lotes Salidos Vencidos"
+                }
+              },
+              "queryRef": "andinalog_inventory_tracking_silver.Lotes Salidos Vencidos",
+              "nativeQueryRef": "Lotes Salidos Vencidos"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_inventory_tracking_silver"
+                    }
+                  },
+                  "Property": "Total Lotes con Salida"
+                }
+              },
+              "queryRef": "andinalog_inventory_tracking_silver.Total Lotes con Salida",
+              "nativeQueryRef": "Total Lotes con Salida"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Numeradores y denominadores para validacion manual'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "fed42c1f295265dcb3bd",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "andinalog_iot_telemetry_silver"
+              }
+            },
+            "Property": "Viajes con Desviacion"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "e5f685f21995f953d0be",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "andinalog_iot_telemetry_silver"
+              }
+            },
+            "Property": "N Viajes"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "4a44eb30b807d43a8429",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "andinalog_inventory_tracking_silver"
+              }
+            },
+            "Property": "Cantidad merma"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "aa0c0dc9fdc788f0f650",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "andinalog_inventory_tracking_silver"
+              }
+            },
+            "Property": "Cantidad ingreso"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "3e6f6d8766ddd1d63371",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "andinalog_inventory_tracking_silver"
+              }
+            },
+            "Property": "Lotes Salidos Vencidos"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "84cf148f6145b94c5709",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "andinalog_inventory_tracking_silver"
+              }
+            },
+            "Property": "Total Lotes con Salida"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}

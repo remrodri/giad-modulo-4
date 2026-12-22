@@ -1,0 +1,203 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "a96999cf4243cf153c31",
+  "position": {
+    "x": 10.291629675538953,
+    "y": 586.6228915057203,
+    "z": 3,
+    "height": 335.50712742256991,
+    "width": 1154.7208495954706,
+    "tabOrder": 3
+  },
+  "visual": {
+    "visualType": "pivotTable",
+    "query": {
+      "queryState": {
+        "Rows": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_producto"
+                    }
+                  },
+                  "Property": "categoria_logistica"
+                }
+              },
+              "queryRef": "dim_producto.categoria_logistica",
+              "nativeQueryRef": "categoria_logistica",
+              "active": true
+            }
+          ]
+        },
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_iot"
+                    }
+                  },
+                  "Property": "S07 Viajes con Desviacion %"
+                }
+              },
+              "queryRef": "fact_iot.S07 Viajes con Desviacion %",
+              "nativeQueryRef": "S07 Viajes con Desviacion %"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_inventario"
+                    }
+                  },
+                  "Property": "S07 Merma %"
+                }
+              },
+              "queryRef": "fact_inventario.S07 Merma %",
+              "nativeQueryRef": "S07 Merma %"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_inventario"
+                    }
+                  },
+                  "Property": "S07 Lotes Salidos Vencidos %"
+                }
+              },
+              "queryRef": "fact_inventario.S07 Lotes Salidos Vencidos %",
+              "nativeQueryRef": "S07 Lotes Salidos Vencidos %"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "fact_iot"
+                  }
+                },
+                "Property": "S07 Viajes con Desviacion %"
+              }
+            },
+            "direction": "Descending"
+          }
+        ]
+      }
+    },
+    "objects": {
+      "values": [
+        {
+          "properties": {
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "20D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "columnHeaders": [
+        {
+          "properties": {
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "20D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "rowHeaders": [
+        {
+          "properties": {
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "20D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "f77d3ae9dbd51cf9eb7c",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "dim_producto"
+              }
+            },
+            "Property": "categoria_logistica"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "ad1c97f31873fc4085f6",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "fact_iot"
+              }
+            },
+            "Property": "S07 Viajes con Desviacion %"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "2ed64d705424272d3a52",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "fact_inventario"
+              }
+            },
+            "Property": "S07 Merma %"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "046c3bf5a71e2beded61",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "fact_inventario"
+              }
+            },
+            "Property": "S07 Lotes Salidos Vencidos %"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}

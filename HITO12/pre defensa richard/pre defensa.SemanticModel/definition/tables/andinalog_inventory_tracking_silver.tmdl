@@ -1,0 +1,379 @@
+/// Una fila representa un lote o movimiento de inventario; movimiento_id es la clave principal y lote_id tambien es unico en Silver v10. El calendario activo usa fecha_ingreso segun la guia v10.
+table andinalog_inventory_tracking_silver
+	lineageTag: b303e8b5-d46d-41d3-a4d3-93d7a8c0cd42
+
+	measure Movimientos = COUNTROWS(andinalog_inventory_tracking_silver)
+		formatString: #,0
+		lineageTag: 5ef8911d-17d6-47c7-895d-b06947e0bbc6
+
+	measure 'Cantidad merma' = SUM(andinalog_inventory_tracking_silver[cantidad_merma])
+		formatString: #,0
+		lineageTag: f4450188-b6e1-4279-8393-fb619661f9b6
+
+	measure 'Merma %' = DIVIDE([Cantidad merma], [Cantidad ingreso])
+		formatString: 0.00%
+		lineageTag: 2f27af24-0d21-42ce-98ad-d4a6819f33e0
+
+	measure 'Lotes Salidos Vencidos' = SUM(andinalog_inventory_tracking_silver[Salio Vencido])
+		formatString: #,0
+		lineageTag: 739cc9fb-5187-453f-910e-0e5855f0cdce
+
+	measure 'Dias Promedio en Almacen' = AVERAGE(andinalog_inventory_tracking_silver[dias_en_almacen])
+		formatString: 0.00
+		lineageTag: faf6f9a7-315d-45bb-92de-410cf6f481f5
+
+	measure 'Control balance inventario' = SUMX(andinalog_inventory_tracking_silver, ABS(andinalog_inventory_tracking_silver[cantidad_ingreso] - andinalog_inventory_tracking_silver[cantidad_salida] - andinalog_inventory_tracking_silver[cantidad_merma]))
+		formatString: #,0
+		lineageTag: b13c4214-e0dd-4064-8a6e-13346c8725ae
+
+	measure 'Cantidad ingreso' = SUM(andinalog_inventory_tracking_silver[cantidad_ingreso])
+		formatString: #,0
+		lineageTag: 49d27dc8-8631-45a3-bf57-0769c2cc6542
+
+	measure 'Total Lotes con Salida' = CALCULATE(COUNTROWS(andinalog_inventory_tracking_silver), NOT ISBLANK(andinalog_inventory_tracking_silver[fecha_salida]))
+		formatString: #,0
+		lineageTag: 72d64e64-3a3c-4378-8bd5-1e8e207aa0fa
+
+	measure '% Lotes Salidos Vencidos' = DIVIDE([Lotes Salidos Vencidos], [Total Lotes con Salida])
+		formatString: 0.00%
+		lineageTag: fbf4d067-f081-491e-8be1-91d74c2e3200
+
+	measure 'Meta Merma %' = 0.05
+		formatString: 0.00%
+		lineageTag: d63302f2-8f3b-4078-8777-2fdedac6841c
+
+	measure 'Brecha Merma %' = ([Merma %] - [Meta Merma %]) * 100
+		formatString: +0.00 "pp";-0.00 "pp";0.00 "pp"
+		lineageTag: a01e290d-cd31-4bc1-8672-defa0af946f0
+
+	measure 'Estado Merma %' = SWITCH(TRUE(), [Merma %] <= 0.05, "✓ Verde", [Merma %] > 0.07357275780077573, "✕ Rojo", "▲ Amarillo")
+		formatString: General
+		lineageTag: 109b11ca-239a-4b8e-b8e6-034b3687c579
+
+	measure 'Meta % Lotes Salidos Vencidos' = 0.08
+		formatString: 0.00%
+		lineageTag: 29989802-8244-4782-a059-8c1bde5845f4
+
+	measure 'Brecha % Lotes Salidos Vencidos' = ([% Lotes Salidos Vencidos] - [Meta % Lotes Salidos Vencidos]) * 100
+		formatString: +0.00 "pp";-0.00 "pp";0.00 "pp"
+		lineageTag: f4558822-ee21-41f9-b069-02cdc279b6af
+
+	measure 'Estado % Lotes Salidos Vencidos' = SWITCH(TRUE(), [% Lotes Salidos Vencidos] <= 0.08, "✓ Verde", [% Lotes Salidos Vencidos] > 0.13736828578771523, "✕ Rojo", "▲ Amarillo")
+		formatString: General
+		lineageTag: f6ac591a-c109-485b-b648-07bc8c05a8b7
+
+	measure 'Estado general S08' = VAR EV = [Estado Viajes con Desviacion] VAR EM = [Estado Merma %] VAR EL = [Estado % Lotes Salidos Vencidos] RETURN IF(CONTAINSSTRING(EV & EM & EL, "Rojo"), "✕ Intervención", IF(CONTAINSSTRING(EV & EM & EL, "Amarillo"), "▲ Seguimiento", "✓ En meta"))
+		formatString: General
+		lineageTag: cbbfedcc-d434-4ff0-9e71-806226fd64ee
+
+	measure 'Filas Lotes' = COUNTROWS(andinalog_inventory_tracking_silver)
+		formatString: #,0
+		lineageTag: c177d999-4d21-4c49-b032-a1c6b038bc61
+
+	measure 'Costo Lotes Salidos Vencidos BOB' = ```
+			
+			SUMX ( 
+			    FILTER ( 
+			        andinalog_inventory_tracking_silver, 
+			        andinalog_inventory_tracking_silver[Salio Vencido] = 1 
+			    ), 
+			    andinalog_inventory_tracking_silver[cantidad_salida] * andinalog_inventory_tracking_silver[costo_unitario_bob] 
+			)
+			```
+		formatString: #,0.00
+		lineageTag: 9e773453-ac00-49f9-b833-869c84e3b0a8
+
+	measure 'Lotes Refrigerados Salidos' = ```
+			
+			CALCULATE ( 
+			    COUNTROWS ( andinalog_inventory_tracking_silver ), 
+			    andinalog_productos_silver[categoria_logistica] = "Refrigerado", 
+			    NOT ISBLANK ( andinalog_inventory_tracking_silver[fecha_salida] ) 
+			)
+			```
+		formatString: 0
+		lineageTag: 67b6cacb-0def-40dd-8662-6bde04e0db24
+
+	measure '% Vencidos en Refrigerados' = ```
+			
+			DIVIDE ( 
+			    CALCULATE ( 
+			        [Lotes Salidos Vencidos], 
+			        andinalog_productos_silver[categoria_logistica] = "Refrigerado" 
+			    ), 
+			    [Lotes Refrigerados Salidos] 
+			)
+			```
+		formatString: 0.0\ %;-0.0\ %;0.0\ %
+		lineageTag: b0cc58b5-b181-451c-be1d-683e0bd95e5f
+
+	measure 'Lotes Salvados Escenario' =
+			
+			VAR LimiteDias = MAX ( 'Dias Maximo Almacen'[Dias Maximo Almacen] )
+			RETURN
+			    CALCULATE (
+			        COUNTROWS ( andinalog_inventory_tracking_silver ),
+			        andinalog_productos_silver[categoria_logistica] = "Refrigerado",
+			        andinalog_inventory_tracking_silver[Salio Vencido] = 1,
+			        andinalog_inventory_tracking_silver[dias_en_almacen] >= LimiteDias
+			    )
+		formatString: #,0
+		lineageTag: 47547dc5-9173-44cf-9590-129724e22e4e
+
+	measure 'Ahorro Potencial Vencimientos BOB' =
+			
+			VAR LimiteDias = MAX ( 'Dias Maximo Almacen'[Dias Maximo Almacen] )
+			RETURN
+			    CALCULATE (
+			        SUMX (
+			            andinalog_inventory_tracking_silver,
+			            andinalog_inventory_tracking_silver[cantidad_salida] * andinalog_inventory_tracking_silver[costo_unitario_bob]
+			        ),
+			        andinalog_productos_silver[categoria_logistica] = "Refrigerado",
+			        andinalog_inventory_tracking_silver[Salio Vencido] = 1,
+			        andinalog_inventory_tracking_silver[dias_en_almacen] >= LimiteDias
+			    )
+		formatString: #,0.00
+		lineageTag: ddafc2c7-4274-4ece-9c24-aac659365a3a
+
+	column movimiento_id
+		dataType: string
+		lineageTag: 348fa205-f7c2-447d-84fa-38512ee0739b
+		summarizeBy: none
+		sourceColumn: movimiento_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column lote_id
+		dataType: string
+		lineageTag: e868d487-deca-4624-8704-febdcd37c50a
+		summarizeBy: none
+		sourceColumn: lote_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column producto_id
+		dataType: string
+		lineageTag: 558c1aba-95de-40ed-aa11-24a9d03ce757
+		summarizeBy: none
+		sourceColumn: producto_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column centro_distribucion
+		dataType: string
+		lineageTag: ba391329-cdb6-488b-9c1a-2f1a86336e5c
+		summarizeBy: none
+		sourceColumn: centro_distribucion
+
+		annotation SummarizationSetBy = Automatic
+
+	column fecha_ingreso
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 4614bf5e-de06-4164-bbb3-e114ddc2cf16
+		summarizeBy: none
+		sourceColumn: fecha_ingreso
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column fecha_salida
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: d86efe7f-f3bc-4220-81e3-5952c543c148
+		summarizeBy: none
+		sourceColumn: fecha_salida
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column fecha_vencimiento
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: fc1858f3-7dd1-4a7b-9e7c-153587c50eb7
+		summarizeBy: none
+		sourceColumn: fecha_vencimiento
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column cantidad_ingreso
+		dataType: int64
+		formatString: 0
+		lineageTag: b197360c-959c-40f6-b16e-763dec0b0c28
+		summarizeBy: sum
+		sourceColumn: cantidad_ingreso
+
+		annotation SummarizationSetBy = Automatic
+
+	column cantidad_salida
+		dataType: int64
+		formatString: 0
+		lineageTag: 5fe12793-afb9-404e-b462-e1450fc70581
+		summarizeBy: sum
+		sourceColumn: cantidad_salida
+
+		annotation SummarizationSetBy = Automatic
+
+	column cantidad_merma
+		dataType: int64
+		formatString: 0
+		lineageTag: ad36dacd-6692-4bcb-88fa-773508cc668b
+		summarizeBy: sum
+		sourceColumn: cantidad_merma
+
+		annotation SummarizationSetBy = Automatic
+
+	column dias_en_almacen
+		dataType: int64
+		formatString: 0
+		lineageTag: f8da1a21-1c5f-4699-8da0-e8de84a420c8
+		summarizeBy: sum
+		sourceColumn: dias_en_almacen
+
+		annotation SummarizationSetBy = Automatic
+
+	column costo_unitario_bob
+		dataType: double
+		lineageTag: fe8aee5e-5e1a-41e0-9c55-7e4f37dcad7e
+		summarizeBy: sum
+		sourceColumn: costo_unitario_bob
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Vida Remanente al Salir dias' = DATEDIFF(andinalog_inventory_tracking_silver[fecha_salida], andinalog_inventory_tracking_silver[fecha_vencimiento], DAY)
+		formatString: 0
+		lineageTag: 6d06a58c-9c73-4e93-88e3-95f673ae5d04
+		summarizeBy: none
+
+	column 'Salio Vencido' = IF(andinalog_inventory_tracking_silver[Vida Remanente al Salir dias] < 0, 1, 0)
+		formatString: 0
+		lineageTag: e3fa3ea7-a396-46d7-9216-0f6e86434c22
+		summarizeBy: none
+
+	partition andinalog_inventory_tracking_silver = m
+		mode: import
+		source =
+				let
+				    Origen =
+				        Csv.Document(
+				            File.Contents(
+				                RutaSilver & "andinalog_inventory_tracking_silver.csv"
+				            ),
+				            [
+				                Delimiter = ",",
+				                Encoding = 65001,
+				                QuoteStyle = QuoteStyle.Csv
+				            ]
+				        ),
+				
+				    Encabezados =
+				        Table.PromoteHeaders(
+				            Origen,
+				            [PromoteAllScalars = true]
+				        ),
+				
+				    Tipos_iniciales =
+				        Table.TransformColumnTypes(
+				            Encabezados,
+				            {
+				                {"movimiento_id", type text},
+				                {"lote_id", type text},
+				                {"producto_id", type text},
+				                {"centro_distribucion", type text},
+				                {"fecha_ingreso", type datetime},
+				                {"fecha_salida", type datetime},
+				                {"fecha_vencimiento", type datetime},
+				                {"cantidad_ingreso", Int64.Type},
+				                {"cantidad_salida", Int64.Type},
+				                {"cantidad_merma", Int64.Type},
+				                {"dias_en_almacen", Int64.Type},
+				                {"costo_unitario_bob", type number}
+				            },
+				            "en-US"
+				        ),
+				
+				    Fechas_sin_hora =
+				        Table.TransformColumns(
+				            Tipos_iniciales,
+				            {
+				                {"fecha_ingreso", Date.From, type date},
+				                {"fecha_salida", Date.From, type date},
+				                {"fecha_vencimiento", Date.From, type date}
+				            }
+				        ),
+				
+				    Base = Fechas_sin_hora,
+				
+				    Vacios =
+				        Table.SelectRows(
+				            Base,
+				            each
+				                [movimiento_id] = null
+				                or Text.Trim([movimiento_id]) = ""
+				                or [producto_id] = null
+				                or Text.Trim([producto_id]) = ""
+				                or [centro_distribucion] = null
+				                or Text.Trim([centro_distribucion]) = ""
+				        ),
+				
+				    Duplicadas =
+				        Table.RowCount(Base)
+				        - Table.RowCount(
+				            Table.Distinct(Base, {"movimiento_id"})
+				        ),
+				
+				    SinProducto =
+				        Table.NestedJoin(
+				            Base,
+				            {"producto_id"},
+				            andinalog_productos_silver,
+				            {"producto_id"},
+				            "__control",
+				            JoinKind.LeftAnti
+				        ),
+				
+				    Invalidas =
+				        Table.SelectRows(
+				            Base,
+				            each
+				                [fecha_ingreso] = null
+				                or [fecha_salida] = null
+				                or [fecha_vencimiento] = null
+				                or [fecha_salida] < [fecha_ingreso]
+				                or [fecha_ingreso] < #date(2023, 1, 1)
+				                or [fecha_ingreso] > #date(2026, 12, 31)
+				                or [cantidad_ingreso] <= 0
+				                or [cantidad_merma] < 0
+				                or [cantidad_merma] > [cantidad_ingreso]
+				        ),
+				
+				    Validacion =
+				        if
+				            Table.RowCount(Vacios) > 0
+				            or Duplicadas > 0
+				        then
+				            error "Clave o referencia de inventario vacia o duplicada"
+				        else if
+				            Table.RowCount(SinProducto) > 0
+				        then
+				            error "Inventario sin producto"
+				        else if
+				            Table.RowCount(Invalidas) > 0
+				        then
+				            error "Fechas o cantidades de inventario invalidas"
+				        else
+				            Base,
+				
+				    Salida = Validacion
+				in
+				    Salida
+
+	annotation PBI_ResultType = Table
+

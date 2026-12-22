@@ -1,0 +1,43 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "fefoDecision20261026",
+  "position": {
+    "x": 140.38997214484681,
+    "y": 554.874651810585,
+    "z": 4000,
+    "height": 125.22284122562674,
+    "width": 1639.2200557103065,
+    "tabOrder": 1000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Decisión solicitada: APROBAR una regla de rotación para refrigerados.",
+                    "textStyle": {
+                      "fontWeight": "bold",
+                      "fontSize": "12pt"
+                    }
+                  },
+                  {
+                    "value": " Alertar desde el día 30, aplicar FEFO y bloquear el despacho de lotes vencidos. Se identificaron 1.069 lotes refrigerados vencidos (40,29 %), de los cuales 154 presentan incumplimientos de rotación FEFO. El valor despachado vencido asciende a Bs 58,94 millones a costo. Se propone una meta máxima del 1 % y medir los lotes efectivamente salvados durante el piloto. La merma es prácticamente igual en lotes vinculados con viajes con desviación térmica (7,57 %) y sin desviación (7,59 %); por tanto, no se atribuye a las alertas térmicas un beneficio económico por reducción de merma.",
+                    "textStyle": {
+                      "fontSize": "12pt"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

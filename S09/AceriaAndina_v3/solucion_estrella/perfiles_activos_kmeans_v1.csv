@@ -1,0 +1,19 @@
+id_activo,ordenes,pct_correctivo,horas_parada_media,perfil_id,perfil,version_modelo,fecha_modelo
+COMP-01,279,47.31,24.48,1,Estable,kmeans_v1,2026-09-30
+COMP-02,254,42.91,24.18,2,Vigilancia,kmeans_v1,2026-09-30
+COMP-03,266,50.38,25.03,3,Correctivo frecuente,kmeans_v1,2026-09-30
+COMP-04,277,49.82,24.8,3,Correctivo frecuente,kmeans_v1,2026-09-30
+COMP-05,264,50.0,23.18,2,Vigilancia,kmeans_v1,2026-09-30
+COMP-06,266,39.1,24.36,1,Estable,kmeans_v1,2026-09-30
+COMP-07,297,43.43,24.04,1,Estable,kmeans_v1,2026-09-30
+COMP-08,277,42.96,24.07,1,Estable,kmeans_v1,2026-09-30
+COMP-09,267,41.95,25.22,1,Estable,kmeans_v1,2026-09-30
+COMP-10,269,37.92,25.79,1,Estable,kmeans_v1,2026-09-30
+COMP-11,246,45.12,22.76,2,Vigilancia,kmeans_v1,2026-09-30
+COMP-12,252,47.62,24.47,2,Vigilancia,kmeans_v1,2026-09-30
+COMP-13,278,43.88,25.35,1,Estable,kmeans_v1,2026-09-30
+COMP-14,255,47.84,23.15,2,Vigilancia,kmeans_v1,2026-09-30
+COMP-15,282,45.74,23.98,1,Estable,kmeans_v1,2026-09-30
+COMP-16,267,47.19,24.03,2,Vigilancia,kmeans_v1,2026-09-30
+COMP-17,251,49.8,26.12,3,Correctivo frecuente,kmeans_v1,2026-09-30
+COMP-18,261,46.74,24.34,2,Vigilancia,kmeans_v1,2026-09-30

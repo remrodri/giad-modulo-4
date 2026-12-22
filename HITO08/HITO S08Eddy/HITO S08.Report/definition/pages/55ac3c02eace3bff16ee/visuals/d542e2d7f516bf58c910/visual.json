@@ -1,0 +1,182 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "d542e2d7f516bf58c910",
+  "position": {
+    "x": 1056,
+    "y": 96.000000000000014,
+    "z": 6,
+    "height": 168,
+    "width": 408,
+    "tabOrder": 6
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_iot"
+                    }
+                  },
+                  "Property": "S08 Meta Viajes %"
+                }
+              },
+              "queryRef": "fact_iot.S08 Meta Viajes %",
+              "nativeQueryRef": "Meta",
+              "displayName": "Meta"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_iot"
+                    }
+                  },
+                  "Property": "S08 Brecha Viajes pp"
+                }
+              },
+              "queryRef": "fact_iot.S08 Brecha Viajes pp",
+              "nativeQueryRef": "Brecha",
+              "displayName": "Brecha"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_iot"
+                    }
+                  },
+                  "Property": "S08 Estado Viajes"
+                }
+              },
+              "queryRef": "fact_iot.S08 Estado Viajes",
+              "nativeQueryRef": "Estado",
+              "displayName": "Estado"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "fact_iot"
+                  }
+                },
+                "Property": "S08 Meta Viajes %"
+              }
+            },
+            "direction": "Descending"
+          }
+        ]
+      }
+    },
+    "objects": {
+      "values": [
+        {
+          "properties": {
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "15D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "columnHeaders": [
+        {
+          "properties": {
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "15D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Viajes'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "5a7876c77e1385779833",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "fact_iot"
+              }
+            },
+            "Property": "S08 Meta Viajes %"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "b828be8421f081b40815",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "fact_iot"
+              }
+            },
+            "Property": "S08 Brecha Viajes pp"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "101e1a0aa407d9ab663f",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "fact_iot"
+              }
+            },
+            "Property": "S08 Estado Viajes"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}

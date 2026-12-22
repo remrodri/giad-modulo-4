@@ -1,0 +1,36 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "19e2fd8ef38b4898b475",
+  "position": {
+    "x": 35,
+    "y": 910,
+    "width": 1840,
+    "height": 110,
+    "z": 1000,
+    "tabOrder": 1000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Bandera 1 identifica un lote afectado. Las oportunidades son un subconjunto de los incumplimientos FEFO y de los lotes vencidos; no deben sumarse como beneficios independientes.",
+                    "textStyle": {
+                      "fontSize": "16pt",
+                      "color": "#16324F"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

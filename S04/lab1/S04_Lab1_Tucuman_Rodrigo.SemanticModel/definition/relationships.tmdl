@@ -1,0 +1,29 @@
+relationship 66bf80b6-602c-85f4-eea1-ccf86b6300ba
+	crossFilteringBehavior: bothDirections
+	fromCardinality: one
+	fromColumn: catalogo_tecnicos.id_activo_erp
+	toColumn: catalogo_activos.id_activo_erp
+
+relationship AutoDetected_937d5eeb-de25-4b63-b43d-bb4f3d340478
+	crossFilteringBehavior: bothDirections
+	fromCardinality: one
+	fromColumn: dim_activos_planta.id_activo_erp
+	toColumn: catalogo_activos.id_activo_erp
+
+relationship AutoDetected_38f1156b-f4e3-4df1-b114-da4036e44204
+	isActive: false
+	fromColumn: catalogo_tecnicos.id_activo_planta
+	toColumn: dim_activos_planta.id_activo_planta
+
+relationship 5a9d4b9f-0520-ae58-973a-2ab5b09289dc
+	fromColumn: telemetria.id_activo
+	toColumn: dim_activos_planta.id_activo_planta
+
+relationship 8b44b4ce-ac8b-5b5a-b1cd-1adabdd803dd
+	fromColumn: produccion.id_activo
+	toColumn: catalogo_activos.id_activo_erp
+
+relationship beb3bb3a-b653-74c7-961f-95e52ffe2af5
+	fromColumn: fact_ordenes_silver.id_activo
+	toColumn: catalogo_activos.id_activo_erp
+

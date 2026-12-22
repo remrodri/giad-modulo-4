@@ -1,0 +1,98 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "c57158384876bd2294b4",
+  "position": {
+    "x": 566,
+    "y": 130,
+    "z": 6000,
+    "height": 190,
+    "width": 520,
+    "tabOrder": 6000
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_inventory_tracking_silver"
+                    }
+                  },
+                  "Property": "Merma %"
+                }
+              },
+              "queryRef": "andinalog_inventory_tracking_silver.Merma %",
+              "nativeQueryRef": "Merma",
+              "displayName": "Merma"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_inventory_tracking_silver"
+                    }
+                  },
+                  "Property": "Meta Merma %"
+                }
+              },
+              "queryRef": "andinalog_inventory_tracking_silver.Meta Merma %",
+              "nativeQueryRef": "Meta",
+              "displayName": "Meta"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_inventory_tracking_silver"
+                    }
+                  },
+                  "Property": "Brecha Merma %"
+                }
+              },
+              "queryRef": "andinalog_inventory_tracking_silver.Brecha Merma %",
+              "nativeQueryRef": "Brecha",
+              "displayName": "Brecha"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_inventory_tracking_silver"
+                    }
+                  },
+                  "Property": "Estado Merma %"
+                }
+              },
+              "queryRef": "andinalog_inventory_tracking_silver.Estado Merma %",
+              "nativeQueryRef": "Estado",
+              "displayName": "Estado"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "general": [
+        {
+          "properties": {
+            "altText": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Porcentaje de merma sobre cantidad ingresada. Meta 5 %, verde hasta 5 % y rojo sobre 8 %.'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,32 @@
+relationship d507b5ed-5a80-4975-acce-9035b5390b74
+	fromColumn: andinalog_iot_telemetry_silver.producto_id
+	toColumn: andinalog_productos_silver.producto_id
+
+relationship 676ee1b2-7c88-4f2c-bef7-b656d61a7928
+	fromColumn: andinalog_iot_telemetry_silver.camion_id
+	toColumn: andinalog_flota_silver.camion_id
+
+relationship b79dc9e8-0227-4b98-bef8-e427b17f0fc4
+	fromColumn: andinalog_iot_telemetry_silver.fecha_lectura
+	toColumn: dim_fecha.Date
+
+relationship 440bdc62-e7a4-4f1a-8d69-b375f50bd6bd
+	fromColumn: andinalog_inventory_tracking_silver.producto_id
+	toColumn: andinalog_productos_silver.producto_id
+
+relationship 87a5fb5e-98d2-4cc1-866b-fb62d27ff757
+	fromColumn: andinalog_inventory_tracking_silver.centro_distribucion
+	toColumn: dim_centro.centro
+
+relationship dd573755-f58c-423c-b4fb-9f957dc0b6d2
+	fromColumn: andinalog_inventory_tracking_silver.fecha_ingreso
+	toColumn: dim_fecha.Date
+
+relationship ef83041d-8241-40a4-8dcb-539881da4d45
+	fromColumn: andinalog_warehouse_costs_silver.centro_distribucion
+	toColumn: dim_centro.centro
+
+relationship 42e6199c-057a-4c6c-93ca-b20d19648ed6
+	fromColumn: andinalog_flota_silver.centro_distribucion_base
+	toColumn: dim_centro.centro
+

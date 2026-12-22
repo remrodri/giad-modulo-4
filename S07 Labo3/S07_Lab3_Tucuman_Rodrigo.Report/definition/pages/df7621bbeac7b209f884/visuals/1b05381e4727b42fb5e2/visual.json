@@ -1,0 +1,55 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "1b05381e4727b42fb5e2",
+  "position": {
+    "x": 10,
+    "y": 142,
+    "z": 1000,
+    "height": 88,
+    "width": 280,
+    "tabOrder": 1000
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_produccion_turno"
+                    }
+                  },
+                  "Property": "Minutos Operativos"
+                }
+              },
+              "queryRef": "fact_produccion_turno.Minutos Operativos",
+              "nativeQueryRef": "Minutos Operativos"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "fact_produccion_turno"
+                  }
+                },
+                "Property": "Minutos Operativos"
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": true
+      }
+    }
+  }
+}

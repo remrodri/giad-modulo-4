@@ -1,0 +1,156 @@
+table EXC_IoT_SinCamion
+	lineageTag: 57ae36b2-c98c-4a51-bf99-7b1a5bf7333a
+
+	column timestamp
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 0380bc66-ab1f-44e2-a5ba-7ae55d46a105
+		summarizeBy: none
+		sourceColumn: timestamp
+
+		annotation SummarizationSetBy = Automatic
+
+	column viaje_id
+		dataType: string
+		lineageTag: 73cbafc1-f3aa-442a-b8f8-8e633f0a48c6
+		summarizeBy: none
+		sourceColumn: viaje_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column order_id
+		dataType: string
+		lineageTag: b2c92a1a-f381-4380-a5a8-469e7bfb8d0b
+		summarizeBy: none
+		sourceColumn: order_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column camion_id
+		dataType: string
+		lineageTag: b8a0a30c-9fc7-4dec-b9ea-dff2e225237d
+		summarizeBy: none
+		sourceColumn: camion_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column producto_id
+		dataType: string
+		lineageTag: 96be1d84-38de-4dee-bd20-cf7127997a53
+		summarizeBy: none
+		sourceColumn: producto_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column temperatura_cabina_c
+		dataType: double
+		lineageTag: 0e06c6f5-8bbe-4a85-b9a7-336447d73b89
+		summarizeBy: sum
+		sourceColumn: temperatura_cabina_c
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column temp_unit
+		dataType: string
+		lineageTag: 931b5265-4035-4408-b056-d0106486a091
+		summarizeBy: none
+		sourceColumn: temp_unit
+
+		annotation SummarizationSetBy = Automatic
+
+	column humedad_cabina_pct
+		dataType: double
+		lineageTag: ca2e54b1-af6c-4a03-a898-20b6df977280
+		summarizeBy: sum
+		sourceColumn: humedad_cabina_pct
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column desviacion_termica_flag
+		dataType: int64
+		formatString: 0
+		lineageTag: 14c6086d-bf0a-457d-9444-d82472ba5ad4
+		summarizeBy: sum
+		sourceColumn: desviacion_termica_flag
+
+		annotation SummarizationSetBy = Automatic
+
+	column desviacion_proximos_60min_flag
+		dataType: int64
+		formatString: 0
+		lineageTag: d8ab9c69-5b9a-42ed-ada6-2ca52c35f8e0
+		summarizeBy: sum
+		sourceColumn: desviacion_proximos_60min_flag
+
+		annotation SummarizationSetBy = Automatic
+
+	column temperatura_ambiente_c
+		dataType: double
+		lineageTag: bd0d8b6d-aeaa-4e52-ad9f-54bb181073ac
+		summarizeBy: sum
+		sourceColumn: temperatura_ambiente_c
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column puerta_abierta_flag
+		dataType: int64
+		formatString: 0
+		lineageTag: a95b2464-2087-499d-98bb-7e784ac7ee3b
+		summarizeBy: sum
+		sourceColumn: puerta_abierta_flag
+
+		annotation SummarizationSetBy = Automatic
+
+	column setpoint_c
+		dataType: double
+		lineageTag: 533c2ce7-212a-4f89-8ee6-1aca19076000
+		summarizeBy: sum
+		sourceColumn: setpoint_c
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column minutos_desde_despacho
+		dataType: int64
+		formatString: 0
+		lineageTag: 3b3e710f-bad4-4bbf-994c-936eb1fd32d4
+		summarizeBy: sum
+		sourceColumn: minutos_desde_despacho
+
+		annotation SummarizationSetBy = Automatic
+
+	column particion_modelo
+		dataType: string
+		lineageTag: 72494973-9d1d-4216-b045-f9e98c075f3d
+		summarizeBy: none
+		sourceColumn: particion_modelo
+
+		annotation SummarizationSetBy = Automatic
+
+	column control_telemetria
+		dataType: string
+		lineageTag: f17923b4-aed6-4dc8-9167-12419302c267
+		summarizeBy: none
+		sourceColumn: control_telemetria
+
+		annotation SummarizationSetBy = Automatic
+
+	partition EXC_IoT_SinCamion = m
+		mode: import
+		source =
+				let
+				    Origen = Table.NestedJoin(andinalog_iot_telemetry_silver, {"camion_id"}, andinalog_flota_silver, {"camion_id"}, "andinalog_flota_silver", JoinKind.LeftAnti)
+				in
+				    Origen
+
+	annotation PBI_NavigationStepName = Navegación
+
+	annotation PBI_ResultType = Table
+

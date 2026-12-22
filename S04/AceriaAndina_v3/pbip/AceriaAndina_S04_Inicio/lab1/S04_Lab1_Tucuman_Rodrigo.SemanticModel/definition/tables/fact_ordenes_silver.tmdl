@@ -1,0 +1,104 @@
+table fact_ordenes_silver
+	lineageTag: 3799b17f-b264-5f75-b461-348673c2a499
+
+	column id_orden
+		dataType: string
+		lineageTag: f8a8019f-ffaa-5edc-86b6-d95a171a91d0
+		summarizeBy: none
+		sourceColumn: id_orden
+
+		annotation SummarizationSetBy = Automatic
+
+	column id_activo
+		dataType: string
+		lineageTag: d2b06e15-bfb2-5c19-bde6-23407f996fd9
+		summarizeBy: none
+		sourceColumn: id_activo
+
+		annotation SummarizationSetBy = Automatic
+
+	column fecha_apertura
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: 48163f19-c7c7-5e4d-9fce-6cb76fb4f307
+		summarizeBy: none
+		sourceColumn: fecha_apertura
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column fecha_cierre
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: d8c89438-43fa-5dd0-ac46-61e98bc7693f
+		summarizeBy: none
+		sourceColumn: fecha_cierre
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column tipo_orden
+		dataType: string
+		lineageTag: 265403b9-bfdd-5787-9636-2045869f7dfd
+		summarizeBy: none
+		sourceColumn: tipo_orden
+
+		annotation SummarizationSetBy = Automatic
+
+	column estado
+		dataType: string
+		lineageTag: a19094f9-abd6-56c8-b18e-f344b5d0e41f
+		summarizeBy: none
+		sourceColumn: estado
+
+		annotation SummarizationSetBy = Automatic
+
+	column horas_parada
+		dataType: double
+		lineageTag: fcf9d3d5-38f6-5352-9c35-df10ff088c94
+		summarizeBy: sum
+		sourceColumn: horas_parada
+
+		annotation SummarizationSetBy = Automatic
+
+	column tarifa_hora_bs
+		dataType: int64
+		formatString: 0
+		lineageTag: 9d72806e-c806-5039-b53a-2d674011226e
+		summarizeBy: sum
+		sourceColumn: tarifa_hora_bs
+
+		annotation SummarizationSetBy = Automatic
+
+	column costo_bs
+		dataType: int64
+		formatString: 0
+		lineageTag: 3cf8c592-fd26-5f2a-8fd2-60df41e6d9e5
+		summarizeBy: sum
+		sourceColumn: costo_bs
+
+		annotation SummarizationSetBy = Automatic
+
+	column responsable
+		dataType: string
+		lineageTag: 33a3ce3d-44b5-559d-a027-ab4bd4ccc973
+		summarizeBy: none
+		sourceColumn: responsable
+
+		annotation SummarizationSetBy = Automatic
+
+	partition fact_ordenes_silver = m
+		mode: import
+		source =
+				let
+				    Origen = Csv.Document(File.Contents(RutaCrudo & "fact_ordenes_silver.csv"), [Delimiter = ",", Columns = 10, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Encabezados = Table.PromoteHeaders(Origen, [PromoteAllScalars = true]),
+				    TiposFecha = Table.TransformColumnTypes(Encabezados, {{"fecha_apertura", type date}, {"fecha_cierre", type date}}, "es-BO"),
+				    Tipos = Table.TransformColumnTypes(TiposFecha, {{"id_orden", type text}, {"id_activo", type text}, {"tipo_orden", type text}, {"estado", type text}, {"horas_parada", type number}, {"tarifa_hora_bs", Int64.Type}, {"costo_bs", Int64.Type}, {"responsable", type text}}, "en-US")
+				in
+				    Tipos
+
+	annotation PBI_ResultType = Table
+

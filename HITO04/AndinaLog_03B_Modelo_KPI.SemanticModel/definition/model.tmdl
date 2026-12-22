@@ -1,0 +1,23 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+	valueFilterBehavior: independent
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 0
+
+annotation PBI_QueryOrder = ["RutaSilver","andinalog_iot_telemetry_silver","andinalog_inventory_tracking_silver","andinalog_productos_silver","andinalog_flota_silver","andinalog_warehouse_costs_silver"]
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table andinalog_flota_silver
+ref table andinalog_iot_telemetry_silver
+ref table andinalog_productos_silver
+ref table andinalog_inventory_tracking_silver
+ref table andinalog_warehouse_costs_silver
+
+ref cultureInfo en-US
+

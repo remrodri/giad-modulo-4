@@ -1,0 +1,79 @@
+relationship AutoDetected_9b484e55-96c9-49fd-afe4-89637b2cebda
+	fromColumn: andinalog_iot_telemetry_silver.camion_id
+	toColumn: andinalog_flota_silver.camion_id
+
+relationship AutoDetected_3d517316-57bf-45f3-a291-cea2c536de44
+	fromColumn: andinalog_iot_telemetry_silver.producto_id
+	toColumn: andinalog_productos_silver.producto_id
+
+relationship AutoDetected_691cc90c-3cdd-4e8b-a298-801c03bc4f53
+	fromColumn: andinalog_inventory_tracking_silver.producto_id
+	toColumn: andinalog_productos_silver.producto_id
+
+relationship AutoDetected_85969b76-8aa8-42e8-a037-9a1b99519103
+	fromColumn: fact_iot.camion_id
+	toColumn: andinalog_flota_silver.camion_id
+
+relationship AutoDetected_b5efdb0f-4d3e-431f-8635-d8a944434a2b
+	fromColumn: fact_iot.producto_id
+	toColumn: andinalog_productos_silver.producto_id
+
+relationship AutoDetected_78d587aa-bf0e-44b3-8b30-893966d21873
+	fromColumn: fact_inventario.producto_id
+	toColumn: andinalog_productos_silver.producto_id
+
+relationship AutoDetected_f5fa6485-4e8c-43f9-97f2-10c7288a139f
+	fromColumn: andinalog_iot_telemetry_silver.camion_id
+	toColumn: dim_flota.camion_id
+
+relationship AutoDetected_451f203b-26b6-4a03-8991-2433478a5dbe
+	fromColumn: fact_iot.camion_id
+	toColumn: dim_flota.camion_id
+
+relationship AutoDetected_8a81c7ed-9b57-4d08-a306-1e9316899c27
+	fromColumn: andinalog_iot_telemetry_silver.producto_id
+	toColumn: dim_producto.producto_id
+
+relationship AutoDetected_a3e35610-2c7a-4bb6-ba46-8bdae81f569a
+	fromColumn: andinalog_inventory_tracking_silver.producto_id
+	toColumn: dim_producto.producto_id
+
+relationship AutoDetected_caa14d6c-9cda-4b5b-b660-074c9a1a34e3
+	fromColumn: fact_iot.producto_id
+	toColumn: dim_producto.producto_id
+
+relationship AutoDetected_66227015-20a5-4b4b-b952-e752aa3863ac
+	fromColumn: fact_inventario.producto_id
+	toColumn: dim_producto.producto_id
+
+relationship 99b0aa11-eea7-7217-9bfb-b04590c28b48
+	isActive: false
+	crossFilteringBehavior: bothDirections
+	fromCardinality: one
+	fromColumn: fact_inventario.movimiento_id
+	toColumn: andinalog_inventory_tracking_silver.movimiento_id
+
+relationship fa2560df-9d04-a44e-9387-43a6cdf4cbd6
+	fromColumn: fact_inventario.centro_distribucion
+	toColumn: dim_centro.centro
+
+relationship 51d40442-0ce4-3a90-8950-111550779e86
+	fromColumn: fact_costos_almacen.centro_distribucion
+	toColumn: dim_centro.centro
+
+relationship 9795a7cb-a7d8-cf5a-0070-e00f87cdd1f8
+	fromColumn: dim_flota.centro_distribucion_base
+	toColumn: dim_centro.centro
+
+relationship b0d2a20b-7ebc-8b88-ffc2-7e51a761f283
+	fromColumn: fact_iot.fecha
+	toColumn: dim_fecha.fecha
+
+relationship 7d6cc961-48fe-79d3-70fa-fd66cc579aa9
+	fromColumn: fact_inventario.fecha
+	toColumn: dim_fecha.fecha
+
+relationship 6476d8c0-4bff-065f-3faa-79ca2cd404cc
+	fromColumn: fact_costos_almacen.periodo_mes
+	toColumn: dim_fecha.fecha
+

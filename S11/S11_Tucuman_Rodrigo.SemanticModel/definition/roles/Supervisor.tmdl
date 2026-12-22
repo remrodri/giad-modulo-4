@@ -1,0 +1,21 @@
+role Supervisor
+	modelPermission: read
+
+	tablePermission dim_activo =
+			VAR u = USERPRINCIPALNAME ()
+			VAR r = LOOKUPVALUE ( dim_usuario_rls[rol], dim_usuario_rls[correo], u )
+			RETURN
+			    r = "Gerencia de planta"
+			    || ( r = "Jefe de área"
+			        && dim_activo[area] = LOOKUPVALUE ( dim_usuario_rls[area], dim_usuario_rls[correo], u ) )
+			    || dim_activo[id_activo] IN CALCULATETABLE ( VALUES ( dim_usuario_rls[id_activo] ), dim_usuario_rls[correo] = u )
+
+	tablePermission dim_turno =
+			VAR u = USERPRINCIPALNAME ()
+			VAR r = LOOKUPVALUE ( dim_usuario_rls[rol], dim_usuario_rls[correo], u )
+			RETURN
+			    r <> "Supervisor de turno"
+			    || dim_turno[turno] IN CALCULATETABLE ( VALUES ( dim_usuario_rls[turno] ), dim_usuario_rls[correo] = u )
+
+	annotation PBI_Id = 53dcf9e755cc4b8a90ea50c5406781a1
+

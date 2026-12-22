@@ -1,0 +1,53 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "e53c149536ca4ebcba64",
+  "position": {
+    "x": 35,
+    "y": 130,
+    "width": 1820,
+    "height": 180,
+    "z": 1000,
+    "tabOrder": 1000
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_inventory_tracking_silver"
+                    }
+                  },
+                  "Property": "S12 FEFO Lotes"
+                }
+              },
+              "queryRef": "andinalog_inventory_tracking_silver.S12 FEFO Lotes",
+              "nativeQueryRef": "S12 FEFO Lotes",
+              "displayName": "S12 FEFO Lotes"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_inventory_tracking_silver"
+                    }
+                  },
+                  "Property": "S12 FEFO Oportunidades"
+                }
+              },
+              "queryRef": "andinalog_inventory_tracking_silver.S12 FEFO Oportunidades",
+              "nativeQueryRef": "S12 FEFO Oportunidades",
+              "displayName": "S12 FEFO Oportunidades"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

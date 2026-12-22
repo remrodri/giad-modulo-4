@@ -1,0 +1,53 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "e53c149536ca4ebcba64",
+  "position": {
+    "x": 35,
+    "y": 130,
+    "width": 1820,
+    "height": 180,
+    "z": 1000,
+    "tabOrder": 1000
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_inventory_tracking_silver"
+                    }
+                  },
+                  "Property": "Casos Incumplimiento FEFO"
+                }
+              },
+              "queryRef": "andinalog_inventory_tracking_silver.Casos Incumplimiento FEFO",
+              "nativeQueryRef": "Casos Incumplimiento FEFO",
+              "displayName": "Casos Incumplimiento FEFO"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_inventory_tracking_silver"
+                    }
+                  },
+                  "Property": "Oportunidades FEFO antes de vencer"
+                }
+              },
+              "queryRef": "andinalog_inventory_tracking_silver.Oportunidades FEFO antes de vencer",
+              "nativeQueryRef": "Oportunidades FEFO antes de vencer",
+              "displayName": "Oportunidades FEFO antes de vencer"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

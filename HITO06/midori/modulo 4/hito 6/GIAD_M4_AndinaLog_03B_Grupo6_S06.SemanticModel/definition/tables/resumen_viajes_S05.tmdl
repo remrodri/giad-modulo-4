@@ -1,0 +1,31 @@
+table resumen_viajes_S05
+	lineageTag: af95e4a9-0182-4d7f-a8a1-ebcdba85cccd
+
+	column viaje_id
+		dataType: string
+		lineageTag: d3f60eed-a71d-483b-9277-a567fe648368
+		summarizeBy: none
+		sourceColumn: viaje_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column Tiene_Desviacion
+		dataType: int64
+		formatString: 0
+		lineageTag: 6d58786f-1bf4-4e24-a5df-d505a39a765b
+		summarizeBy: sum
+		sourceColumn: Tiene_Desviacion
+
+		annotation SummarizationSetBy = Automatic
+
+	partition resumen_viajes_S05 = m
+		mode: import
+		source =
+				let
+				  Origen = andinalog_iot_telemetry_silver,
+				  #"Filas agrupadas" = Table.Group(Origen, {"viaje_id"}, {{"Tiene_Desviacion", each List.Max([desviacion_termica_flag]), type nullable Int64.Type}})
+				in
+				  #"Filas agrupadas"
+
+	annotation PBI_ResultType = Table
+

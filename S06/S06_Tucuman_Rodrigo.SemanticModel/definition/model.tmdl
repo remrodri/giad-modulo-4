@@ -1,0 +1,22 @@
+model Model
+	culture: es-ES
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: es-ES
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 0
+
+annotation PBI_QueryOrder = ["RutaCrudo","produccion","telemetria","catalogo_activos","fact_ordenes_silver","produccion_dia_activo","exc_ordenes_sin_activo","dim_activo","dim_turno","fact_produccion_turno"]
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table telemetria
+ref table fact_ordenes_silver
+ref table produccion_dia_activo
+ref table dim_activo
+ref table dim_turno
+ref table dim_fecha
+ref table fact_produccion_turno
+

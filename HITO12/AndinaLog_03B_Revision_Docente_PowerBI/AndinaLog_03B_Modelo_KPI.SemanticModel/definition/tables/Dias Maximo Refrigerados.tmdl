@@ -1,0 +1,26 @@
+table 'Dias Maximo Refrigerados'
+	lineageTag: b649f6bd-7007-45b3-9f71-ea3326426362
+
+	measure 'Valor Dias Maximo Refrigerados' = SELECTEDVALUE('Dias Maximo Refrigerados'[Dias Maximo Refrigerados], 30)
+		formatString: 0 "dias"
+		lineageTag: f569203e-e6c0-49ca-90ac-2cb00458292e
+
+	column 'Dias Maximo Refrigerados'
+		formatString: 0
+		lineageTag: 76d1a675-9226-447a-9f4b-d85517bb97b1
+		summarizeBy: none
+		sourceColumn: [Value]
+
+		extendedProperty ParameterMetadata =
+				{
+				  "version": 0
+				}
+
+		annotation SummarizationSetBy = User
+
+	partition 'Dias Maximo Refrigerados' = calculated
+		mode: import
+		source = GENERATESERIES(25, 44, 1)
+
+	annotation PBI_Id = a8a67de39ccd4389a6cf87a56d35815c
+

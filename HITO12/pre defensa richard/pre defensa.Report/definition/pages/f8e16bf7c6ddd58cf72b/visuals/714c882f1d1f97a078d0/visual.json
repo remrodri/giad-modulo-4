@@ -1,0 +1,164 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "714c882f1d1f97a078d0",
+  "position": {
+    "x": 37.000045776367188,
+    "y": 159.49996948242188,
+    "z": 2,
+    "height": 192.5,
+    "width": 1057.5,
+    "tabOrder": 2
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_iot_telemetry_silver"
+                    }
+                  },
+                  "Property": "Prob Desviacion Observada 0.5"
+                }
+              },
+              "queryRef": "andinalog_iot_telemetry_silver.Prob Desviacion Observada 0.5",
+              "nativeQueryRef": "Prob Desviacion Observada 0.5"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_iot_telemetry_silver"
+                    }
+                  },
+                  "Property": "Cobertura Observada 0.5"
+                }
+              },
+              "queryRef": "andinalog_iot_telemetry_silver.Cobertura Observada 0.5",
+              "nativeQueryRef": "Cobertura Observada 0.5"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_iot_telemetry_silver"
+                    }
+                  },
+                  "Property": "Precision Regla 2"
+                }
+              },
+              "queryRef": "andinalog_iot_telemetry_silver.Precision Regla 2",
+              "nativeQueryRef": "Precision Regla 2"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_iot_telemetry_silver"
+                    }
+                  },
+                  "Property": "Cobertura Regla 2"
+                }
+              },
+              "queryRef": "andinalog_iot_telemetry_silver.Cobertura Regla 2",
+              "nativeQueryRef": "Cobertura Regla 2"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_iot_telemetry_silver"
+                    }
+                  },
+                  "Property": "Precision Regla 3 Combinada"
+                }
+              },
+              "queryRef": "andinalog_iot_telemetry_silver.Precision Regla 3 Combinada",
+              "nativeQueryRef": "Precision Regla 3 Combinada"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_iot_telemetry_silver"
+                    }
+                  },
+                  "Property": "Cobertura Regla 3 Combinada"
+                }
+              },
+              "queryRef": "andinalog_iot_telemetry_silver.Cobertura Regla 3 Combinada",
+              "nativeQueryRef": "Cobertura Regla 3 Combinada"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Comparación de Reglas de Alerta Térmica en Ruta'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "20D"
+                }
+              }
+            },
+            "bold": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Regla 1 (Variación 0,5 °C) vs Regla 2 (Actual) vs Regla 3 (Combinada)'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "15D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "01e76e3976c092db62bb",
+  "position": {
+    "x": 546.25,
+    "y": 50,
+    "z": 9000,
+    "height": 165.83333333333334,
+    "width": 538.33333333333337,
+    "tabOrder": 9000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Recomendación: validar antes de aprobar la inversión INV-01."
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Para recuperar la inversión de USD 12.500 en un máximo de 12 meses, se requiere un beneficio anual de al menos USD 12.500, equivalente al 52,08 % del beneficio estimado. Con los pasos del simulador, el primer nivel que cumple es 55 %."
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Falta comprobar mediante una prueba piloto que el ahorro anual sea sostenible y cuantificar los costos de instalación, capacitación y mantenimiento. Si el beneficio anual, descontando estos costos, queda por debajo del umbral, se debe revisar la aprobación."
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

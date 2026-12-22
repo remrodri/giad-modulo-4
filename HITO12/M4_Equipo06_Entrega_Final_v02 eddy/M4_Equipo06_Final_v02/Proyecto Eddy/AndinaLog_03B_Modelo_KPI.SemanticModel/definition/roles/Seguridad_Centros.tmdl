@@ -1,0 +1,17 @@
+role Seguridad_Centros
+	modelPermission: read
+
+	tablePermission dim_centro =
+			VAR u = USERPRINCIPALNAME ()
+			RETURN
+			    LOOKUPVALUE ( usuarios_rls[rol], usuarios_rls[correo], u ) = "Gerencia"
+			    || dim_centro[centro] IN
+			        CALCULATETABLE (
+			            VALUES ( usuarios_rls[valor_autorizado] ),
+			            usuarios_rls[correo] = u
+			        )
+
+	tablePermission usuarios_rls = usuarios_rls[correo] = USERPRINCIPALNAME()
+
+	annotation PBI_Id = 6af073f37ed24e34a609a545d9b39b29
+

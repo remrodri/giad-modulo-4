@@ -1,0 +1,8 @@
+{
+  "version": "4.0",
+  "datasetReference": {
+    "byPath": {
+      "path": "../GIAD_M4_AndinaLog_03B_Grupo6_S02.SemanticModel"
+    }
+  }
+}

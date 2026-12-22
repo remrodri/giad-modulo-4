@@ -1,0 +1,2200 @@
+timestamp,turno,camion_id,mensaje
+2025-05-09,C,CAM-053,Demora por tráfico
+2024-09-17,A,CAM-004,Se verificó cierre de puerta
+2024-04-24,B,CAM-082,Entrega completada sin novedad
+2025-06-30,B,CAM-015,Cliente reportó temperatura fuera de rango
+2025-06-28,A,CAM-008,Se verificó cierre de puerta
+2025-06-03,A,CAM-018,Cliente reportó temperatura fuera de rango
+2024-06-15,B,CAM-095,Se verificó cierre de puerta
+2024-11-22,C,CAM-055,Revisión del sistema de frío
+2024-05-27,C,CAM-025,Demora por tráfico
+2024-11-20,B,CAM-081,Cliente reportó temperatura fuera de rango
+2024-09-24,C,CAM-052,Cliente reportó temperatura fuera de rango
+2024-12-18,C,CAM-007,Demora por tráfico
+2024-10-04,C,CAM-045,Revisión del sistema de frío
+2024-11-16,B,CAM-070,Cliente reportó temperatura fuera de rango
+2025-08-28,B,CAM-070,Se verificó cierre de puerta
+2025-12-01,C,CAM-041,Se verificó cierre de puerta
+2025-05-20,C,CAM-020,Entrega completada sin novedad
+2025-06-01,A,CAM-084,Entrega completada sin novedad
+2024-12-21,B,CAM-074,Revisión del sistema de frío
+2024-03-17,A,CAM-045,Cliente reportó temperatura fuera de rango
+2024-04-15,C,CAM-017,Entrega completada sin novedad
+2025-06-03,B,CAM-053,Cliente reportó temperatura fuera de rango
+2025-03-24,C,CAM-051,Se verificó cierre de puerta
+2024-02-15,A,CAM-079,Se verificó cierre de puerta
+2025-07-10,B,CAM-084,Entrega completada sin novedad
+2024-07-25,A,CAM-086,Entrega completada sin novedad
+2025-03-29,B,CAM-011,Revisión del sistema de frío
+2024-06-24,A,CAM-046,Se verificó cierre de puerta
+2025-09-25,C,CAM-014,Entrega completada sin novedad
+2024-01-26,C,CAM-044,Se verificó cierre de puerta
+2025-05-26,B,CAM-080,Demora por tráfico
+2024-10-30,C,CAM-038,Demora por tráfico
+2025-03-16,B,CAM-040,Demora por tráfico
+2024-08-06,A,CAM-086,Cliente reportó temperatura fuera de rango
+2025-10-30,C,CAM-023,Se verificó cierre de puerta
+2024-07-25,C,CAM-020,Se verificó cierre de puerta
+2025-11-15,B,CAM-087,Cliente reportó temperatura fuera de rango
+2024-10-14,B,CAM-058,Se verificó cierre de puerta
+2025-02-04,A,CAM-018,Entrega completada sin novedad
+2025-09-22,C,CAM-075,Se verificó cierre de puerta
+2025-04-17,C,CAM-055,Cliente reportó temperatura fuera de rango
+2024-01-24,B,CAM-096,Entrega completada sin novedad
+2024-09-25,B,CAM-085,Revisión del sistema de frío
+2024-01-03,C,CAM-007,Entrega completada sin novedad
+2025-01-08,B,CAM-050,Demora por tráfico
+2025-03-11,B,CAM-009,Revisión del sistema de frío
+2025-08-29,A,CAM-016,Entrega completada sin novedad
+2024-01-04,B,CAM-009,Revisión del sistema de frío
+2025-11-02,A,CAM-096,Demora por tráfico
+2025-02-05,A,CAM-047,Cliente reportó temperatura fuera de rango
+2025-03-13,C,CAM-056,Cliente reportó temperatura fuera de rango
+2025-05-19,B,CAM-033,Entrega completada sin novedad
+2024-05-25,C,CAM-083,Demora por tráfico
+2024-11-19,C,CAM-052,Demora por tráfico
+2024-02-08,A,CAM-094,Demora por tráfico
+2025-01-25,B,CAM-029,Entrega completada sin novedad
+2025-07-05,B,CAM-082,Entrega completada sin novedad
+2025-11-01,A,CAM-097,Cliente reportó temperatura fuera de rango
+2025-06-17,B,CAM-081,Cliente reportó temperatura fuera de rango
+2025-01-15,C,CAM-083,Demora por tráfico
+2025-11-10,B,CAM-096,Demora por tráfico
+2024-10-06,C,CAM-061,Revisión del sistema de frío
+2024-07-07,A,CAM-005,Cliente reportó temperatura fuera de rango
+2025-09-21,C,CAM-073,Se verificó cierre de puerta
+2025-07-06,C,CAM-029,Revisión del sistema de frío
+2025-07-05,C,CAM-085,Revisión del sistema de frío
+2024-01-02,C,CAM-027,Se verificó cierre de puerta
+2024-06-10,C,CAM-001,Entrega completada sin novedad
+2025-06-23,A,CAM-027,Cliente reportó temperatura fuera de rango
+2025-12-16,A,CAM-061,Se verificó cierre de puerta
+2024-07-03,B,CAM-083,Revisión del sistema de frío
+2024-09-07,C,CAM-043,Cliente reportó temperatura fuera de rango
+2025-11-09,B,CAM-033,Se verificó cierre de puerta
+2024-05-14,C,CAM-039,Entrega completada sin novedad
+2024-07-29,C,CAM-055,Revisión del sistema de frío
+2024-03-17,A,CAM-018,Cliente reportó temperatura fuera de rango
+2025-03-15,C,CAM-078,Se verificó cierre de puerta
+2024-02-07,C,CAM-082,Entrega completada sin novedad
+2025-01-14,A,CAM-019,Entrega completada sin novedad
+2024-01-24,B,CAM-040,Revisión del sistema de frío
+2024-03-26,B,CAM-072,Entrega completada sin novedad
+2024-01-09,B,CAM-049,Entrega completada sin novedad
+2024-03-02,A,CAM-005,Revisión del sistema de frío
+2024-01-16,A,CAM-039,Cliente reportó temperatura fuera de rango
+2024-07-14,A,CAM-018,Cliente reportó temperatura fuera de rango
+2025-08-02,C,CAM-031,Se verificó cierre de puerta
+2024-05-14,B,CAM-081,Cliente reportó temperatura fuera de rango
+2025-05-28,B,CAM-083,Demora por tráfico
+2025-12-30,B,CAM-056,Revisión del sistema de frío
+2025-09-23,C,CAM-020,Revisión del sistema de frío
+2025-06-09,B,CAM-063,Demora por tráfico
+2025-09-27,B,CAM-076,Entrega completada sin novedad
+2024-11-30,C,CAM-069,Revisión del sistema de frío
+2024-12-15,A,CAM-090,Revisión del sistema de frío
+2024-11-06,B,CAM-049,Revisión del sistema de frío
+2024-02-15,B,CAM-044,Demora por tráfico
+2024-08-10,C,CAM-085,Demora por tráfico
+2025-07-14,C,CAM-080,Cliente reportó temperatura fuera de rango
+2024-01-26,C,CAM-100,Revisión del sistema de frío
+2025-03-19,A,CAM-088,Entrega completada sin novedad
+2024-07-25,C,CAM-051,Se verificó cierre de puerta
+2025-03-16,A,CAM-044,Entrega completada sin novedad
+2024-09-12,B,CAM-007,Cliente reportó temperatura fuera de rango
+2024-08-01,C,CAM-097,Demora por tráfico
+2024-10-22,C,CAM-071,Demora por tráfico
+2025-11-30,C,CAM-021,Se verificó cierre de puerta
+2024-04-18,C,CAM-070,Demora por tráfico
+2024-04-16,C,CAM-012,Demora por tráfico
+2024-09-07,A,CAM-085,Revisión del sistema de frío
+2024-01-31,C,CAM-095,Demora por tráfico
+2024-03-12,C,CAM-059,Cliente reportó temperatura fuera de rango
+2024-02-06,C,CAM-074,Se verificó cierre de puerta
+2025-01-06,B,CAM-075,Demora por tráfico
+2024-12-06,C,CAM-016,Entrega completada sin novedad
+2024-07-26,A,CAM-050,Se verificó cierre de puerta
+2025-04-15,C,CAM-056,Demora por tráfico
+2024-07-30,C,CAM-091,Demora por tráfico
+2024-11-01,B,CAM-059,Revisión del sistema de frío
+2025-08-31,C,CAM-079,Revisión del sistema de frío
+2025-11-12,A,CAM-088,Cliente reportó temperatura fuera de rango
+2024-01-15,A,CAM-049,Se verificó cierre de puerta
+2025-01-05,C,CAM-031,Cliente reportó temperatura fuera de rango
+2025-12-22,A,CAM-066,Se verificó cierre de puerta
+2025-01-15,C,CAM-001,Se verificó cierre de puerta
+2025-10-14,B,CAM-074,Entrega completada sin novedad
+2025-03-29,B,CAM-095,Demora por tráfico
+2025-11-18,B,CAM-077,Demora por tráfico
+2025-12-26,B,CAM-031,Se verificó cierre de puerta
+2025-03-20,B,CAM-042,Se verificó cierre de puerta
+2025-07-02,C,CAM-033,Se verificó cierre de puerta
+2025-09-30,C,CAM-017,Demora por tráfico
+2024-01-19,B,CAM-068,Entrega completada sin novedad
+2025-04-04,A,CAM-038,Entrega completada sin novedad
+2024-08-11,B,CAM-088,Cliente reportó temperatura fuera de rango
+2025-04-08,C,CAM-001,Revisión del sistema de frío
+2025-02-07,B,CAM-060,Demora por tráfico
+2024-06-05,C,CAM-067,Entrega completada sin novedad
+2024-11-24,C,CAM-025,Revisión del sistema de frío
+2024-10-07,A,CAM-065,Revisión del sistema de frío
+2024-06-12,A,CAM-039,Demora por tráfico
+2024-04-04,B,CAM-061,Entrega completada sin novedad
+2025-06-09,A,CAM-014,Entrega completada sin novedad
+2024-02-26,C,CAM-017,Se verificó cierre de puerta
+2025-07-23,A,CAM-071,Entrega completada sin novedad
+2025-11-02,A,CAM-017,Demora por tráfico
+2025-06-14,B,CAM-030,Demora por tráfico
+2025-01-27,C,CAM-060,Revisión del sistema de frío
+2025-12-29,A,CAM-042,Revisión del sistema de frío
+2025-03-05,C,CAM-070,Revisión del sistema de frío
+2025-12-01,C,CAM-033,Entrega completada sin novedad
+2024-03-28,C,CAM-048,Se verificó cierre de puerta
+2025-03-03,A,CAM-067,Cliente reportó temperatura fuera de rango
+2025-10-16,B,CAM-007,Entrega completada sin novedad
+2024-04-18,C,CAM-079,Cliente reportó temperatura fuera de rango
+2024-05-03,C,CAM-097,Se verificó cierre de puerta
+2024-04-14,B,CAM-068,Cliente reportó temperatura fuera de rango
+2024-07-10,C,CAM-069,Demora por tráfico
+2025-12-03,B,CAM-030,Se verificó cierre de puerta
+2024-04-21,B,CAM-055,Entrega completada sin novedad
+2024-06-10,B,CAM-083,Se verificó cierre de puerta
+2024-01-28,A,CAM-061,Se verificó cierre de puerta
+2025-04-20,C,CAM-071,Entrega completada sin novedad
+2025-03-15,A,CAM-078,Revisión del sistema de frío
+2024-05-08,C,CAM-024,Demora por tráfico
+2024-01-01,A,CAM-063,Se verificó cierre de puerta
+2025-05-17,A,CAM-093,Demora por tráfico
+2025-09-19,A,CAM-040,Demora por tráfico
+2024-11-17,A,CAM-066,Entrega completada sin novedad
+2024-02-20,B,CAM-020,Demora por tráfico
+2024-06-26,B,CAM-007,Entrega completada sin novedad
+2025-03-10,B,CAM-076,Entrega completada sin novedad
+2024-08-15,A,CAM-050,Cliente reportó temperatura fuera de rango
+2025-07-19,A,CAM-004,Entrega completada sin novedad
+2025-12-25,C,CAM-076,Demora por tráfico
+2024-02-20,C,CAM-093,Cliente reportó temperatura fuera de rango
+2025-12-20,B,CAM-051,Demora por tráfico
+2024-11-01,A,CAM-100,Revisión del sistema de frío
+2024-09-12,C,CAM-047,Entrega completada sin novedad
+2025-02-08,C,CAM-045,Se verificó cierre de puerta
+2024-12-05,C,CAM-096,Se verificó cierre de puerta
+2025-12-14,C,CAM-028,Demora por tráfico
+2025-04-28,B,CAM-062,Cliente reportó temperatura fuera de rango
+2025-08-04,C,CAM-020,Se verificó cierre de puerta
+2024-11-08,C,CAM-061,Revisión del sistema de frío
+2025-08-15,A,CAM-096,Revisión del sistema de frío
+2025-11-12,A,CAM-030,Entrega completada sin novedad
+2024-07-19,A,CAM-056,Se verificó cierre de puerta
+2024-02-19,B,CAM-010,Cliente reportó temperatura fuera de rango
+2024-11-26,B,CAM-024,Se verificó cierre de puerta
+2024-08-24,A,CAM-053,Cliente reportó temperatura fuera de rango
+2025-09-14,A,CAM-018,Cliente reportó temperatura fuera de rango
+2024-10-11,A,CAM-066,Demora por tráfico
+2025-12-20,C,CAM-047,Se verificó cierre de puerta
+2024-02-08,B,CAM-041,Demora por tráfico
+2025-03-06,C,CAM-088,Se verificó cierre de puerta
+2025-07-22,B,CAM-063,Demora por tráfico
+2025-09-10,B,CAM-083,Cliente reportó temperatura fuera de rango
+2024-11-09,B,CAM-052,Entrega completada sin novedad
+2025-03-18,C,CAM-053,Demora por tráfico
+2024-07-13,A,CAM-012,Cliente reportó temperatura fuera de rango
+2025-06-22,A,CAM-046,Demora por tráfico
+2025-07-02,C,CAM-036,Entrega completada sin novedad
+2024-08-24,C,CAM-060,Demora por tráfico
+2024-08-19,A,CAM-072,Cliente reportó temperatura fuera de rango
+2024-02-07,A,CAM-083,Cliente reportó temperatura fuera de rango
+2024-03-07,A,CAM-010,Demora por tráfico
+2025-08-03,B,CAM-081,Se verificó cierre de puerta
+2025-09-09,B,CAM-012,Entrega completada sin novedad
+2024-05-11,A,CAM-011,Entrega completada sin novedad
+2025-11-05,B,CAM-004,Se verificó cierre de puerta
+2024-08-02,A,CAM-031,Demora por tráfico
+2024-09-21,A,CAM-076,Demora por tráfico
+2024-09-11,A,CAM-024,Demora por tráfico
+2025-11-28,C,CAM-004,Cliente reportó temperatura fuera de rango
+2025-01-28,C,CAM-036,Entrega completada sin novedad
+2025-09-11,B,CAM-019,Se verificó cierre de puerta
+2025-12-17,C,CAM-049,Cliente reportó temperatura fuera de rango
+2025-07-30,A,CAM-087,Cliente reportó temperatura fuera de rango
+2025-07-05,C,CAM-017,Se verificó cierre de puerta
+2025-02-11,C,CAM-012,Se verificó cierre de puerta
+2025-01-24,A,CAM-063,Se verificó cierre de puerta
+2024-07-21,B,CAM-092,Revisión del sistema de frío
+2024-12-21,A,CAM-039,Revisión del sistema de frío
+2025-04-08,A,CAM-010,Entrega completada sin novedad
+2025-11-07,A,CAM-081,Demora por tráfico
+2024-01-24,A,CAM-026,Revisión del sistema de frío
+2025-11-05,B,CAM-100,Entrega completada sin novedad
+2024-05-08,B,CAM-083,Entrega completada sin novedad
+2024-01-15,C,CAM-033,Se verificó cierre de puerta
+2024-09-09,C,CAM-034,Entrega completada sin novedad
+2024-04-11,A,CAM-014,Cliente reportó temperatura fuera de rango
+2024-11-09,C,CAM-070,Se verificó cierre de puerta
+2025-08-10,C,CAM-032,Se verificó cierre de puerta
+2025-03-15,C,CAM-055,Entrega completada sin novedad
+2025-09-25,B,CAM-078,Revisión del sistema de frío
+2024-12-28,A,CAM-044,Cliente reportó temperatura fuera de rango
+2024-05-25,A,CAM-010,Se verificó cierre de puerta
+2024-12-07,A,CAM-068,Cliente reportó temperatura fuera de rango
+2024-11-27,C,CAM-043,Cliente reportó temperatura fuera de rango
+2025-08-16,A,CAM-018,Demora por tráfico
+2025-02-09,B,CAM-044,Entrega completada sin novedad
+2024-05-18,C,CAM-093,Entrega completada sin novedad
+2024-01-15,C,CAM-010,Entrega completada sin novedad
+2024-02-01,A,CAM-070,Se verificó cierre de puerta
+2024-12-22,A,CAM-065,Entrega completada sin novedad
+2025-09-27,C,CAM-067,Demora por tráfico
+2025-08-06,C,CAM-084,Entrega completada sin novedad
+2025-07-27,A,CAM-039,Demora por tráfico
+2025-07-11,A,CAM-062,Entrega completada sin novedad
+2025-04-13,A,CAM-076,Revisión del sistema de frío
+2024-12-08,A,CAM-029,Demora por tráfico
+2025-06-27,C,CAM-015,Cliente reportó temperatura fuera de rango
+2024-04-08,B,CAM-035,Demora por tráfico
+2025-05-20,A,CAM-079,Cliente reportó temperatura fuera de rango
+2024-03-22,A,CAM-020,Se verificó cierre de puerta
+2025-09-13,B,CAM-048,Cliente reportó temperatura fuera de rango
+2024-04-21,C,CAM-039,Cliente reportó temperatura fuera de rango
+2025-08-15,B,CAM-076,Entrega completada sin novedad
+2024-09-22,C,CAM-088,Revisión del sistema de frío
+2025-01-08,A,CAM-025,Demora por tráfico
+2024-12-05,A,CAM-094,Demora por tráfico
+2024-10-13,C,CAM-007,Cliente reportó temperatura fuera de rango
+2025-03-26,B,CAM-073,Revisión del sistema de frío
+2024-08-02,B,CAM-037,Cliente reportó temperatura fuera de rango
+2024-06-11,C,CAM-046,Entrega completada sin novedad
+2025-12-12,C,CAM-057,Revisión del sistema de frío
+2024-10-19,C,CAM-015,Se verificó cierre de puerta
+2025-02-13,B,CAM-043,Se verificó cierre de puerta
+2025-08-19,B,CAM-078,Entrega completada sin novedad
+2025-03-22,A,CAM-028,Revisión del sistema de frío
+2024-09-11,B,CAM-042,Revisión del sistema de frío
+2025-07-12,B,CAM-083,Cliente reportó temperatura fuera de rango
+2024-10-27,A,CAM-091,Demora por tráfico
+2025-06-04,B,CAM-029,Demora por tráfico
+2025-11-03,C,CAM-090,Se verificó cierre de puerta
+2024-10-06,B,CAM-004,Demora por tráfico
+2025-05-17,B,CAM-059,Entrega completada sin novedad
+2024-02-16,A,CAM-017,Revisión del sistema de frío
+2025-04-06,A,CAM-038,Cliente reportó temperatura fuera de rango
+2025-08-21,C,CAM-054,Revisión del sistema de frío
+2024-07-31,A,CAM-029,Cliente reportó temperatura fuera de rango
+2025-07-13,C,CAM-053,Se verificó cierre de puerta
+2024-05-21,B,CAM-051,Se verificó cierre de puerta
+2025-01-10,C,CAM-060,Revisión del sistema de frío
+2025-09-06,B,CAM-008,Demora por tráfico
+2025-10-03,A,CAM-097,Se verificó cierre de puerta
+2025-08-04,B,CAM-023,Demora por tráfico
+2025-11-19,A,CAM-018,Demora por tráfico
+2024-06-05,C,CAM-091,Demora por tráfico
+2025-03-28,C,CAM-015,Demora por tráfico
+2025-12-09,A,CAM-039,Revisión del sistema de frío
+2024-09-22,C,CAM-062,Cliente reportó temperatura fuera de rango
+2025-01-27,C,CAM-005,Cliente reportó temperatura fuera de rango
+2024-10-29,A,CAM-030,Se verificó cierre de puerta
+2025-05-30,B,CAM-011,Demora por tráfico
+2024-12-25,B,CAM-036,Cliente reportó temperatura fuera de rango
+2024-08-17,C,CAM-004,Entrega completada sin novedad
+2024-09-22,B,CAM-029,Cliente reportó temperatura fuera de rango
+2025-06-29,B,CAM-059,Demora por tráfico
+2025-06-23,B,CAM-045,Demora por tráfico
+2024-11-19,A,CAM-061,Cliente reportó temperatura fuera de rango
+2025-12-09,A,CAM-031,Revisión del sistema de frío
+2025-07-14,B,CAM-038,Demora por tráfico
+2024-08-09,B,CAM-083,Revisión del sistema de frío
+2024-04-28,C,CAM-006,Se verificó cierre de puerta
+2024-06-30,C,CAM-071,Revisión del sistema de frío
+2025-10-21,C,CAM-062,Cliente reportó temperatura fuera de rango
+2025-10-05,B,CAM-090,Cliente reportó temperatura fuera de rango
+2024-09-03,B,CAM-024,Revisión del sistema de frío
+2025-08-02,B,CAM-039,Revisión del sistema de frío
+2025-04-15,C,CAM-008,Demora por tráfico
+2025-11-09,C,CAM-018,Cliente reportó temperatura fuera de rango
+2025-12-09,C,CAM-080,Se verificó cierre de puerta
+2024-12-07,C,CAM-068,Cliente reportó temperatura fuera de rango
+2025-07-20,A,CAM-094,Entrega completada sin novedad
+2024-11-24,C,CAM-036,Cliente reportó temperatura fuera de rango
+2025-04-06,A,CAM-060,Cliente reportó temperatura fuera de rango
+2024-01-27,C,CAM-027,Cliente reportó temperatura fuera de rango
+2024-01-04,A,CAM-048,Demora por tráfico
+2025-10-11,B,CAM-019,Revisión del sistema de frío
+2024-06-09,C,CAM-088,Demora por tráfico
+2025-11-15,C,CAM-022,Demora por tráfico
+2025-10-30,B,CAM-097,Se verificó cierre de puerta
+2025-10-05,C,CAM-095,Revisión del sistema de frío
+2025-08-08,A,CAM-035,Revisión del sistema de frío
+2024-12-07,C,CAM-003,Demora por tráfico
+2025-05-22,C,CAM-067,Revisión del sistema de frío
+2024-12-14,B,CAM-070,Revisión del sistema de frío
+2024-06-14,C,CAM-083,Demora por tráfico
+2024-06-13,A,CAM-087,Revisión del sistema de frío
+2024-04-16,B,CAM-025,Revisión del sistema de frío
+2024-06-24,B,CAM-042,Se verificó cierre de puerta
+2024-05-28,A,CAM-094,Revisión del sistema de frío
+2025-09-26,A,CAM-029,Demora por tráfico
+2024-03-04,A,CAM-043,Cliente reportó temperatura fuera de rango
+2025-12-09,A,CAM-065,Revisión del sistema de frío
+2025-09-23,A,CAM-089,Demora por tráfico
+2024-05-24,B,CAM-032,Entrega completada sin novedad
+2025-11-20,C,CAM-020,Entrega completada sin novedad
+2024-12-15,A,CAM-069,Entrega completada sin novedad
+2024-03-17,C,CAM-029,Se verificó cierre de puerta
+2025-11-30,C,CAM-028,Demora por tráfico
+2024-02-19,A,CAM-047,Se verificó cierre de puerta
+2025-03-12,A,CAM-010,Cliente reportó temperatura fuera de rango
+2025-07-30,A,CAM-020,Entrega completada sin novedad
+2025-03-01,B,CAM-016,Demora por tráfico
+2025-12-04,C,CAM-028,Se verificó cierre de puerta
+2024-11-10,A,CAM-001,Demora por tráfico
+2024-03-05,A,CAM-029,Demora por tráfico
+2025-12-04,B,CAM-069,Cliente reportó temperatura fuera de rango
+2025-09-17,C,CAM-014,Revisión del sistema de frío
+2025-04-27,A,CAM-014,Se verificó cierre de puerta
+2025-06-12,A,CAM-033,Entrega completada sin novedad
+2024-09-25,C,CAM-087,Revisión del sistema de frío
+2024-03-01,C,CAM-072,Cliente reportó temperatura fuera de rango
+2024-12-18,A,CAM-089,Cliente reportó temperatura fuera de rango
+2024-05-22,C,CAM-088,Revisión del sistema de frío
+2024-02-16,B,CAM-090,Demora por tráfico
+2025-08-12,A,CAM-065,Entrega completada sin novedad
+2024-11-24,C,CAM-016,Cliente reportó temperatura fuera de rango
+2024-11-08,C,CAM-097,Cliente reportó temperatura fuera de rango
+2025-12-05,B,CAM-084,Se verificó cierre de puerta
+2024-11-14,A,CAM-057,Cliente reportó temperatura fuera de rango
+2024-08-29,B,CAM-010,Cliente reportó temperatura fuera de rango
+2024-12-27,B,CAM-035,Cliente reportó temperatura fuera de rango
+2024-02-03,B,CAM-058,Se verificó cierre de puerta
+2024-08-28,B,CAM-098,Revisión del sistema de frío
+2025-07-01,A,CAM-098,Demora por tráfico
+2024-12-18,A,CAM-087,Revisión del sistema de frío
+2025-09-14,A,CAM-002,Se verificó cierre de puerta
+2024-10-01,C,CAM-006,Entrega completada sin novedad
+2024-01-22,B,CAM-052,Cliente reportó temperatura fuera de rango
+2025-03-19,B,CAM-055,Cliente reportó temperatura fuera de rango
+2025-08-06,B,CAM-081,Cliente reportó temperatura fuera de rango
+2025-08-09,C,CAM-029,Demora por tráfico
+2025-07-21,B,CAM-051,Se verificó cierre de puerta
+2025-04-16,C,CAM-025,Cliente reportó temperatura fuera de rango
+2025-07-09,A,CAM-009,Cliente reportó temperatura fuera de rango
+2025-11-25,C,CAM-051,Entrega completada sin novedad
+2024-09-28,B,CAM-017,Se verificó cierre de puerta
+2024-08-21,A,CAM-071,Cliente reportó temperatura fuera de rango
+2024-01-17,B,CAM-045,Se verificó cierre de puerta
+2024-04-12,B,CAM-006,Entrega completada sin novedad
+2024-02-18,B,CAM-049,Demora por tráfico
+2025-07-23,A,CAM-083,Cliente reportó temperatura fuera de rango
+2025-03-24,C,CAM-024,Entrega completada sin novedad
+2024-10-09,B,CAM-018,Revisión del sistema de frío
+2025-11-02,C,CAM-011,Cliente reportó temperatura fuera de rango
+2025-06-04,C,CAM-092,Demora por tráfico
+2024-08-26,A,CAM-085,Se verificó cierre de puerta
+2024-02-08,B,CAM-052,Revisión del sistema de frío
+2025-11-07,C,CAM-035,Entrega completada sin novedad
+2024-03-25,C,CAM-029,Revisión del sistema de frío
+2024-10-24,A,CAM-060,Revisión del sistema de frío
+2024-09-09,A,CAM-092,Revisión del sistema de frío
+2024-06-28,A,CAM-066,Entrega completada sin novedad
+2025-06-23,B,CAM-068,Entrega completada sin novedad
+2024-09-04,A,CAM-047,Entrega completada sin novedad
+2025-05-26,C,CAM-094,Cliente reportó temperatura fuera de rango
+2024-04-23,C,CAM-081,Entrega completada sin novedad
+2025-03-19,A,CAM-016,Demora por tráfico
+2024-02-22,A,CAM-008,Demora por tráfico
+2024-04-28,A,CAM-070,Demora por tráfico
+2025-04-01,C,CAM-013,Entrega completada sin novedad
+2025-01-30,A,CAM-052,Se verificó cierre de puerta
+2024-03-03,A,CAM-100,Revisión del sistema de frío
+2025-10-23,B,CAM-052,Entrega completada sin novedad
+2024-01-02,A,CAM-023,Demora por tráfico
+2024-05-13,A,CAM-085,Se verificó cierre de puerta
+2025-01-27,A,CAM-089,Se verificó cierre de puerta
+2024-08-17,B,CAM-039,Entrega completada sin novedad
+2025-09-25,B,CAM-043,Demora por tráfico
+2024-08-09,B,CAM-088,Se verificó cierre de puerta
+2024-05-02,A,CAM-012,Cliente reportó temperatura fuera de rango
+2025-03-25,B,CAM-069,Entrega completada sin novedad
+2024-02-01,C,CAM-045,Entrega completada sin novedad
+2025-06-16,B,CAM-071,Se verificó cierre de puerta
+2025-02-12,B,CAM-018,Entrega completada sin novedad
+2024-12-04,C,CAM-005,Cliente reportó temperatura fuera de rango
+2025-05-16,C,CAM-069,Entrega completada sin novedad
+2024-10-17,A,CAM-047,Se verificó cierre de puerta
+2024-11-14,A,CAM-049,Cliente reportó temperatura fuera de rango
+2025-10-30,B,CAM-041,Cliente reportó temperatura fuera de rango
+2024-03-19,B,CAM-051,Revisión del sistema de frío
+2025-03-30,B,CAM-035,Entrega completada sin novedad
+2024-12-14,B,CAM-008,Entrega completada sin novedad
+2024-10-13,C,CAM-049,Demora por tráfico
+2024-01-06,B,CAM-096,Demora por tráfico
+2024-08-20,A,CAM-035,Revisión del sistema de frío
+2024-09-17,A,CAM-041,Cliente reportó temperatura fuera de rango
+2025-04-05,A,CAM-100,Se verificó cierre de puerta
+2024-04-15,C,CAM-026,Cliente reportó temperatura fuera de rango
+2025-06-29,B,CAM-098,Entrega completada sin novedad
+2024-12-12,A,CAM-029,Cliente reportó temperatura fuera de rango
+2024-04-02,B,CAM-062,Demora por tráfico
+2025-05-25,B,CAM-062,Se verificó cierre de puerta
+2024-09-24,B,CAM-005,Revisión del sistema de frío
+2024-10-02,C,CAM-060,Revisión del sistema de frío
+2024-06-17,A,CAM-017,Cliente reportó temperatura fuera de rango
+2025-04-17,A,CAM-012,Demora por tráfico
+2024-03-08,B,CAM-091,Demora por tráfico
+2025-12-09,A,CAM-059,Demora por tráfico
+2024-07-14,C,CAM-087,Cliente reportó temperatura fuera de rango
+2025-04-18,A,CAM-072,Revisión del sistema de frío
+2025-04-17,A,CAM-007,Revisión del sistema de frío
+2024-03-28,A,CAM-006,Cliente reportó temperatura fuera de rango
+2025-08-23,A,CAM-034,Revisión del sistema de frío
+2024-11-14,A,CAM-046,Cliente reportó temperatura fuera de rango
+2024-06-24,C,CAM-093,Cliente reportó temperatura fuera de rango
+2025-12-01,A,CAM-018,Revisión del sistema de frío
+2024-01-07,B,CAM-007,Revisión del sistema de frío
+2025-09-21,A,CAM-058,Se verificó cierre de puerta
+2024-01-22,C,CAM-027,Entrega completada sin novedad
+2025-10-14,A,CAM-079,Demora por tráfico
+2024-04-16,A,CAM-081,Entrega completada sin novedad
+2025-04-17,A,CAM-034,Demora por tráfico
+2024-09-26,C,CAM-026,Se verificó cierre de puerta
+2024-07-15,B,CAM-051,Cliente reportó temperatura fuera de rango
+2025-07-27,B,CAM-098,Cliente reportó temperatura fuera de rango
+2025-07-31,B,CAM-099,Entrega completada sin novedad
+2025-07-27,B,CAM-065,Cliente reportó temperatura fuera de rango
+2024-08-23,C,CAM-082,Entrega completada sin novedad
+2024-09-07,A,CAM-080,Revisión del sistema de frío
+2024-01-31,A,CAM-027,Entrega completada sin novedad
+2025-04-15,C,CAM-002,Revisión del sistema de frío
+2024-02-13,A,CAM-067,Se verificó cierre de puerta
+2025-11-04,A,CAM-005,Entrega completada sin novedad
+2025-01-19,C,CAM-085,Demora por tráfico
+2025-11-13,A,CAM-013,Cliente reportó temperatura fuera de rango
+2025-11-22,A,CAM-072,Se verificó cierre de puerta
+2024-05-15,B,CAM-057,Entrega completada sin novedad
+2025-03-27,B,CAM-095,Entrega completada sin novedad
+2024-07-15,C,CAM-046,Revisión del sistema de frío
+2024-02-09,C,CAM-048,Se verificó cierre de puerta
+2025-02-17,A,CAM-015,Entrega completada sin novedad
+2025-04-28,B,CAM-079,Entrega completada sin novedad
+2024-05-15,A,CAM-090,Revisión del sistema de frío
+2024-10-16,B,CAM-049,Se verificó cierre de puerta
+2025-10-28,C,CAM-021,Se verificó cierre de puerta
+2025-07-25,A,CAM-024,Demora por tráfico
+2024-06-25,C,CAM-086,Cliente reportó temperatura fuera de rango
+2025-09-13,B,CAM-088,Revisión del sistema de frío
+2024-03-22,B,CAM-096,Cliente reportó temperatura fuera de rango
+2024-07-19,B,CAM-023,Entrega completada sin novedad
+2025-12-02,A,CAM-062,Entrega completada sin novedad
+2024-01-07,C,CAM-095,Cliente reportó temperatura fuera de rango
+2025-09-13,C,CAM-088,Se verificó cierre de puerta
+2025-11-28,C,CAM-052,Cliente reportó temperatura fuera de rango
+2025-05-08,B,CAM-011,Cliente reportó temperatura fuera de rango
+2024-01-11,A,CAM-036,Revisión del sistema de frío
+2024-03-31,B,CAM-011,Entrega completada sin novedad
+2025-05-10,A,CAM-069,Cliente reportó temperatura fuera de rango
+2025-09-13,A,CAM-073,Revisión del sistema de frío
+2025-07-05,A,CAM-029,Demora por tráfico
+2024-07-06,B,CAM-002,Cliente reportó temperatura fuera de rango
+2024-10-14,A,CAM-006,Se verificó cierre de puerta
+2024-11-27,C,CAM-068,Revisión del sistema de frío
+2025-07-27,B,CAM-003,Cliente reportó temperatura fuera de rango
+2024-08-22,C,CAM-003,Entrega completada sin novedad
+2025-02-05,A,CAM-032,Revisión del sistema de frío
+2025-02-17,B,CAM-036,Demora por tráfico
+2024-02-25,B,CAM-030,Revisión del sistema de frío
+2024-11-13,A,CAM-037,Entrega completada sin novedad
+2025-12-04,B,CAM-099,Entrega completada sin novedad
+2025-04-14,A,CAM-017,Cliente reportó temperatura fuera de rango
+2025-06-13,C,CAM-055,Demora por tráfico
+2025-01-24,A,CAM-018,Revisión del sistema de frío
+2024-09-17,A,CAM-059,Revisión del sistema de frío
+2025-06-18,B,CAM-082,Revisión del sistema de frío
+2025-08-22,B,CAM-048,Entrega completada sin novedad
+2025-03-29,B,CAM-021,Revisión del sistema de frío
+2025-10-11,B,CAM-031,Entrega completada sin novedad
+2024-08-08,C,CAM-065,Entrega completada sin novedad
+2024-08-17,A,CAM-081,Cliente reportó temperatura fuera de rango
+2024-02-26,B,CAM-022,Demora por tráfico
+2024-01-24,C,CAM-054,Cliente reportó temperatura fuera de rango
+2025-12-06,B,CAM-037,Demora por tráfico
+2024-08-24,C,CAM-093,Entrega completada sin novedad
+2024-04-26,A,CAM-033,Revisión del sistema de frío
+2024-03-01,A,CAM-007,Revisión del sistema de frío
+2024-08-09,A,CAM-021,Entrega completada sin novedad
+2024-10-31,A,CAM-059,Entrega completada sin novedad
+2024-09-11,B,CAM-087,Revisión del sistema de frío
+2024-11-30,C,CAM-027,Se verificó cierre de puerta
+2024-06-12,B,CAM-081,Cliente reportó temperatura fuera de rango
+2024-09-20,B,CAM-063,Cliente reportó temperatura fuera de rango
+2024-02-23,B,CAM-061,Se verificó cierre de puerta
+2024-02-05,C,CAM-087,Revisión del sistema de frío
+2025-11-24,C,CAM-028,Revisión del sistema de frío
+2024-07-29,A,CAM-059,Cliente reportó temperatura fuera de rango
+2024-01-21,C,CAM-056,Cliente reportó temperatura fuera de rango
+2025-01-16,A,CAM-034,Demora por tráfico
+2024-07-05,C,CAM-010,Entrega completada sin novedad
+2024-10-06,C,CAM-016,Entrega completada sin novedad
+2025-02-17,C,CAM-068,Entrega completada sin novedad
+2024-11-21,C,CAM-096,Revisión del sistema de frío
+2025-02-17,B,CAM-093,Demora por tráfico
+2025-07-13,C,CAM-009,Se verificó cierre de puerta
+2025-09-29,B,CAM-058,Entrega completada sin novedad
+2025-10-08,A,CAM-035,Entrega completada sin novedad
+2025-11-21,C,CAM-078,Cliente reportó temperatura fuera de rango
+2024-05-02,C,CAM-009,Se verificó cierre de puerta
+2025-08-28,C,CAM-085,Demora por tráfico
+2025-11-12,B,CAM-065,Se verificó cierre de puerta
+2024-02-08,B,CAM-073,Revisión del sistema de frío
+2025-01-15,A,CAM-065,Cliente reportó temperatura fuera de rango
+2025-11-26,A,CAM-079,Demora por tráfico
+2025-08-07,A,CAM-024,Cliente reportó temperatura fuera de rango
+2025-05-18,C,CAM-038,Revisión del sistema de frío
+2025-07-14,B,CAM-070,Cliente reportó temperatura fuera de rango
+2025-09-16,C,CAM-022,Cliente reportó temperatura fuera de rango
+2025-05-25,C,CAM-012,Revisión del sistema de frío
+2025-06-29,B,CAM-039,Entrega completada sin novedad
+2025-07-05,C,CAM-022,Se verificó cierre de puerta
+2024-11-22,C,CAM-086,Demora por tráfico
+2025-04-13,C,CAM-007,Revisión del sistema de frío
+2024-08-30,C,CAM-004,Demora por tráfico
+2024-10-15,A,CAM-022,Demora por tráfico
+2024-02-09,A,CAM-072,Cliente reportó temperatura fuera de rango
+2025-10-14,B,CAM-009,Entrega completada sin novedad
+2024-10-31,A,CAM-037,Entrega completada sin novedad
+2025-05-09,A,CAM-084,Entrega completada sin novedad
+2025-07-02,C,CAM-100,Entrega completada sin novedad
+2025-06-23,B,CAM-075,Demora por tráfico
+2024-04-27,C,CAM-032,Se verificó cierre de puerta
+2025-11-12,B,CAM-094,Se verificó cierre de puerta
+2025-07-28,A,CAM-079,Entrega completada sin novedad
+2024-03-10,C,CAM-019,Cliente reportó temperatura fuera de rango
+2025-03-22,A,CAM-096,Demora por tráfico
+2024-08-23,B,CAM-080,Se verificó cierre de puerta
+2025-10-29,A,CAM-074,Cliente reportó temperatura fuera de rango
+2024-09-27,A,CAM-062,Demora por tráfico
+2024-09-09,C,CAM-075,Se verificó cierre de puerta
+2025-02-17,B,CAM-017,Se verificó cierre de puerta
+2024-09-28,B,CAM-035,Cliente reportó temperatura fuera de rango
+2024-10-28,B,CAM-069,Se verificó cierre de puerta
+2025-09-13,C,CAM-010,Entrega completada sin novedad
+2024-12-10,A,CAM-093,Cliente reportó temperatura fuera de rango
+2025-07-27,B,CAM-097,Cliente reportó temperatura fuera de rango
+2025-01-17,B,CAM-094,Entrega completada sin novedad
+2025-12-30,A,CAM-075,Se verificó cierre de puerta
+2024-05-27,C,CAM-019,Revisión del sistema de frío
+2024-09-23,A,CAM-020,Entrega completada sin novedad
+2024-10-01,A,CAM-026,Demora por tráfico
+2025-08-16,C,CAM-042,Cliente reportó temperatura fuera de rango
+2025-12-22,B,CAM-022,Demora por tráfico
+2025-03-21,C,CAM-099,Cliente reportó temperatura fuera de rango
+2024-04-15,A,CAM-039,Se verificó cierre de puerta
+2025-07-23,C,CAM-088,Revisión del sistema de frío
+2025-03-29,B,CAM-077,Demora por tráfico
+2025-01-02,B,CAM-059,Cliente reportó temperatura fuera de rango
+2025-04-29,C,CAM-012,Entrega completada sin novedad
+2024-10-31,B,CAM-044,Revisión del sistema de frío
+2024-11-05,C,CAM-082,Se verificó cierre de puerta
+2024-01-12,B,CAM-028,Demora por tráfico
+2025-12-06,A,CAM-023,Revisión del sistema de frío
+2024-07-09,C,CAM-086,Demora por tráfico
+2024-04-21,A,CAM-040,Se verificó cierre de puerta
+2025-03-13,C,CAM-056,Se verificó cierre de puerta
+2024-07-23,A,CAM-033,Demora por tráfico
+2025-01-10,A,CAM-038,Revisión del sistema de frío
+2024-06-29,A,CAM-013,Cliente reportó temperatura fuera de rango
+2024-01-10,A,CAM-089,Se verificó cierre de puerta
+2024-01-03,A,CAM-046,Revisión del sistema de frío
+2024-08-08,A,CAM-033,Cliente reportó temperatura fuera de rango
+2024-02-10,C,CAM-054,Demora por tráfico
+2024-11-03,A,CAM-037,Cliente reportó temperatura fuera de rango
+2024-07-25,A,CAM-043,Entrega completada sin novedad
+2024-01-08,A,CAM-090,Se verificó cierre de puerta
+2024-02-13,A,CAM-024,Revisión del sistema de frío
+2025-06-10,C,CAM-022,Cliente reportó temperatura fuera de rango
+2025-03-09,A,CAM-032,Se verificó cierre de puerta
+2024-06-24,C,CAM-037,Cliente reportó temperatura fuera de rango
+2024-06-03,B,CAM-044,Se verificó cierre de puerta
+2024-04-17,C,CAM-015,Entrega completada sin novedad
+2025-05-15,B,CAM-074,Demora por tráfico
+2025-02-18,B,CAM-072,Se verificó cierre de puerta
+2025-03-29,A,CAM-100,Se verificó cierre de puerta
+2024-01-25,B,CAM-075,Entrega completada sin novedad
+2024-11-19,B,CAM-077,Cliente reportó temperatura fuera de rango
+2024-09-30,B,CAM-091,Cliente reportó temperatura fuera de rango
+2024-04-24,B,CAM-054,Revisión del sistema de frío
+2025-04-14,B,CAM-048,Cliente reportó temperatura fuera de rango
+2024-02-28,B,CAM-036,Revisión del sistema de frío
+2024-11-03,A,CAM-094,Cliente reportó temperatura fuera de rango
+2025-02-05,C,CAM-100,Demora por tráfico
+2024-02-19,C,CAM-024,Revisión del sistema de frío
+2024-02-11,C,CAM-059,Entrega completada sin novedad
+2024-03-11,B,CAM-007,Se verificó cierre de puerta
+2025-07-04,A,CAM-005,Revisión del sistema de frío
+2024-07-21,C,CAM-029,Entrega completada sin novedad
+2024-03-03,B,CAM-015,Cliente reportó temperatura fuera de rango
+2025-04-07,A,CAM-050,Entrega completada sin novedad
+2024-09-30,C,CAM-091,Revisión del sistema de frío
+2025-11-15,B,CAM-056,Entrega completada sin novedad
+2024-01-01,B,CAM-017,Demora por tráfico
+2025-10-27,C,CAM-027,Cliente reportó temperatura fuera de rango
+2025-04-07,B,CAM-099,Entrega completada sin novedad
+2025-04-15,C,CAM-010,Se verificó cierre de puerta
+2025-01-27,A,CAM-095,Demora por tráfico
+2025-06-17,C,CAM-070,Cliente reportó temperatura fuera de rango
+2024-01-24,B,CAM-035,Cliente reportó temperatura fuera de rango
+2024-01-28,C,CAM-089,Entrega completada sin novedad
+2025-07-13,C,CAM-096,Demora por tráfico
+2025-08-01,B,CAM-044,Se verificó cierre de puerta
+2024-01-20,B,CAM-038,Se verificó cierre de puerta
+2025-02-08,A,CAM-028,Cliente reportó temperatura fuera de rango
+2025-06-03,A,CAM-076,Cliente reportó temperatura fuera de rango
+2024-04-19,C,CAM-031,Entrega completada sin novedad
+2025-12-22,B,CAM-091,Demora por tráfico
+2024-03-10,A,CAM-035,Revisión del sistema de frío
+2024-06-20,B,CAM-096,Cliente reportó temperatura fuera de rango
+2024-02-19,A,CAM-063,Entrega completada sin novedad
+2025-01-31,C,CAM-058,Revisión del sistema de frío
+2025-07-15,B,CAM-051,Revisión del sistema de frío
+2025-11-18,B,CAM-098,Revisión del sistema de frío
+2024-01-27,B,CAM-067,Cliente reportó temperatura fuera de rango
+2025-07-03,B,CAM-043,Cliente reportó temperatura fuera de rango
+2025-05-22,A,CAM-031,Demora por tráfico
+2024-11-18,A,CAM-062,Revisión del sistema de frío
+2025-02-20,B,CAM-083,Revisión del sistema de frío
+2024-02-25,B,CAM-059,Cliente reportó temperatura fuera de rango
+2024-02-02,A,CAM-083,Demora por tráfico
+2024-12-04,B,CAM-021,Demora por tráfico
+2025-02-08,B,CAM-047,Revisión del sistema de frío
+2024-10-10,B,CAM-094,Demora por tráfico
+2024-01-19,B,CAM-064,Cliente reportó temperatura fuera de rango
+2024-09-06,A,CAM-013,Demora por tráfico
+2024-06-24,A,CAM-039,Se verificó cierre de puerta
+2025-09-02,B,CAM-060,Revisión del sistema de frío
+2024-12-26,B,CAM-076,Revisión del sistema de frío
+2024-01-13,B,CAM-057,Demora por tráfico
+2024-12-08,A,CAM-002,Se verificó cierre de puerta
+2025-11-11,A,CAM-018,Revisión del sistema de frío
+2025-02-13,C,CAM-052,Entrega completada sin novedad
+2024-08-24,C,CAM-027,Entrega completada sin novedad
+2025-12-03,A,CAM-068,Revisión del sistema de frío
+2025-10-12,C,CAM-089,Se verificó cierre de puerta
+2025-02-17,A,CAM-060,Se verificó cierre de puerta
+2025-10-10,B,CAM-051,Cliente reportó temperatura fuera de rango
+2024-07-05,A,CAM-096,Demora por tráfico
+2024-03-10,B,CAM-083,Revisión del sistema de frío
+2024-04-16,B,CAM-018,Demora por tráfico
+2025-05-27,B,CAM-041,Cliente reportó temperatura fuera de rango
+2025-12-11,A,CAM-050,Demora por tráfico
+2024-01-22,C,CAM-057,Cliente reportó temperatura fuera de rango
+2024-07-15,C,CAM-034,Cliente reportó temperatura fuera de rango
+2024-11-29,A,CAM-010,Entrega completada sin novedad
+2024-03-10,B,CAM-086,Entrega completada sin novedad
+2025-09-16,A,CAM-028,Se verificó cierre de puerta
+2024-05-17,B,CAM-065,Se verificó cierre de puerta
+2025-01-23,A,CAM-058,Cliente reportó temperatura fuera de rango
+2025-04-22,A,CAM-045,Demora por tráfico
+2025-08-16,B,CAM-054,Entrega completada sin novedad
+2024-07-30,A,CAM-007,Revisión del sistema de frío
+2025-09-10,A,CAM-094,Cliente reportó temperatura fuera de rango
+2025-04-06,A,CAM-076,Revisión del sistema de frío
+2025-02-21,A,CAM-058,Se verificó cierre de puerta
+2024-10-26,C,CAM-080,Revisión del sistema de frío
+2025-10-09,C,CAM-062,Demora por tráfico
+2025-12-20,A,CAM-067,Cliente reportó temperatura fuera de rango
+2024-08-04,A,CAM-046,Revisión del sistema de frío
+2024-11-18,C,CAM-031,Demora por tráfico
+2024-09-26,B,CAM-039,Se verificó cierre de puerta
+2024-09-16,C,CAM-013,Demora por tráfico
+2025-10-13,C,CAM-093,Entrega completada sin novedad
+2025-05-03,B,CAM-090,Revisión del sistema de frío
+2025-02-09,C,CAM-043,Se verificó cierre de puerta
+2025-06-08,A,CAM-016,Cliente reportó temperatura fuera de rango
+2024-10-25,B,CAM-088,Se verificó cierre de puerta
+2024-11-16,B,CAM-099,Demora por tráfico
+2025-04-04,C,CAM-003,Se verificó cierre de puerta
+2025-07-09,A,CAM-058,Demora por tráfico
+2025-05-02,B,CAM-004,Cliente reportó temperatura fuera de rango
+2024-04-24,B,CAM-100,Se verificó cierre de puerta
+2024-11-14,A,CAM-017,Demora por tráfico
+2024-07-13,C,CAM-068,Se verificó cierre de puerta
+2024-12-26,A,CAM-030,Demora por tráfico
+2025-12-06,A,CAM-077,Entrega completada sin novedad
+2024-06-25,B,CAM-082,Demora por tráfico
+2025-08-30,B,CAM-045,Revisión del sistema de frío
+2024-07-11,A,CAM-032,Demora por tráfico
+2025-05-28,C,CAM-095,Entrega completada sin novedad
+2024-07-30,B,CAM-013,Revisión del sistema de frío
+2025-09-13,C,CAM-027,Revisión del sistema de frío
+2024-09-19,A,CAM-070,Cliente reportó temperatura fuera de rango
+2025-06-25,B,CAM-081,Revisión del sistema de frío
+2024-10-26,A,CAM-026,Entrega completada sin novedad
+2024-07-29,B,CAM-016,Entrega completada sin novedad
+2025-06-10,C,CAM-092,Entrega completada sin novedad
+2025-08-24,B,CAM-019,Cliente reportó temperatura fuera de rango
+2025-08-24,B,CAM-078,Cliente reportó temperatura fuera de rango
+2024-02-17,A,CAM-086,Entrega completada sin novedad
+2025-08-21,C,CAM-087,Se verificó cierre de puerta
+2025-04-10,A,CAM-078,Cliente reportó temperatura fuera de rango
+2024-05-04,A,CAM-044,Demora por tráfico
+2024-02-24,A,CAM-088,Demora por tráfico
+2025-04-15,A,CAM-092,Cliente reportó temperatura fuera de rango
+2025-01-14,B,CAM-013,Revisión del sistema de frío
+2025-09-12,B,CAM-081,Entrega completada sin novedad
+2024-11-27,B,CAM-079,Entrega completada sin novedad
+2025-12-26,A,CAM-053,Demora por tráfico
+2024-12-31,B,CAM-053,Demora por tráfico
+2024-02-09,B,CAM-090,Demora por tráfico
+2025-09-15,C,CAM-025,Cliente reportó temperatura fuera de rango
+2025-02-16,A,CAM-065,Cliente reportó temperatura fuera de rango
+2024-09-21,B,CAM-067,Se verificó cierre de puerta
+2025-01-02,B,CAM-057,Cliente reportó temperatura fuera de rango
+2024-04-09,C,CAM-007,Entrega completada sin novedad
+2025-09-18,A,CAM-003,Cliente reportó temperatura fuera de rango
+2024-01-07,B,CAM-078,Entrega completada sin novedad
+2025-03-02,B,CAM-058,Revisión del sistema de frío
+2024-10-19,C,CAM-069,Demora por tráfico
+2025-04-22,B,CAM-091,Entrega completada sin novedad
+2024-02-10,C,CAM-047,Revisión del sistema de frío
+2024-01-16,B,CAM-081,Entrega completada sin novedad
+2024-02-22,C,CAM-076,Revisión del sistema de frío
+2024-03-21,B,CAM-041,Se verificó cierre de puerta
+2024-05-02,B,CAM-074,Revisión del sistema de frío
+2025-07-01,A,CAM-030,Entrega completada sin novedad
+2024-12-16,C,CAM-100,Demora por tráfico
+2024-04-06,B,CAM-002,Entrega completada sin novedad
+2025-09-18,C,CAM-011,Se verificó cierre de puerta
+2025-12-17,B,CAM-033,Demora por tráfico
+2024-05-11,A,CAM-056,Revisión del sistema de frío
+2025-08-21,B,CAM-026,Entrega completada sin novedad
+2024-03-28,C,CAM-075,Demora por tráfico
+2024-11-30,B,CAM-013,Se verificó cierre de puerta
+2025-09-03,A,CAM-055,Entrega completada sin novedad
+2024-08-01,C,CAM-009,Se verificó cierre de puerta
+2025-10-21,B,CAM-046,Se verificó cierre de puerta
+2025-03-08,A,CAM-066,Revisión del sistema de frío
+2025-01-21,C,CAM-048,Cliente reportó temperatura fuera de rango
+2025-08-18,A,CAM-098,Revisión del sistema de frío
+2024-06-15,C,CAM-036,Cliente reportó temperatura fuera de rango
+2025-01-16,B,CAM-051,Entrega completada sin novedad
+2024-11-30,C,CAM-091,Demora por tráfico
+2024-09-23,C,CAM-017,Cliente reportó temperatura fuera de rango
+2024-12-05,C,CAM-027,Se verificó cierre de puerta
+2024-08-19,B,CAM-062,Demora por tráfico
+2024-04-27,C,CAM-052,Demora por tráfico
+2024-03-18,A,CAM-016,Demora por tráfico
+2025-09-28,A,CAM-070,Se verificó cierre de puerta
+2024-03-30,C,CAM-095,Se verificó cierre de puerta
+2024-04-09,C,CAM-079,Revisión del sistema de frío
+2024-08-25,A,CAM-096,Entrega completada sin novedad
+2025-03-15,A,CAM-032,Entrega completada sin novedad
+2025-04-02,C,CAM-054,Cliente reportó temperatura fuera de rango
+2025-10-04,C,CAM-040,Entrega completada sin novedad
+2024-11-13,C,CAM-095,Revisión del sistema de frío
+2024-03-05,B,CAM-096,Entrega completada sin novedad
+2024-10-28,A,CAM-040,Demora por tráfico
+2024-04-02,B,CAM-065,Se verificó cierre de puerta
+2024-06-11,C,CAM-085,Cliente reportó temperatura fuera de rango
+2025-12-22,C,CAM-050,Se verificó cierre de puerta
+2025-06-20,C,CAM-091,Entrega completada sin novedad
+2025-05-16,A,CAM-048,Se verificó cierre de puerta
+2024-07-18,B,CAM-077,Cliente reportó temperatura fuera de rango
+2024-04-08,B,CAM-038,Se verificó cierre de puerta
+2025-10-21,B,CAM-021,Cliente reportó temperatura fuera de rango
+2025-05-11,C,CAM-047,Revisión del sistema de frío
+2025-12-27,C,CAM-047,Cliente reportó temperatura fuera de rango
+2024-04-17,A,CAM-059,Se verificó cierre de puerta
+2025-03-23,A,CAM-016,Demora por tráfico
+2025-02-08,A,CAM-001,Revisión del sistema de frío
+2024-07-26,B,CAM-063,Revisión del sistema de frío
+2024-03-25,A,CAM-094,Demora por tráfico
+2024-06-10,A,CAM-072,Revisión del sistema de frío
+2024-04-07,B,CAM-024,Cliente reportó temperatura fuera de rango
+2025-01-26,C,CAM-027,Revisión del sistema de frío
+2024-04-12,C,CAM-008,Se verificó cierre de puerta
+2025-08-05,A,CAM-062,Revisión del sistema de frío
+2024-01-05,A,CAM-057,Se verificó cierre de puerta
+2025-09-19,C,CAM-091,Demora por tráfico
+2024-10-27,B,CAM-098,Entrega completada sin novedad
+2024-01-29,C,CAM-053,Entrega completada sin novedad
+2024-08-20,C,CAM-032,Demora por tráfico
+2024-09-12,A,CAM-066,Revisión del sistema de frío
+2024-05-26,A,CAM-095,Cliente reportó temperatura fuera de rango
+2024-03-17,C,CAM-025,Entrega completada sin novedad
+2025-07-14,B,CAM-009,Entrega completada sin novedad
+2025-12-10,C,CAM-021,Demora por tráfico
+2024-04-21,C,CAM-100,Cliente reportó temperatura fuera de rango
+2025-07-01,B,CAM-063,Se verificó cierre de puerta
+2025-12-17,C,CAM-012,Cliente reportó temperatura fuera de rango
+2024-04-13,C,CAM-015,Revisión del sistema de frío
+2024-07-19,C,CAM-077,Revisión del sistema de frío
+2024-10-24,B,CAM-048,Cliente reportó temperatura fuera de rango
+2024-12-07,B,CAM-050,Revisión del sistema de frío
+2024-09-19,C,CAM-034,Se verificó cierre de puerta
+2025-07-09,C,CAM-005,Se verificó cierre de puerta
+2025-10-06,B,CAM-056,Cliente reportó temperatura fuera de rango
+2024-08-30,C,CAM-022,Cliente reportó temperatura fuera de rango
+2024-11-20,A,CAM-054,Entrega completada sin novedad
+2025-03-16,C,CAM-042,Demora por tráfico
+2024-10-13,B,CAM-025,Revisión del sistema de frío
+2025-03-07,C,CAM-060,Cliente reportó temperatura fuera de rango
+2024-03-07,A,CAM-081,Entrega completada sin novedad
+2024-02-03,C,CAM-035,Demora por tráfico
+2025-05-07,B,CAM-008,Cliente reportó temperatura fuera de rango
+2024-08-25,C,CAM-062,Demora por tráfico
+2024-06-15,B,CAM-093,Cliente reportó temperatura fuera de rango
+2025-01-14,C,CAM-050,Cliente reportó temperatura fuera de rango
+2025-10-29,B,CAM-021,Cliente reportó temperatura fuera de rango
+2025-10-22,A,CAM-040,Se verificó cierre de puerta
+2025-01-25,B,CAM-019,Se verificó cierre de puerta
+2025-11-19,C,CAM-057,Se verificó cierre de puerta
+2025-02-14,A,CAM-027,Se verificó cierre de puerta
+2025-01-03,B,CAM-078,Se verificó cierre de puerta
+2025-09-03,B,CAM-093,Cliente reportó temperatura fuera de rango
+2025-06-01,A,CAM-019,Cliente reportó temperatura fuera de rango
+2024-10-14,A,CAM-083,Se verificó cierre de puerta
+2024-05-31,B,CAM-017,Cliente reportó temperatura fuera de rango
+2024-04-03,C,CAM-083,Entrega completada sin novedad
+2024-10-03,A,CAM-068,Cliente reportó temperatura fuera de rango
+2024-12-28,A,CAM-047,Entrega completada sin novedad
+2024-10-31,C,CAM-073,Cliente reportó temperatura fuera de rango
+2025-11-28,B,CAM-027,Demora por tráfico
+2025-09-14,B,CAM-019,Se verificó cierre de puerta
+2024-05-11,B,CAM-037,Demora por tráfico
+2024-10-10,C,CAM-043,Se verificó cierre de puerta
+2024-02-22,A,CAM-028,Demora por tráfico
+2024-01-10,C,CAM-065,Revisión del sistema de frío
+2025-08-30,C,CAM-055,Se verificó cierre de puerta
+2025-02-24,B,CAM-048,Revisión del sistema de frío
+2024-09-21,B,CAM-039,Se verificó cierre de puerta
+2024-03-18,B,CAM-097,Se verificó cierre de puerta
+2024-08-01,C,CAM-041,Demora por tráfico
+2024-04-11,C,CAM-046,Entrega completada sin novedad
+2024-01-06,C,CAM-007,Revisión del sistema de frío
+2024-04-06,B,CAM-001,Entrega completada sin novedad
+2024-05-12,B,CAM-027,Demora por tráfico
+2024-11-10,A,CAM-025,Cliente reportó temperatura fuera de rango
+2025-04-18,A,CAM-064,Se verificó cierre de puerta
+2024-04-15,C,CAM-009,Demora por tráfico
+2024-05-27,C,CAM-065,Revisión del sistema de frío
+2025-10-03,B,CAM-046,Cliente reportó temperatura fuera de rango
+2024-12-21,A,CAM-072,Cliente reportó temperatura fuera de rango
+2025-02-05,A,CAM-052,Cliente reportó temperatura fuera de rango
+2025-04-22,B,CAM-021,Cliente reportó temperatura fuera de rango
+2025-11-11,B,CAM-011,Revisión del sistema de frío
+2025-11-22,A,CAM-006,Demora por tráfico
+2024-01-23,A,CAM-093,Cliente reportó temperatura fuera de rango
+2024-06-12,A,CAM-025,Demora por tráfico
+2025-01-22,B,CAM-059,Demora por tráfico
+2024-01-12,C,CAM-010,Demora por tráfico
+2024-04-26,C,CAM-054,Entrega completada sin novedad
+2025-08-22,B,CAM-007,Entrega completada sin novedad
+2025-06-08,B,CAM-088,Cliente reportó temperatura fuera de rango
+2024-01-06,C,CAM-067,Demora por tráfico
+2025-03-18,C,CAM-037,Cliente reportó temperatura fuera de rango
+2024-10-03,C,CAM-049,Entrega completada sin novedad
+2024-07-08,B,CAM-023,Cliente reportó temperatura fuera de rango
+2024-03-30,B,CAM-009,Entrega completada sin novedad
+2025-02-12,A,CAM-016,Se verificó cierre de puerta
+2025-12-13,C,CAM-043,Cliente reportó temperatura fuera de rango
+2025-09-13,C,CAM-015,Demora por tráfico
+2024-08-23,B,CAM-020,Se verificó cierre de puerta
+2025-08-24,C,CAM-029,Revisión del sistema de frío
+2025-05-01,A,CAM-091,Revisión del sistema de frío
+2024-08-25,B,CAM-009,Revisión del sistema de frío
+2025-02-23,A,CAM-075,Demora por tráfico
+2024-03-16,A,CAM-074,Revisión del sistema de frío
+2025-11-08,B,CAM-085,Se verificó cierre de puerta
+2025-03-08,C,CAM-089,Demora por tráfico
+2025-01-29,A,CAM-057,Cliente reportó temperatura fuera de rango
+2024-12-09,C,CAM-006,Entrega completada sin novedad
+2024-10-30,C,CAM-010,Se verificó cierre de puerta
+2024-08-21,C,CAM-008,Demora por tráfico
+2024-03-30,A,CAM-023,Cliente reportó temperatura fuera de rango
+2025-06-03,A,CAM-100,Revisión del sistema de frío
+2024-03-31,C,CAM-075,Revisión del sistema de frío
+2025-04-10,B,CAM-072,Demora por tráfico
+2025-06-14,B,CAM-051,Cliente reportó temperatura fuera de rango
+2024-06-27,C,CAM-061,Se verificó cierre de puerta
+2024-05-27,C,CAM-034,Se verificó cierre de puerta
+2025-11-22,B,CAM-084,Cliente reportó temperatura fuera de rango
+2025-08-15,A,CAM-026,Se verificó cierre de puerta
+2025-10-29,A,CAM-048,Revisión del sistema de frío
+2024-04-12,B,CAM-085,Revisión del sistema de frío
+2025-10-03,B,CAM-021,Se verificó cierre de puerta
+2024-10-29,A,CAM-066,Se verificó cierre de puerta
+2024-02-10,B,CAM-038,Demora por tráfico
+2024-08-02,B,CAM-057,Cliente reportó temperatura fuera de rango
+2024-12-20,C,CAM-060,Entrega completada sin novedad
+2025-03-22,A,CAM-035,Demora por tráfico
+2025-10-18,B,CAM-024,Se verificó cierre de puerta
+2024-07-10,B,CAM-055,Cliente reportó temperatura fuera de rango
+2025-08-05,C,CAM-083,Revisión del sistema de frío
+2025-04-07,C,CAM-022,Demora por tráfico
+2025-06-06,A,CAM-009,Revisión del sistema de frío
+2024-03-19,B,CAM-024,Revisión del sistema de frío
+2025-03-17,A,CAM-014,Demora por tráfico
+2025-01-03,A,CAM-050,Cliente reportó temperatura fuera de rango
+2024-02-21,C,CAM-016,Se verificó cierre de puerta
+2024-02-02,A,CAM-084,Demora por tráfico
+2024-01-15,A,CAM-071,Demora por tráfico
+2024-02-24,B,CAM-026,Se verificó cierre de puerta
+2025-08-15,B,CAM-048,Revisión del sistema de frío
+2025-03-17,C,CAM-088,Revisión del sistema de frío
+2025-04-20,B,CAM-003,Se verificó cierre de puerta
+2024-10-20,C,CAM-022,Cliente reportó temperatura fuera de rango
+2024-08-30,B,CAM-092,Cliente reportó temperatura fuera de rango
+2025-12-30,B,CAM-012,Demora por tráfico
+2024-12-19,B,CAM-090,Entrega completada sin novedad
+2025-11-28,A,CAM-051,Entrega completada sin novedad
+2024-01-26,B,CAM-085,Entrega completada sin novedad
+2025-07-08,A,CAM-096,Demora por tráfico
+2024-10-25,A,CAM-002,Demora por tráfico
+2025-08-13,B,CAM-029,Entrega completada sin novedad
+2024-05-15,C,CAM-020,Se verificó cierre de puerta
+2024-11-10,C,CAM-093,Se verificó cierre de puerta
+2025-06-22,B,CAM-023,Entrega completada sin novedad
+2024-04-02,A,CAM-053,Revisión del sistema de frío
+2025-09-26,B,CAM-045,Revisión del sistema de frío
+2024-12-02,C,CAM-100,Revisión del sistema de frío
+2025-05-17,B,CAM-090,Se verificó cierre de puerta
+2024-09-16,B,CAM-006,Demora por tráfico
+2025-02-24,C,CAM-018,Entrega completada sin novedad
+2025-11-09,B,CAM-058,Revisión del sistema de frío
+2025-04-14,A,CAM-077,Se verificó cierre de puerta
+2024-01-07,A,CAM-086,Se verificó cierre de puerta
+2024-11-08,A,CAM-071,Demora por tráfico
+2025-06-01,B,CAM-009,Cliente reportó temperatura fuera de rango
+2025-05-21,A,CAM-014,Entrega completada sin novedad
+2024-08-03,A,CAM-054,Entrega completada sin novedad
+2024-06-09,C,CAM-031,Se verificó cierre de puerta
+2025-11-15,B,CAM-017,Entrega completada sin novedad
+2024-06-11,B,CAM-093,Revisión del sistema de frío
+2024-12-29,A,CAM-086,Revisión del sistema de frío
+2024-06-03,B,CAM-038,Se verificó cierre de puerta
+2024-02-16,C,CAM-001,Cliente reportó temperatura fuera de rango
+2025-12-09,B,CAM-074,Se verificó cierre de puerta
+2024-02-08,C,CAM-028,Se verificó cierre de puerta
+2024-03-05,A,CAM-080,Cliente reportó temperatura fuera de rango
+2024-01-08,B,CAM-088,Se verificó cierre de puerta
+2025-09-30,C,CAM-030,Cliente reportó temperatura fuera de rango
+2024-09-18,C,CAM-096,Cliente reportó temperatura fuera de rango
+2025-10-07,B,CAM-090,Cliente reportó temperatura fuera de rango
+2024-12-31,A,CAM-011,Cliente reportó temperatura fuera de rango
+2024-07-23,B,CAM-092,Entrega completada sin novedad
+2024-06-27,C,CAM-031,Demora por tráfico
+2024-03-17,B,CAM-059,Se verificó cierre de puerta
+2025-10-01,C,CAM-055,Demora por tráfico
+2025-11-11,C,CAM-054,Entrega completada sin novedad
+2024-09-28,B,CAM-099,Revisión del sistema de frío
+2025-03-05,A,CAM-068,Revisión del sistema de frío
+2024-06-11,C,CAM-091,Cliente reportó temperatura fuera de rango
+2024-02-25,C,CAM-063,Entrega completada sin novedad
+2024-12-05,B,CAM-052,Entrega completada sin novedad
+2025-10-17,C,CAM-036,Se verificó cierre de puerta
+2025-01-06,B,CAM-034,Revisión del sistema de frío
+2024-01-01,B,CAM-033,Cliente reportó temperatura fuera de rango
+2025-10-17,C,CAM-070,Cliente reportó temperatura fuera de rango
+2024-01-12,C,CAM-088,Demora por tráfico
+2024-06-22,C,CAM-083,Cliente reportó temperatura fuera de rango
+2025-11-15,A,CAM-008,Entrega completada sin novedad
+2025-04-04,B,CAM-086,Se verificó cierre de puerta
+2024-08-30,B,CAM-094,Entrega completada sin novedad
+2025-10-10,B,CAM-087,Cliente reportó temperatura fuera de rango
+2025-08-20,A,CAM-017,Se verificó cierre de puerta
+2024-12-24,B,CAM-088,Cliente reportó temperatura fuera de rango
+2024-09-28,C,CAM-004,Entrega completada sin novedad
+2024-03-28,A,CAM-089,Revisión del sistema de frío
+2024-10-25,B,CAM-057,Se verificó cierre de puerta
+2024-02-13,C,CAM-096,Cliente reportó temperatura fuera de rango
+2025-11-11,A,CAM-065,Revisión del sistema de frío
+2024-10-29,C,CAM-037,Demora por tráfico
+2025-06-12,B,CAM-046,Revisión del sistema de frío
+2025-01-05,C,CAM-086,Demora por tráfico
+2025-02-10,B,CAM-069,Revisión del sistema de frío
+2024-11-27,B,CAM-019,Revisión del sistema de frío
+2024-04-24,A,CAM-041,Revisión del sistema de frío
+2025-01-27,B,CAM-082,Entrega completada sin novedad
+2024-02-20,C,CAM-044,Se verificó cierre de puerta
+2024-09-11,A,CAM-070,Se verificó cierre de puerta
+2024-04-02,C,CAM-019,Demora por tráfico
+2025-06-10,C,CAM-081,Demora por tráfico
+2024-06-04,A,CAM-032,Se verificó cierre de puerta
+2024-04-01,A,CAM-077,Demora por tráfico
+2024-12-04,C,CAM-049,Cliente reportó temperatura fuera de rango
+2024-01-30,B,CAM-037,Se verificó cierre de puerta
+2025-03-31,C,CAM-088,Entrega completada sin novedad
+2025-03-05,A,CAM-063,Demora por tráfico
+2024-03-31,C,CAM-039,Entrega completada sin novedad
+2025-03-21,C,CAM-021,Entrega completada sin novedad
+2024-01-29,C,CAM-039,Se verificó cierre de puerta
+2025-05-18,C,CAM-017,Demora por tráfico
+2024-06-28,B,CAM-071,Revisión del sistema de frío
+2024-08-29,B,CAM-080,Revisión del sistema de frío
+2025-09-24,A,CAM-018,Entrega completada sin novedad
+2024-02-22,C,CAM-098,Se verificó cierre de puerta
+2025-01-29,C,CAM-016,Revisión del sistema de frío
+2024-02-15,B,CAM-063,Revisión del sistema de frío
+2024-10-09,C,CAM-007,Revisión del sistema de frío
+2024-12-15,A,CAM-049,Entrega completada sin novedad
+2024-01-12,C,CAM-084,Se verificó cierre de puerta
+2024-06-03,A,CAM-088,Revisión del sistema de frío
+2025-04-08,B,CAM-044,Se verificó cierre de puerta
+2025-08-07,A,CAM-054,Demora por tráfico
+2024-05-12,B,CAM-094,Entrega completada sin novedad
+2025-03-17,A,CAM-010,Entrega completada sin novedad
+2025-03-03,C,CAM-050,Demora por tráfico
+2025-03-12,B,CAM-079,Demora por tráfico
+2024-12-08,C,CAM-091,Revisión del sistema de frío
+2025-03-09,B,CAM-013,Entrega completada sin novedad
+2024-07-15,C,CAM-050,Cliente reportó temperatura fuera de rango
+2025-01-29,A,CAM-092,Cliente reportó temperatura fuera de rango
+2024-10-27,C,CAM-024,Se verificó cierre de puerta
+2024-04-28,C,CAM-039,Revisión del sistema de frío
+2025-06-21,A,CAM-014,Se verificó cierre de puerta
+2024-11-20,B,CAM-080,Revisión del sistema de frío
+2024-01-06,C,CAM-072,Demora por tráfico
+2025-11-23,B,CAM-065,Demora por tráfico
+2024-08-09,C,CAM-050,Demora por tráfico
+2024-10-14,C,CAM-016,Cliente reportó temperatura fuera de rango
+2025-04-26,A,CAM-026,Entrega completada sin novedad
+2025-04-10,C,CAM-038,Cliente reportó temperatura fuera de rango
+2024-04-06,B,CAM-096,Se verificó cierre de puerta
+2025-12-17,B,CAM-027,Revisión del sistema de frío
+2025-12-19,B,CAM-046,Cliente reportó temperatura fuera de rango
+2024-08-30,B,CAM-028,Se verificó cierre de puerta
+2025-11-28,B,CAM-031,Revisión del sistema de frío
+2025-08-02,B,CAM-083,Revisión del sistema de frío
+2025-01-07,C,CAM-058,Entrega completada sin novedad
+2025-11-13,A,CAM-048,Se verificó cierre de puerta
+2024-11-19,C,CAM-069,Revisión del sistema de frío
+2024-06-09,A,CAM-020,Se verificó cierre de puerta
+2025-06-01,C,CAM-044,Se verificó cierre de puerta
+2024-08-09,A,CAM-029,Demora por tráfico
+2025-01-20,C,CAM-083,Entrega completada sin novedad
+2024-04-05,A,CAM-092,Se verificó cierre de puerta
+2024-04-23,A,CAM-099,Entrega completada sin novedad
+2025-07-11,A,CAM-056,Entrega completada sin novedad
+2025-05-20,B,CAM-060,Se verificó cierre de puerta
+2025-12-13,C,CAM-100,Se verificó cierre de puerta
+2024-09-21,C,CAM-024,Entrega completada sin novedad
+2024-07-13,B,CAM-057,Se verificó cierre de puerta
+2024-06-05,B,CAM-100,Demora por tráfico
+2024-01-30,A,CAM-049,Cliente reportó temperatura fuera de rango
+2024-06-25,A,CAM-072,Cliente reportó temperatura fuera de rango
+2024-10-28,A,CAM-073,Entrega completada sin novedad
+2025-10-10,B,CAM-076,Entrega completada sin novedad
+2024-06-15,A,CAM-086,Entrega completada sin novedad
+2025-01-04,A,CAM-037,Revisión del sistema de frío
+2024-02-06,A,CAM-013,Demora por tráfico
+2025-10-04,C,CAM-050,Se verificó cierre de puerta
+2024-02-29,B,CAM-075,Cliente reportó temperatura fuera de rango
+2024-05-04,A,CAM-064,Se verificó cierre de puerta
+2025-09-12,B,CAM-066,Se verificó cierre de puerta
+2025-06-08,A,CAM-029,Entrega completada sin novedad
+2024-01-18,A,CAM-080,Demora por tráfico
+2024-01-18,A,CAM-068,Demora por tráfico
+2024-06-25,A,CAM-098,Entrega completada sin novedad
+2024-08-11,B,CAM-016,Cliente reportó temperatura fuera de rango
+2024-06-02,C,CAM-060,Entrega completada sin novedad
+2025-08-10,A,CAM-084,Demora por tráfico
+2025-01-05,B,CAM-019,Entrega completada sin novedad
+2025-06-05,A,CAM-063,Entrega completada sin novedad
+2025-09-12,A,CAM-078,Demora por tráfico
+2025-11-24,A,CAM-065,Revisión del sistema de frío
+2025-03-08,B,CAM-048,Revisión del sistema de frío
+2025-05-14,B,CAM-099,Cliente reportó temperatura fuera de rango
+2025-12-02,C,CAM-046,Entrega completada sin novedad
+2025-10-13,C,CAM-086,Revisión del sistema de frío
+2025-11-13,B,CAM-096,Cliente reportó temperatura fuera de rango
+2024-02-04,B,CAM-026,Entrega completada sin novedad
+2025-10-01,A,CAM-079,Demora por tráfico
+2024-05-31,B,CAM-093,Demora por tráfico
+2024-12-02,C,CAM-038,Entrega completada sin novedad
+2024-03-25,C,CAM-074,Cliente reportó temperatura fuera de rango
+2024-02-11,B,CAM-024,Demora por tráfico
+2024-03-25,B,CAM-004,Cliente reportó temperatura fuera de rango
+2025-03-01,B,CAM-072,Se verificó cierre de puerta
+2024-10-08,A,CAM-098,Cliente reportó temperatura fuera de rango
+2025-04-05,B,CAM-055,Cliente reportó temperatura fuera de rango
+2025-06-20,C,CAM-022,Cliente reportó temperatura fuera de rango
+2025-12-28,B,CAM-095,Demora por tráfico
+2024-11-30,B,CAM-097,Demora por tráfico
+2024-11-16,A,CAM-020,Cliente reportó temperatura fuera de rango
+2025-09-26,B,CAM-069,Cliente reportó temperatura fuera de rango
+2024-01-24,C,CAM-065,Revisión del sistema de frío
+2025-11-08,C,CAM-056,Se verificó cierre de puerta
+2024-02-18,A,CAM-053,Cliente reportó temperatura fuera de rango
+2024-12-27,C,CAM-007,Revisión del sistema de frío
+2024-04-03,A,CAM-009,Revisión del sistema de frío
+2025-03-26,C,CAM-077,Se verificó cierre de puerta
+2024-02-26,B,CAM-060,Se verificó cierre de puerta
+2024-05-29,C,CAM-061,Cliente reportó temperatura fuera de rango
+2025-07-24,B,CAM-027,Entrega completada sin novedad
+2024-09-08,A,CAM-077,Demora por tráfico
+2025-10-31,A,CAM-077,Demora por tráfico
+2025-11-10,C,CAM-030,Entrega completada sin novedad
+2024-09-21,B,CAM-027,Se verificó cierre de puerta
+2025-05-06,A,CAM-015,Se verificó cierre de puerta
+2024-08-27,C,CAM-044,Se verificó cierre de puerta
+2024-04-29,C,CAM-026,Demora por tráfico
+2024-11-06,B,CAM-054,Revisión del sistema de frío
+2024-05-19,A,CAM-084,Revisión del sistema de frío
+2025-10-31,A,CAM-017,Demora por tráfico
+2024-06-29,B,CAM-075,Se verificó cierre de puerta
+2025-10-31,A,CAM-088,Se verificó cierre de puerta
+2024-04-19,A,CAM-034,Demora por tráfico
+2024-03-24,A,CAM-059,Demora por tráfico
+2025-03-10,A,CAM-060,Demora por tráfico
+2025-02-23,C,CAM-027,Cliente reportó temperatura fuera de rango
+2025-03-22,A,CAM-025,Demora por tráfico
+2025-09-25,B,CAM-011,Revisión del sistema de frío
+2025-05-03,C,CAM-038,Cliente reportó temperatura fuera de rango
+2024-01-19,A,CAM-062,Revisión del sistema de frío
+2025-01-31,B,CAM-075,Entrega completada sin novedad
+2025-11-09,B,CAM-061,Entrega completada sin novedad
+2024-02-09,A,CAM-005,Revisión del sistema de frío
+2024-05-31,B,CAM-072,Cliente reportó temperatura fuera de rango
+2024-11-12,A,CAM-091,Se verificó cierre de puerta
+2025-08-24,B,CAM-037,Se verificó cierre de puerta
+2024-11-17,B,CAM-048,Revisión del sistema de frío
+2024-05-05,A,CAM-037,Revisión del sistema de frío
+2024-05-04,B,CAM-057,Revisión del sistema de frío
+2025-07-30,C,CAM-038,Entrega completada sin novedad
+2025-09-08,C,CAM-050,Demora por tráfico
+2025-03-18,A,CAM-017,Se verificó cierre de puerta
+2025-04-30,C,CAM-084,Se verificó cierre de puerta
+2024-11-24,A,CAM-083,Demora por tráfico
+2025-08-03,A,CAM-058,Revisión del sistema de frío
+2024-02-09,C,CAM-001,Se verificó cierre de puerta
+2024-07-18,A,CAM-053,Cliente reportó temperatura fuera de rango
+2024-10-12,C,CAM-036,Cliente reportó temperatura fuera de rango
+2024-10-13,A,CAM-027,Se verificó cierre de puerta
+2024-06-08,B,CAM-076,Se verificó cierre de puerta
+2024-12-20,C,CAM-005,Se verificó cierre de puerta
+2025-08-24,B,CAM-093,Entrega completada sin novedad
+2024-08-19,A,CAM-084,Entrega completada sin novedad
+2025-07-11,B,CAM-069,Demora por tráfico
+2024-08-04,A,CAM-092,Demora por tráfico
+2024-10-15,C,CAM-062,Cliente reportó temperatura fuera de rango
+2024-06-07,A,CAM-045,Revisión del sistema de frío
+2024-05-17,C,CAM-063,Cliente reportó temperatura fuera de rango
+2025-06-18,B,CAM-022,Cliente reportó temperatura fuera de rango
+2025-08-29,B,CAM-009,Revisión del sistema de frío
+2025-03-11,A,CAM-038,Revisión del sistema de frío
+2024-03-21,B,CAM-032,Demora por tráfico
+2025-01-29,C,CAM-071,Se verificó cierre de puerta
+2024-04-12,B,CAM-001,Cliente reportó temperatura fuera de rango
+2025-09-16,B,CAM-075,Se verificó cierre de puerta
+2025-01-17,A,CAM-024,Revisión del sistema de frío
+2025-09-20,B,CAM-038,Se verificó cierre de puerta
+2025-02-02,A,CAM-063,Se verificó cierre de puerta
+2024-11-19,C,CAM-068,Cliente reportó temperatura fuera de rango
+2025-05-28,A,CAM-052,Entrega completada sin novedad
+2024-01-23,A,CAM-077,Demora por tráfico
+2024-11-11,C,CAM-078,Cliente reportó temperatura fuera de rango
+2024-02-05,C,CAM-075,Demora por tráfico
+2025-02-25,A,CAM-008,Demora por tráfico
+2025-07-13,A,CAM-077,Revisión del sistema de frío
+2024-01-24,A,CAM-004,Revisión del sistema de frío
+2024-03-12,B,CAM-097,Se verificó cierre de puerta
+2024-12-05,A,CAM-042,Entrega completada sin novedad
+2025-11-11,C,CAM-012,Revisión del sistema de frío
+2024-11-02,A,CAM-053,Cliente reportó temperatura fuera de rango
+2025-05-05,A,CAM-003,Se verificó cierre de puerta
+2025-03-03,B,CAM-052,Entrega completada sin novedad
+2025-01-05,C,CAM-028,Cliente reportó temperatura fuera de rango
+2024-05-18,C,CAM-094,Demora por tráfico
+2025-08-23,A,CAM-072,Cliente reportó temperatura fuera de rango
+2024-10-15,A,CAM-016,Se verificó cierre de puerta
+2025-01-19,A,CAM-076,Revisión del sistema de frío
+2025-09-09,C,CAM-074,Se verificó cierre de puerta
+2024-11-05,B,CAM-029,Se verificó cierre de puerta
+2024-04-12,C,CAM-059,Entrega completada sin novedad
+2024-09-12,B,CAM-046,Demora por tráfico
+2025-04-09,C,CAM-100,Revisión del sistema de frío
+2025-05-17,C,CAM-075,Cliente reportó temperatura fuera de rango
+2024-05-07,C,CAM-064,Demora por tráfico
+2025-12-10,A,CAM-075,Demora por tráfico
+2024-11-18,B,CAM-025,Entrega completada sin novedad
+2025-06-11,B,CAM-063,Entrega completada sin novedad
+2024-08-11,A,CAM-064,Se verificó cierre de puerta
+2024-08-14,A,CAM-052,Entrega completada sin novedad
+2025-03-27,C,CAM-065,Revisión del sistema de frío
+2025-04-22,A,CAM-032,Demora por tráfico
+2024-10-22,C,CAM-083,Entrega completada sin novedad
+2024-05-24,A,CAM-069,Se verificó cierre de puerta
+2025-09-16,C,CAM-002,Se verificó cierre de puerta
+2025-07-10,B,CAM-065,Entrega completada sin novedad
+2024-05-14,A,CAM-084,Se verificó cierre de puerta
+2025-04-14,A,CAM-042,Demora por tráfico
+2025-10-16,A,CAM-055,Cliente reportó temperatura fuera de rango
+2025-12-13,B,CAM-033,Entrega completada sin novedad
+2025-05-19,A,CAM-071,Cliente reportó temperatura fuera de rango
+2024-02-03,C,CAM-057,Demora por tráfico
+2024-07-29,C,CAM-013,Revisión del sistema de frío
+2025-01-17,B,CAM-096,Revisión del sistema de frío
+2024-01-19,B,CAM-069,Revisión del sistema de frío
+2025-11-05,A,CAM-071,Se verificó cierre de puerta
+2024-03-01,C,CAM-097,Demora por tráfico
+2024-03-01,C,CAM-006,Entrega completada sin novedad
+2025-08-12,B,CAM-089,Se verificó cierre de puerta
+2025-03-10,A,CAM-033,Demora por tráfico
+2025-09-28,A,CAM-021,Entrega completada sin novedad
+2024-03-14,A,CAM-083,Demora por tráfico
+2024-02-28,A,CAM-040,Cliente reportó temperatura fuera de rango
+2025-05-20,A,CAM-005,Revisión del sistema de frío
+2024-05-16,C,CAM-022,Se verificó cierre de puerta
+2025-11-15,B,CAM-059,Demora por tráfico
+2025-07-20,A,CAM-004,Entrega completada sin novedad
+2024-10-06,C,CAM-074,Revisión del sistema de frío
+2024-06-27,C,CAM-004,Cliente reportó temperatura fuera de rango
+2024-09-05,B,CAM-044,Demora por tráfico
+2024-09-11,C,CAM-029,Entrega completada sin novedad
+2025-03-19,C,CAM-079,Revisión del sistema de frío
+2025-01-11,B,CAM-081,Demora por tráfico
+2025-07-15,B,CAM-024,Se verificó cierre de puerta
+2025-05-12,B,CAM-072,Entrega completada sin novedad
+2025-08-13,C,CAM-067,Cliente reportó temperatura fuera de rango
+2024-04-03,B,CAM-027,Entrega completada sin novedad
+2024-03-18,B,CAM-087,Revisión del sistema de frío
+2025-10-01,C,CAM-022,Revisión del sistema de frío
+2024-07-01,A,CAM-008,Se verificó cierre de puerta
+2024-08-02,A,CAM-024,Revisión del sistema de frío
+2024-02-08,C,CAM-023,Se verificó cierre de puerta
+2025-03-06,B,CAM-078,Se verificó cierre de puerta
+2024-11-30,A,CAM-053,Se verificó cierre de puerta
+2024-05-27,B,CAM-088,Entrega completada sin novedad
+2024-08-29,C,CAM-029,Se verificó cierre de puerta
+2025-11-03,C,CAM-086,Cliente reportó temperatura fuera de rango
+2024-01-01,B,CAM-002,Cliente reportó temperatura fuera de rango
+2024-05-01,A,CAM-041,Entrega completada sin novedad
+2025-08-22,C,CAM-051,Se verificó cierre de puerta
+2025-12-05,C,CAM-063,Demora por tráfico
+2025-10-05,B,CAM-075,Cliente reportó temperatura fuera de rango
+2025-11-07,A,CAM-049,Revisión del sistema de frío
+2024-04-19,C,CAM-064,Se verificó cierre de puerta
+2025-12-22,C,CAM-091,Revisión del sistema de frío
+2025-03-26,B,CAM-030,Demora por tráfico
+2025-06-17,A,CAM-080,Se verificó cierre de puerta
+2024-04-04,C,CAM-077,Se verificó cierre de puerta
+2024-10-08,A,CAM-016,Demora por tráfico
+2024-02-18,B,CAM-084,Entrega completada sin novedad
+2024-08-07,C,CAM-025,Demora por tráfico
+2025-12-03,C,CAM-004,Entrega completada sin novedad
+2024-05-18,C,CAM-091,Demora por tráfico
+2025-02-21,A,CAM-099,Demora por tráfico
+2025-08-16,A,CAM-057,Demora por tráfico
+2025-03-29,A,CAM-005,Revisión del sistema de frío
+2025-08-17,C,CAM-010,Revisión del sistema de frío
+2025-02-10,B,CAM-083,Demora por tráfico
+2024-10-31,A,CAM-078,Entrega completada sin novedad
+2024-02-14,C,CAM-056,Entrega completada sin novedad
+2025-12-07,C,CAM-087,Cliente reportó temperatura fuera de rango
+2024-04-20,B,CAM-009,Revisión del sistema de frío
+2024-08-09,C,CAM-059,Entrega completada sin novedad
+2025-10-08,C,CAM-047,Revisión del sistema de frío
+2025-06-29,A,CAM-073,Entrega completada sin novedad
+2024-01-09,B,CAM-037,Se verificó cierre de puerta
+2024-09-16,B,CAM-044,Demora por tráfico
+2025-11-09,C,CAM-014,Entrega completada sin novedad
+2024-09-11,B,CAM-047,Se verificó cierre de puerta
+2025-03-31,C,CAM-061,Cliente reportó temperatura fuera de rango
+2024-03-11,C,CAM-024,Revisión del sistema de frío
+2024-02-07,A,CAM-053,Revisión del sistema de frío
+2024-07-07,A,CAM-050,Se verificó cierre de puerta
+2025-03-18,C,CAM-078,Revisión del sistema de frío
+2025-11-15,C,CAM-010,Se verificó cierre de puerta
+2025-08-06,A,CAM-007,Demora por tráfico
+2025-04-12,A,CAM-063,Demora por tráfico
+2025-12-26,A,CAM-054,Revisión del sistema de frío
+2025-01-06,C,CAM-051,Cliente reportó temperatura fuera de rango
+2025-09-17,A,CAM-078,Se verificó cierre de puerta
+2024-01-25,A,CAM-013,Se verificó cierre de puerta
+2025-11-13,B,CAM-046,Revisión del sistema de frío
+2024-02-01,B,CAM-086,Revisión del sistema de frío
+2025-04-22,C,CAM-071,Cliente reportó temperatura fuera de rango
+2024-11-06,B,CAM-014,Revisión del sistema de frío
+2025-10-20,C,CAM-001,Entrega completada sin novedad
+2024-01-18,B,CAM-025,Entrega completada sin novedad
+2024-01-16,A,CAM-064,Se verificó cierre de puerta
+2024-01-29,C,CAM-031,Cliente reportó temperatura fuera de rango
+2025-03-04,C,CAM-080,Se verificó cierre de puerta
+2025-08-30,B,CAM-003,Demora por tráfico
+2025-07-22,B,CAM-083,Revisión del sistema de frío
+2025-08-29,A,CAM-001,Se verificó cierre de puerta
+2025-03-31,C,CAM-043,Demora por tráfico
+2024-11-27,C,CAM-094,Cliente reportó temperatura fuera de rango
+2024-09-06,B,CAM-089,Revisión del sistema de frío
+2025-12-12,B,CAM-100,Se verificó cierre de puerta
+2025-04-09,A,CAM-006,Cliente reportó temperatura fuera de rango
+2025-10-14,C,CAM-065,Revisión del sistema de frío
+2024-05-12,B,CAM-064,Demora por tráfico
+2024-02-15,A,CAM-055,Cliente reportó temperatura fuera de rango
+2024-05-30,B,CAM-014,Entrega completada sin novedad
+2024-12-15,C,CAM-024,Entrega completada sin novedad
+2025-12-08,A,CAM-015,Entrega completada sin novedad
+2024-11-02,A,CAM-044,Se verificó cierre de puerta
+2024-11-09,C,CAM-098,Se verificó cierre de puerta
+2024-09-28,C,CAM-089,Cliente reportó temperatura fuera de rango
+2025-08-07,A,CAM-008,Cliente reportó temperatura fuera de rango
+2024-10-05,A,CAM-085,Entrega completada sin novedad
+2025-06-23,A,CAM-081,Entrega completada sin novedad
+2024-09-19,A,CAM-011,Revisión del sistema de frío
+2024-02-23,A,CAM-019,Se verificó cierre de puerta
+2025-07-19,A,CAM-003,Revisión del sistema de frío
+2025-01-25,B,CAM-047,Entrega completada sin novedad
+2025-09-28,A,CAM-013,Demora por tráfico
+2025-05-28,C,CAM-025,Cliente reportó temperatura fuera de rango
+2025-07-17,B,CAM-071,Demora por tráfico
+2025-07-15,B,CAM-044,Revisión del sistema de frío
+2025-03-25,A,CAM-075,Entrega completada sin novedad
+2025-04-21,B,CAM-018,Demora por tráfico
+2025-07-20,B,CAM-043,Se verificó cierre de puerta
+2024-08-08,C,CAM-012,Revisión del sistema de frío
+2024-03-10,B,CAM-036,Demora por tráfico
+2025-06-22,C,CAM-047,Entrega completada sin novedad
+2025-08-15,B,CAM-036,Entrega completada sin novedad
+2025-02-13,C,CAM-099,Se verificó cierre de puerta
+2024-07-10,A,CAM-007,Cliente reportó temperatura fuera de rango
+2024-10-24,C,CAM-044,Se verificó cierre de puerta
+2025-02-24,A,CAM-048,Demora por tráfico
+2025-01-19,A,CAM-052,Revisión del sistema de frío
+2024-07-28,B,CAM-057,Cliente reportó temperatura fuera de rango
+2024-10-10,A,CAM-063,Entrega completada sin novedad
+2024-11-29,C,CAM-020,Revisión del sistema de frío
+2025-07-16,C,CAM-087,Demora por tráfico
+2025-01-05,A,CAM-076,Revisión del sistema de frío
+2025-04-04,B,CAM-031,Revisión del sistema de frío
+2024-09-02,B,CAM-076,Se verificó cierre de puerta
+2025-12-21,A,CAM-087,Cliente reportó temperatura fuera de rango
+2025-06-28,A,CAM-013,Se verificó cierre de puerta
+2025-04-19,B,CAM-011,Revisión del sistema de frío
+2025-06-29,C,CAM-070,Cliente reportó temperatura fuera de rango
+2025-01-04,A,CAM-072,Revisión del sistema de frío
+2024-08-20,C,CAM-074,Entrega completada sin novedad
+2024-03-10,B,CAM-079,Cliente reportó temperatura fuera de rango
+2024-04-30,C,CAM-051,Demora por tráfico
+2024-05-02,B,CAM-032,Demora por tráfico
+2024-06-15,B,CAM-070,Demora por tráfico
+2024-07-29,C,CAM-007,Cliente reportó temperatura fuera de rango
+2024-01-01,C,CAM-008,Cliente reportó temperatura fuera de rango
+2025-08-04,A,CAM-043,Demora por tráfico
+2025-02-07,B,CAM-012,Revisión del sistema de frío
+2025-02-21,C,CAM-037,Revisión del sistema de frío
+2024-09-28,C,CAM-061,Entrega completada sin novedad
+2025-12-29,A,CAM-085,Revisión del sistema de frío
+2025-04-05,A,CAM-029,Revisión del sistema de frío
+2024-03-09,A,CAM-045,Entrega completada sin novedad
+2024-03-02,A,CAM-021,Cliente reportó temperatura fuera de rango
+2025-01-04,C,CAM-007,Entrega completada sin novedad
+2024-06-03,C,CAM-056,Se verificó cierre de puerta
+2024-05-30,C,CAM-077,Cliente reportó temperatura fuera de rango
+2025-03-13,B,CAM-011,Se verificó cierre de puerta
+2024-03-01,A,CAM-005,Revisión del sistema de frío
+2024-02-15,C,CAM-044,Entrega completada sin novedad
+2024-08-23,C,CAM-096,Demora por tráfico
+2024-12-29,B,CAM-025,Demora por tráfico
+2025-05-31,B,CAM-012,Cliente reportó temperatura fuera de rango
+2024-10-18,C,CAM-097,Cliente reportó temperatura fuera de rango
+2024-06-13,A,CAM-023,Revisión del sistema de frío
+2024-07-15,A,CAM-091,Se verificó cierre de puerta
+2025-04-11,B,CAM-070,Demora por tráfico
+2024-07-28,B,CAM-042,Entrega completada sin novedad
+2025-05-16,A,CAM-069,Se verificó cierre de puerta
+2024-01-20,A,CAM-100,Demora por tráfico
+2025-07-16,B,CAM-004,Demora por tráfico
+2024-03-03,B,CAM-028,Demora por tráfico
+2025-06-15,C,CAM-088,Cliente reportó temperatura fuera de rango
+2025-01-27,C,CAM-022,Cliente reportó temperatura fuera de rango
+2025-03-25,C,CAM-092,Entrega completada sin novedad
+2024-11-29,A,CAM-034,Se verificó cierre de puerta
+2025-12-26,A,CAM-005,Cliente reportó temperatura fuera de rango
+2025-01-27,B,CAM-006,Se verificó cierre de puerta
+2024-12-15,C,CAM-093,Cliente reportó temperatura fuera de rango
+2025-03-07,C,CAM-055,Cliente reportó temperatura fuera de rango
+2024-02-04,C,CAM-059,Revisión del sistema de frío
+2024-05-21,A,CAM-020,Revisión del sistema de frío
+2024-09-24,B,CAM-054,Se verificó cierre de puerta
+2025-08-01,B,CAM-050,Se verificó cierre de puerta
+2025-08-15,B,CAM-002,Entrega completada sin novedad
+2025-03-30,C,CAM-091,Demora por tráfico
+2025-05-12,B,CAM-070,Cliente reportó temperatura fuera de rango
+2025-01-05,A,CAM-006,Demora por tráfico
+2025-04-25,A,CAM-056,Entrega completada sin novedad
+2024-06-04,A,CAM-056,Se verificó cierre de puerta
+2024-06-11,C,CAM-017,Se verificó cierre de puerta
+2024-06-19,A,CAM-021,Demora por tráfico
+2025-02-17,B,CAM-025,Se verificó cierre de puerta
+2025-03-03,B,CAM-032,Cliente reportó temperatura fuera de rango
+2025-04-06,A,CAM-005,Revisión del sistema de frío
+2025-10-17,A,CAM-028,Cliente reportó temperatura fuera de rango
+2025-04-18,A,CAM-078,Revisión del sistema de frío
+2024-08-23,C,CAM-026,Revisión del sistema de frío
+2025-03-18,C,CAM-071,Entrega completada sin novedad
+2024-05-02,A,CAM-017,Cliente reportó temperatura fuera de rango
+2025-10-03,A,CAM-049,Cliente reportó temperatura fuera de rango
+2025-03-08,A,CAM-030,Revisión del sistema de frío
+2024-01-01,A,CAM-064,Entrega completada sin novedad
+2024-10-27,C,CAM-046,Entrega completada sin novedad
+2024-08-09,B,CAM-009,Entrega completada sin novedad
+2024-10-06,A,CAM-024,Se verificó cierre de puerta
+2024-05-20,C,CAM-012,Entrega completada sin novedad
+2024-09-05,B,CAM-003,Se verificó cierre de puerta
+2024-04-29,B,CAM-020,Demora por tráfico
+2025-08-27,B,CAM-076,Cliente reportó temperatura fuera de rango
+2025-12-06,C,CAM-033,Entrega completada sin novedad
+2025-09-19,C,CAM-006,Se verificó cierre de puerta
+2024-04-10,C,CAM-053,Revisión del sistema de frío
+2025-06-09,B,CAM-077,Revisión del sistema de frío
+2024-08-27,A,CAM-052,Se verificó cierre de puerta
+2025-04-18,C,CAM-019,Revisión del sistema de frío
+2025-08-02,A,CAM-094,Entrega completada sin novedad
+2025-12-11,A,CAM-035,Entrega completada sin novedad
+2024-12-09,B,CAM-039,Entrega completada sin novedad
+2025-12-02,C,CAM-060,Entrega completada sin novedad
+2025-10-17,C,CAM-024,Entrega completada sin novedad
+2024-08-23,B,CAM-093,Cliente reportó temperatura fuera de rango
+2025-05-24,A,CAM-046,Cliente reportó temperatura fuera de rango
+2025-08-25,B,CAM-049,Demora por tráfico
+2025-05-01,A,CAM-044,Revisión del sistema de frío
+2025-02-11,B,CAM-050,Cliente reportó temperatura fuera de rango
+2025-03-29,B,CAM-067,Cliente reportó temperatura fuera de rango
+2024-02-15,B,CAM-085,Cliente reportó temperatura fuera de rango
+2025-09-24,B,CAM-001,Entrega completada sin novedad
+2024-05-03,C,CAM-079,Revisión del sistema de frío
+2024-01-05,B,CAM-003,Demora por tráfico
+2024-07-18,A,CAM-049,Demora por tráfico
+2025-04-25,C,CAM-065,Cliente reportó temperatura fuera de rango
+2024-09-09,B,CAM-044,Revisión del sistema de frío
+2025-09-24,A,CAM-092,Revisión del sistema de frío
+2025-07-01,C,CAM-033,Cliente reportó temperatura fuera de rango
+2025-06-16,B,CAM-014,Revisión del sistema de frío
+2024-05-24,B,CAM-090,Revisión del sistema de frío
+2025-12-16,B,CAM-094,Se verificó cierre de puerta
+2025-01-15,A,CAM-078,Demora por tráfico
+2024-08-20,C,CAM-079,Entrega completada sin novedad
+2025-05-01,C,CAM-082,Revisión del sistema de frío
+2024-04-09,A,CAM-027,Entrega completada sin novedad
+2024-10-15,A,CAM-079,Entrega completada sin novedad
+2025-06-22,C,CAM-056,Se verificó cierre de puerta
+2024-11-26,A,CAM-081,Demora por tráfico
+2025-01-17,B,CAM-091,Revisión del sistema de frío
+2025-11-13,B,CAM-054,Demora por tráfico
+2024-01-29,C,CAM-086,Entrega completada sin novedad
+2024-08-30,C,CAM-013,Entrega completada sin novedad
+2024-06-23,C,CAM-070,Revisión del sistema de frío
+2024-10-16,C,CAM-058,Revisión del sistema de frío
+2024-08-13,C,CAM-094,Revisión del sistema de frío
+2025-03-08,C,CAM-050,Revisión del sistema de frío
+2025-11-05,A,CAM-013,Se verificó cierre de puerta
+2025-08-31,C,CAM-072,Cliente reportó temperatura fuera de rango
+2024-09-02,B,CAM-074,Revisión del sistema de frío
+2025-01-16,C,CAM-045,Entrega completada sin novedad
+2025-11-26,A,CAM-068,Revisión del sistema de frío
+2024-06-02,A,CAM-048,Demora por tráfico
+2024-12-14,C,CAM-049,Se verificó cierre de puerta
+2024-11-08,C,CAM-042,Se verificó cierre de puerta
+2024-07-09,C,CAM-064,Cliente reportó temperatura fuera de rango
+2024-10-05,C,CAM-003,Se verificó cierre de puerta
+2025-02-24,C,CAM-044,Demora por tráfico
+2024-08-30,C,CAM-067,Cliente reportó temperatura fuera de rango
+2025-04-06,C,CAM-028,Cliente reportó temperatura fuera de rango
+2025-02-17,A,CAM-084,Revisión del sistema de frío
+2024-06-04,C,CAM-048,Demora por tráfico
+2024-09-25,B,CAM-100,Se verificó cierre de puerta
+2024-07-08,B,CAM-078,Se verificó cierre de puerta
+2024-05-05,A,CAM-075,Revisión del sistema de frío
+2024-11-30,B,CAM-002,Cliente reportó temperatura fuera de rango
+2025-07-06,B,CAM-087,Revisión del sistema de frío
+2024-04-23,B,CAM-078,Entrega completada sin novedad
+2025-08-25,C,CAM-071,Se verificó cierre de puerta
+2024-01-30,A,CAM-084,Demora por tráfico
+2024-08-24,B,CAM-006,Cliente reportó temperatura fuera de rango
+2025-04-04,A,CAM-032,Se verificó cierre de puerta
+2025-10-08,A,CAM-023,Se verificó cierre de puerta
+2025-03-02,A,CAM-011,Se verificó cierre de puerta
+2024-06-16,C,CAM-038,Revisión del sistema de frío
+2024-09-27,A,CAM-072,Entrega completada sin novedad
+2025-06-08,A,CAM-015,Demora por tráfico
+2025-09-21,B,CAM-021,Se verificó cierre de puerta
+2025-04-08,C,CAM-054,Se verificó cierre de puerta
+2025-03-23,C,CAM-085,Demora por tráfico
+2024-10-11,A,CAM-041,Se verificó cierre de puerta
+2024-05-03,B,CAM-087,Revisión del sistema de frío
+2024-05-20,A,CAM-050,Cliente reportó temperatura fuera de rango
+2024-11-25,A,CAM-025,Revisión del sistema de frío
+2024-05-17,C,CAM-061,Se verificó cierre de puerta
+2024-12-18,C,CAM-047,Revisión del sistema de frío
+2025-01-06,C,CAM-009,Entrega completada sin novedad
+2025-11-20,C,CAM-023,Entrega completada sin novedad
+2025-10-03,C,CAM-026,Cliente reportó temperatura fuera de rango
+2024-06-10,C,CAM-026,Cliente reportó temperatura fuera de rango
+2025-03-08,C,CAM-003,Cliente reportó temperatura fuera de rango
+2025-10-21,C,CAM-099,Demora por tráfico
+2025-05-17,A,CAM-091,Cliente reportó temperatura fuera de rango
+2025-10-20,B,CAM-100,Entrega completada sin novedad
+2025-05-26,C,CAM-097,Se verificó cierre de puerta
+2025-12-06,C,CAM-098,Revisión del sistema de frío
+2024-11-25,B,CAM-064,Demora por tráfico
+2025-03-10,B,CAM-090,Demora por tráfico
+2025-08-18,B,CAM-008,Entrega completada sin novedad
+2024-01-25,C,CAM-022,Entrega completada sin novedad
+2025-06-17,B,CAM-004,Cliente reportó temperatura fuera de rango
+2024-08-04,B,CAM-022,Revisión del sistema de frío
+2024-11-21,B,CAM-025,Demora por tráfico
+2024-05-06,C,CAM-010,Cliente reportó temperatura fuera de rango
+2024-10-31,B,CAM-016,Se verificó cierre de puerta
+2025-08-27,B,CAM-090,Demora por tráfico
+2025-02-08,B,CAM-090,Cliente reportó temperatura fuera de rango
+2025-02-25,B,CAM-080,Entrega completada sin novedad
+2024-07-04,A,CAM-057,Cliente reportó temperatura fuera de rango
+2024-07-04,C,CAM-039,Entrega completada sin novedad
+2025-03-03,B,CAM-008,Revisión del sistema de frío
+2025-11-12,C,CAM-035,Entrega completada sin novedad
+2024-04-25,A,CAM-054,Demora por tráfico
+2024-10-07,C,CAM-037,Demora por tráfico
+2024-07-28,B,CAM-051,Cliente reportó temperatura fuera de rango
+2025-12-17,C,CAM-012,Demora por tráfico
+2024-04-29,C,CAM-075,Se verificó cierre de puerta
+2025-11-19,C,CAM-048,Demora por tráfico
+2025-09-18,C,CAM-063,Cliente reportó temperatura fuera de rango
+2024-12-03,B,CAM-096,Cliente reportó temperatura fuera de rango
+2024-07-13,C,CAM-015,Cliente reportó temperatura fuera de rango
+2024-09-25,B,CAM-058,Cliente reportó temperatura fuera de rango
+2024-03-06,C,CAM-082,Entrega completada sin novedad
+2025-04-04,B,CAM-055,Se verificó cierre de puerta
+2025-09-29,B,CAM-075,Se verificó cierre de puerta
+2025-01-20,B,CAM-036,Entrega completada sin novedad
+2025-05-29,C,CAM-074,Entrega completada sin novedad
+2025-05-13,C,CAM-016,Se verificó cierre de puerta
+2024-06-01,C,CAM-060,Se verificó cierre de puerta
+2024-01-03,B,CAM-010,Se verificó cierre de puerta
+2024-01-08,A,CAM-053,Entrega completada sin novedad
+2024-10-20,C,CAM-053,Cliente reportó temperatura fuera de rango
+2025-10-10,B,CAM-097,Entrega completada sin novedad
+2024-12-16,B,CAM-053,Cliente reportó temperatura fuera de rango
+2025-07-11,A,CAM-006,Demora por tráfico
+2024-10-07,A,CAM-048,Revisión del sistema de frío
+2024-10-30,C,CAM-078,Entrega completada sin novedad
+2024-04-24,C,CAM-038,Entrega completada sin novedad
+2024-08-14,A,CAM-100,Demora por tráfico
+2025-12-20,A,CAM-036,Revisión del sistema de frío
+2024-10-21,B,CAM-087,Se verificó cierre de puerta
+2024-12-24,A,CAM-040,Entrega completada sin novedad
+2025-02-10,C,CAM-072,Cliente reportó temperatura fuera de rango
+2024-11-27,A,CAM-054,Cliente reportó temperatura fuera de rango
+2025-02-11,A,CAM-038,Se verificó cierre de puerta
+2024-11-24,C,CAM-064,Demora por tráfico
+2025-06-19,B,CAM-097,Entrega completada sin novedad
+2025-08-12,C,CAM-098,Entrega completada sin novedad
+2024-04-29,A,CAM-039,Se verificó cierre de puerta
+2025-07-15,C,CAM-041,Revisión del sistema de frío
+2024-10-28,A,CAM-097,Demora por tráfico
+2025-05-21,C,CAM-053,Entrega completada sin novedad
+2025-01-19,B,CAM-079,Cliente reportó temperatura fuera de rango
+2024-04-28,B,CAM-089,Cliente reportó temperatura fuera de rango
+2025-11-12,A,CAM-088,Revisión del sistema de frío
+2025-06-27,A,CAM-001,Revisión del sistema de frío
+2024-02-21,C,CAM-060,Demora por tráfico
+2024-01-24,C,CAM-008,Demora por tráfico
+2025-08-01,C,CAM-006,Entrega completada sin novedad
+2024-04-12,C,CAM-099,Cliente reportó temperatura fuera de rango
+2025-11-14,C,CAM-003,Demora por tráfico
+2024-05-12,A,CAM-016,Entrega completada sin novedad
+2024-09-17,C,CAM-006,Demora por tráfico
+2025-11-07,A,CAM-055,Cliente reportó temperatura fuera de rango
+2024-07-21,C,CAM-093,Se verificó cierre de puerta
+2024-08-13,A,CAM-096,Demora por tráfico
+2024-05-21,C,CAM-047,Se verificó cierre de puerta
+2024-09-16,B,CAM-073,Cliente reportó temperatura fuera de rango
+2024-04-30,A,CAM-081,Cliente reportó temperatura fuera de rango
+2024-03-03,C,CAM-053,Entrega completada sin novedad
+2025-03-20,B,CAM-002,Se verificó cierre de puerta
+2024-04-09,B,CAM-048,Se verificó cierre de puerta
+2025-04-14,A,CAM-030,Demora por tráfico
+2024-03-05,B,CAM-032,Demora por tráfico
+2024-03-03,B,CAM-088,Se verificó cierre de puerta
+2024-11-08,C,CAM-007,Se verificó cierre de puerta
+2025-05-02,A,CAM-042,Cliente reportó temperatura fuera de rango
+2025-09-23,A,CAM-034,Se verificó cierre de puerta
+2025-10-11,C,CAM-075,Demora por tráfico
+2024-09-14,B,CAM-057,Demora por tráfico
+2024-10-02,A,CAM-035,Se verificó cierre de puerta
+2024-04-22,A,CAM-009,Entrega completada sin novedad
+2025-12-06,B,CAM-088,Revisión del sistema de frío
+2024-04-10,A,CAM-065,Entrega completada sin novedad
+2024-03-11,B,CAM-015,Cliente reportó temperatura fuera de rango
+2024-10-09,B,CAM-027,Entrega completada sin novedad
+2025-11-24,C,CAM-062,Se verificó cierre de puerta
+2024-05-11,B,CAM-003,Revisión del sistema de frío
+2025-08-21,B,CAM-043,Revisión del sistema de frío
+2024-10-05,C,CAM-056,Cliente reportó temperatura fuera de rango
+2024-11-10,C,CAM-065,Demora por tráfico
+2024-03-10,C,CAM-034,Revisión del sistema de frío
+2025-09-25,A,CAM-011,Cliente reportó temperatura fuera de rango
+2025-04-28,C,CAM-032,Revisión del sistema de frío
+2024-03-27,C,CAM-089,Cliente reportó temperatura fuera de rango
+2024-02-05,B,CAM-044,Cliente reportó temperatura fuera de rango
+2024-09-20,B,CAM-009,Cliente reportó temperatura fuera de rango
+2025-08-08,A,CAM-051,Revisión del sistema de frío
+2024-06-17,A,CAM-051,Entrega completada sin novedad
+2024-06-24,B,CAM-089,Demora por tráfico
+2024-07-12,C,CAM-072,Se verificó cierre de puerta
+2024-05-15,C,CAM-040,Se verificó cierre de puerta
+2024-09-11,A,CAM-088,Se verificó cierre de puerta
+2024-12-24,B,CAM-094,Demora por tráfico
+2025-05-20,A,CAM-007,Revisión del sistema de frío
+2024-06-22,A,CAM-023,Se verificó cierre de puerta
+2024-12-14,B,CAM-090,Demora por tráfico
+2025-07-08,A,CAM-001,Cliente reportó temperatura fuera de rango
+2025-06-06,B,CAM-050,Revisión del sistema de frío
+2025-02-07,C,CAM-009,Entrega completada sin novedad
+2025-12-13,A,CAM-085,Revisión del sistema de frío
+2024-05-10,B,CAM-012,Entrega completada sin novedad
+2024-08-21,A,CAM-040,Se verificó cierre de puerta
+2025-10-19,A,CAM-037,Demora por tráfico
+2025-10-17,A,CAM-043,Revisión del sistema de frío
+2025-02-13,C,CAM-100,Demora por tráfico
+2025-03-14,C,CAM-045,Entrega completada sin novedad
+2024-11-18,C,CAM-039,Se verificó cierre de puerta
+2025-02-19,B,CAM-035,Revisión del sistema de frío
+2025-06-20,A,CAM-066,Se verificó cierre de puerta
+2025-12-02,B,CAM-068,Se verificó cierre de puerta
+2025-11-29,C,CAM-023,Se verificó cierre de puerta
+2024-09-12,B,CAM-014,Revisión del sistema de frío
+2025-11-30,C,CAM-099,Se verificó cierre de puerta
+2024-08-21,C,CAM-074,Demora por tráfico
+2025-06-16,C,CAM-043,Cliente reportó temperatura fuera de rango
+2025-04-12,B,CAM-084,Entrega completada sin novedad
+2024-09-09,C,CAM-063,Cliente reportó temperatura fuera de rango
+2025-05-25,C,CAM-100,Entrega completada sin novedad
+2024-10-29,A,CAM-081,Entrega completada sin novedad
+2024-09-05,A,CAM-068,Cliente reportó temperatura fuera de rango
+2025-01-23,A,CAM-087,Demora por tráfico
+2025-05-18,C,CAM-089,Demora por tráfico
+2025-07-17,B,CAM-097,Cliente reportó temperatura fuera de rango
+2025-05-21,B,CAM-076,Revisión del sistema de frío
+2024-12-01,B,CAM-047,Entrega completada sin novedad
+2025-03-08,C,CAM-068,Entrega completada sin novedad
+2024-03-15,C,CAM-066,Se verificó cierre de puerta
+2025-06-23,C,CAM-019,Entrega completada sin novedad
+2025-04-23,C,CAM-027,Cliente reportó temperatura fuera de rango
+2025-10-07,C,CAM-086,Revisión del sistema de frío
+2025-03-11,B,CAM-030,Demora por tráfico
+2024-12-15,A,CAM-067,Cliente reportó temperatura fuera de rango
+2025-12-09,C,CAM-017,Demora por tráfico
+2025-12-26,C,CAM-042,Se verificó cierre de puerta
+2025-06-16,B,CAM-037,Demora por tráfico
+2025-08-21,C,CAM-086,Se verificó cierre de puerta
+2025-06-29,C,CAM-026,Revisión del sistema de frío
+2024-10-05,A,CAM-073,Cliente reportó temperatura fuera de rango
+2024-07-25,A,CAM-010,Cliente reportó temperatura fuera de rango
+2024-01-26,C,CAM-037,Revisión del sistema de frío
+2024-07-20,C,CAM-074,Entrega completada sin novedad
+2024-01-29,A,CAM-015,Se verificó cierre de puerta
+2024-01-31,A,CAM-071,Se verificó cierre de puerta
+2025-04-24,C,CAM-058,Revisión del sistema de frío
+2024-03-16,B,CAM-092,Demora por tráfico
+2024-10-14,C,CAM-093,Demora por tráfico
+2024-07-06,B,CAM-021,Entrega completada sin novedad
+2024-07-31,C,CAM-002,Se verificó cierre de puerta
+2025-12-27,B,CAM-080,Revisión del sistema de frío
+2024-07-29,B,CAM-037,Se verificó cierre de puerta
+2025-12-18,B,CAM-001,Se verificó cierre de puerta
+2024-07-18,A,CAM-043,Se verificó cierre de puerta
+2024-12-07,B,CAM-092,Cliente reportó temperatura fuera de rango
+2025-09-02,A,CAM-097,Cliente reportó temperatura fuera de rango
+2025-01-18,A,CAM-083,Revisión del sistema de frío
+2025-01-13,C,CAM-010,Se verificó cierre de puerta
+2024-07-19,B,CAM-014,Entrega completada sin novedad
+2024-11-29,C,CAM-078,Revisión del sistema de frío
+2025-02-05,A,CAM-005,Se verificó cierre de puerta
+2025-04-01,C,CAM-004,Entrega completada sin novedad
+2025-09-09,B,CAM-082,Demora por tráfico
+2024-06-12,A,CAM-008,Revisión del sistema de frío
+2024-02-26,B,CAM-100,Revisión del sistema de frío
+2024-02-05,A,CAM-022,Cliente reportó temperatura fuera de rango
+2024-08-04,B,CAM-079,Revisión del sistema de frío
+2024-09-23,A,CAM-081,Revisión del sistema de frío
+2024-12-12,C,CAM-075,Entrega completada sin novedad
+2024-12-29,A,CAM-034,Cliente reportó temperatura fuera de rango
+2025-11-10,B,CAM-081,Se verificó cierre de puerta
+2024-04-16,C,CAM-094,Entrega completada sin novedad
+2024-06-27,C,CAM-016,Demora por tráfico
+2024-06-26,B,CAM-042,Se verificó cierre de puerta
+2024-11-28,C,CAM-095,Se verificó cierre de puerta
+2024-12-11,C,CAM-083,Cliente reportó temperatura fuera de rango
+2024-02-12,A,CAM-029,Cliente reportó temperatura fuera de rango
+2024-07-16,B,CAM-010,Demora por tráfico
+2024-10-27,B,CAM-003,Revisión del sistema de frío
+2025-02-20,B,CAM-087,Se verificó cierre de puerta
+2024-11-15,C,CAM-039,Demora por tráfico
+2025-07-30,A,CAM-054,Revisión del sistema de frío
+2025-07-19,C,CAM-018,Se verificó cierre de puerta
+2025-08-17,A,CAM-037,Demora por tráfico
+2024-07-25,C,CAM-087,Entrega completada sin novedad
+2025-05-11,B,CAM-011,Demora por tráfico
+2025-02-14,C,CAM-067,Demora por tráfico
+2025-04-22,A,CAM-045,Revisión del sistema de frío
+2024-08-29,B,CAM-041,Cliente reportó temperatura fuera de rango
+2025-01-06,B,CAM-099,Revisión del sistema de frío
+2024-09-16,C,CAM-091,Entrega completada sin novedad
+2025-06-24,A,CAM-037,Demora por tráfico
+2025-03-20,B,CAM-035,Entrega completada sin novedad
+2024-05-06,A,CAM-075,Revisión del sistema de frío
+2025-08-03,A,CAM-046,Revisión del sistema de frío
+2025-03-15,A,CAM-047,Cliente reportó temperatura fuera de rango
+2025-09-01,B,CAM-052,Cliente reportó temperatura fuera de rango
+2025-02-04,B,CAM-051,Cliente reportó temperatura fuera de rango
+2025-04-01,A,CAM-054,Entrega completada sin novedad
+2025-11-25,C,CAM-072,Se verificó cierre de puerta
+2025-08-09,A,CAM-014,Demora por tráfico
+2025-02-17,A,CAM-094,Revisión del sistema de frío
+2025-02-08,A,CAM-002,Se verificó cierre de puerta
+2025-05-23,C,CAM-018,Cliente reportó temperatura fuera de rango
+2024-08-23,C,CAM-085,Cliente reportó temperatura fuera de rango
+2025-12-19,A,CAM-033,Se verificó cierre de puerta
+2024-09-22,B,CAM-012,Revisión del sistema de frío
+2025-11-06,A,CAM-017,Cliente reportó temperatura fuera de rango
+2025-07-01,A,CAM-058,Cliente reportó temperatura fuera de rango
+2024-02-18,B,CAM-020,Revisión del sistema de frío
+2025-10-13,C,CAM-027,Demora por tráfico
+2025-07-04,A,CAM-027,Entrega completada sin novedad
+2024-01-06,A,CAM-002,Revisión del sistema de frío
+2025-10-12,A,CAM-024,Cliente reportó temperatura fuera de rango
+2024-11-02,B,CAM-089,Se verificó cierre de puerta
+2024-01-23,B,CAM-067,Cliente reportó temperatura fuera de rango
+2025-11-17,A,CAM-034,Revisión del sistema de frío
+2025-05-31,A,CAM-030,Cliente reportó temperatura fuera de rango
+2024-06-04,C,CAM-072,Demora por tráfico
+2024-05-19,B,CAM-055,Demora por tráfico
+2025-04-06,C,CAM-045,Demora por tráfico
+2025-08-17,B,CAM-065,Entrega completada sin novedad
+2025-06-22,C,CAM-051,Se verificó cierre de puerta
+2025-06-14,C,CAM-093,Demora por tráfico
+2025-11-12,C,CAM-087,Demora por tráfico
+2024-12-17,C,CAM-056,Se verificó cierre de puerta
+2024-11-09,B,CAM-037,Entrega completada sin novedad
+2024-09-23,B,CAM-075,Demora por tráfico
+2025-07-27,B,CAM-028,Cliente reportó temperatura fuera de rango
+2025-05-23,A,CAM-027,Demora por tráfico
+2024-03-27,A,CAM-063,Cliente reportó temperatura fuera de rango
+2025-11-18,C,CAM-018,Revisión del sistema de frío
+2025-08-27,C,CAM-063,Cliente reportó temperatura fuera de rango
+2025-11-04,C,CAM-031,Cliente reportó temperatura fuera de rango
+2024-05-25,C,CAM-081,Entrega completada sin novedad
+2024-11-11,C,CAM-081,Se verificó cierre de puerta
+2025-11-24,A,CAM-095,Cliente reportó temperatura fuera de rango
+2025-04-30,B,CAM-002,Revisión del sistema de frío
+2025-08-19,C,CAM-099,Entrega completada sin novedad
+2024-07-07,A,CAM-026,Cliente reportó temperatura fuera de rango
+2024-12-23,A,CAM-078,Revisión del sistema de frío
+2025-02-03,B,CAM-068,Demora por tráfico
+2025-06-01,B,CAM-094,Cliente reportó temperatura fuera de rango
+2024-07-20,B,CAM-034,Demora por tráfico
+2024-05-16,A,CAM-027,Se verificó cierre de puerta
+2024-10-02,C,CAM-079,Entrega completada sin novedad
+2025-04-11,B,CAM-066,Revisión del sistema de frío
+2025-01-24,B,CAM-049,Entrega completada sin novedad
+2024-09-07,B,CAM-074,Demora por tráfico
+2025-07-07,C,CAM-071,Cliente reportó temperatura fuera de rango
+2024-06-01,B,CAM-069,Entrega completada sin novedad
+2025-06-20,B,CAM-094,Cliente reportó temperatura fuera de rango
+2025-05-28,C,CAM-063,Demora por tráfico
+2024-12-31,A,CAM-069,Revisión del sistema de frío
+2025-01-03,A,CAM-016,Revisión del sistema de frío
+2025-11-27,C,CAM-082,Demora por tráfico
+2025-07-23,C,CAM-098,Demora por tráfico
+2025-04-27,C,CAM-100,Revisión del sistema de frío
+2024-06-11,B,CAM-053,Entrega completada sin novedad
+2025-03-23,A,CAM-091,Se verificó cierre de puerta
+2025-10-25,C,CAM-080,Revisión del sistema de frío
+2025-03-03,A,CAM-085,Demora por tráfico
+2025-09-15,C,CAM-091,Entrega completada sin novedad
+2024-04-30,A,CAM-073,Cliente reportó temperatura fuera de rango
+2024-04-04,C,CAM-010,Cliente reportó temperatura fuera de rango
+2025-04-15,A,CAM-024,Se verificó cierre de puerta
+2024-11-10,A,CAM-007,Demora por tráfico
+2024-12-15,A,CAM-049,Cliente reportó temperatura fuera de rango
+2024-05-21,C,CAM-034,Entrega completada sin novedad
+2024-03-16,A,CAM-015,Se verificó cierre de puerta
+2024-05-21,B,CAM-058,Entrega completada sin novedad
+2024-06-24,A,CAM-052,Cliente reportó temperatura fuera de rango
+2025-10-22,B,CAM-017,Se verificó cierre de puerta
+2024-03-10,A,CAM-097,Entrega completada sin novedad
+2025-07-05,C,CAM-002,Entrega completada sin novedad
+2025-04-08,B,CAM-086,Revisión del sistema de frío
+2024-04-15,A,CAM-058,Cliente reportó temperatura fuera de rango
+2024-06-17,B,CAM-069,Revisión del sistema de frío
+2024-01-09,A,CAM-039,Se verificó cierre de puerta
+2024-12-10,B,CAM-100,Demora por tráfico
+2025-03-29,C,CAM-099,Demora por tráfico
+2025-01-23,B,CAM-059,Demora por tráfico
+2024-08-17,A,CAM-095,Entrega completada sin novedad
+2024-10-28,A,CAM-069,Revisión del sistema de frío
+2025-11-10,A,CAM-098,Cliente reportó temperatura fuera de rango
+2024-11-27,A,CAM-049,Cliente reportó temperatura fuera de rango
+2024-05-23,C,CAM-047,Revisión del sistema de frío
+2025-03-25,C,CAM-062,Demora por tráfico
+2025-05-07,C,CAM-088,Cliente reportó temperatura fuera de rango
+2025-07-05,C,CAM-085,Entrega completada sin novedad
+2025-09-14,B,CAM-011,Entrega completada sin novedad
+2025-06-08,C,CAM-086,Revisión del sistema de frío
+2025-10-12,A,CAM-098,Se verificó cierre de puerta
+2025-07-30,A,CAM-034,Entrega completada sin novedad
+2025-03-02,A,CAM-005,Entrega completada sin novedad
+2024-12-15,B,CAM-064,Revisión del sistema de frío
+2025-03-10,C,CAM-070,Se verificó cierre de puerta
+2025-01-02,A,CAM-092,Revisión del sistema de frío
+2025-07-12,A,CAM-021,Entrega completada sin novedad
+2024-06-10,C,CAM-006,Demora por tráfico
+2025-02-14,A,CAM-059,Revisión del sistema de frío
+2024-12-31,C,CAM-097,Se verificó cierre de puerta
+2024-10-29,B,CAM-083,Revisión del sistema de frío
+2024-05-15,B,CAM-083,Entrega completada sin novedad
+2024-08-27,C,CAM-012,Demora por tráfico
+2025-11-24,B,CAM-050,Se verificó cierre de puerta
+2025-04-16,A,CAM-073,Entrega completada sin novedad
+2024-10-27,C,CAM-061,Revisión del sistema de frío
+2025-01-29,A,CAM-067,Entrega completada sin novedad
+2025-05-11,C,CAM-009,Revisión del sistema de frío
+2024-04-09,A,CAM-083,Revisión del sistema de frío
+2024-02-23,C,CAM-038,Demora por tráfico
+2025-06-02,B,CAM-030,Cliente reportó temperatura fuera de rango
+2024-12-16,C,CAM-063,Cliente reportó temperatura fuera de rango
+2025-05-06,B,CAM-093,Revisión del sistema de frío
+2024-05-26,C,CAM-077,Se verificó cierre de puerta
+2025-07-17,C,CAM-036,Cliente reportó temperatura fuera de rango
+2024-12-02,B,CAM-014,Demora por tráfico
+2025-03-13,C,CAM-047,Demora por tráfico
+2025-09-21,C,CAM-096,Demora por tráfico
+2024-11-23,A,CAM-052,Cliente reportó temperatura fuera de rango
+2025-10-13,A,CAM-051,Revisión del sistema de frío
+2024-05-20,B,CAM-042,Se verificó cierre de puerta
+2025-06-14,B,CAM-009,Revisión del sistema de frío
+2025-04-09,B,CAM-055,Revisión del sistema de frío
+2024-02-26,A,CAM-008,Demora por tráfico
+2024-06-29,C,CAM-096,Revisión del sistema de frío
+2024-05-09,A,CAM-059,Demora por tráfico
+2025-09-22,C,CAM-039,Se verificó cierre de puerta
+2024-05-12,C,CAM-002,Se verificó cierre de puerta
+2025-12-26,A,CAM-042,Entrega completada sin novedad
+2024-06-05,C,CAM-030,Cliente reportó temperatura fuera de rango
+2025-04-04,A,CAM-024,Cliente reportó temperatura fuera de rango
+2024-06-12,B,CAM-096,Demora por tráfico
+2025-02-06,A,CAM-058,Entrega completada sin novedad
+2025-12-03,C,CAM-007,Revisión del sistema de frío
+2024-05-13,A,CAM-068,Demora por tráfico
+2025-05-25,A,CAM-088,Se verificó cierre de puerta
+2025-02-21,A,CAM-084,Demora por tráfico
+2025-02-10,B,CAM-056,Demora por tráfico
+2025-02-23,C,CAM-086,Revisión del sistema de frío
+2025-10-17,B,CAM-079,Se verificó cierre de puerta
+2025-04-03,C,CAM-014,Se verificó cierre de puerta
+2025-06-15,A,CAM-022,Entrega completada sin novedad
+2024-08-23,A,CAM-072,Se verificó cierre de puerta
+2024-01-25,C,CAM-078,Demora por tráfico
+2025-09-21,B,CAM-049,Revisión del sistema de frío
+2024-04-01,A,CAM-069,Se verificó cierre de puerta
+2025-09-02,B,CAM-072,Se verificó cierre de puerta
+2024-11-27,A,CAM-044,Entrega completada sin novedad
+2025-02-22,C,CAM-008,Demora por tráfico
+2025-03-29,C,CAM-050,Revisión del sistema de frío
+2025-07-03,B,CAM-082,Se verificó cierre de puerta
+2025-07-21,C,CAM-052,Cliente reportó temperatura fuera de rango
+2024-03-04,A,CAM-060,Cliente reportó temperatura fuera de rango
+2024-08-12,A,CAM-007,Demora por tráfico
+2024-02-16,C,CAM-083,Entrega completada sin novedad
+2024-02-19,B,CAM-075,Demora por tráfico
+2024-05-30,A,CAM-026,Se verificó cierre de puerta
+2025-03-16,A,CAM-016,Revisión del sistema de frío
+2025-10-21,A,CAM-024,Revisión del sistema de frío
+2024-04-06,C,CAM-087,Cliente reportó temperatura fuera de rango
+2025-04-04,C,CAM-060,Entrega completada sin novedad
+2025-03-19,B,CAM-083,Se verificó cierre de puerta
+2024-05-26,B,CAM-090,Revisión del sistema de frío
+2025-07-07,C,CAM-015,Cliente reportó temperatura fuera de rango
+2024-09-05,A,CAM-064,Cliente reportó temperatura fuera de rango
+2024-12-28,C,CAM-040,Se verificó cierre de puerta
+2025-07-05,C,CAM-074,Cliente reportó temperatura fuera de rango
+2025-05-20,C,CAM-026,Entrega completada sin novedad
+2024-08-12,A,CAM-055,Demora por tráfico
+2024-11-08,B,CAM-036,Demora por tráfico
+2025-10-14,B,CAM-054,Se verificó cierre de puerta
+2024-05-26,A,CAM-008,Revisión del sistema de frío
+2024-05-27,B,CAM-073,Revisión del sistema de frío
+2025-12-01,B,CAM-083,Cliente reportó temperatura fuera de rango
+2024-10-26,B,CAM-071,Demora por tráfico
+2024-10-20,C,CAM-003,Cliente reportó temperatura fuera de rango
+2024-01-04,B,CAM-046,Entrega completada sin novedad
+2024-07-02,C,CAM-057,Se verificó cierre de puerta
+2025-01-25,B,CAM-018,Entrega completada sin novedad
+2024-10-16,B,CAM-064,Cliente reportó temperatura fuera de rango
+2024-03-06,C,CAM-022,Demora por tráfico
+2025-08-26,C,CAM-029,Se verificó cierre de puerta
+2024-09-25,C,CAM-055,Cliente reportó temperatura fuera de rango
+2024-03-08,B,CAM-018,Entrega completada sin novedad
+2025-01-20,C,CAM-072,Revisión del sistema de frío
+2024-08-01,A,CAM-019,Cliente reportó temperatura fuera de rango
+2024-06-03,B,CAM-078,Se verificó cierre de puerta
+2025-12-21,A,CAM-001,Demora por tráfico
+2025-02-18,A,CAM-029,Entrega completada sin novedad
+2025-05-30,B,CAM-077,Se verificó cierre de puerta
+2025-04-05,C,CAM-019,Revisión del sistema de frío
+2025-10-18,A,CAM-004,Se verificó cierre de puerta
+2025-10-05,B,CAM-095,Revisión del sistema de frío
+2024-09-25,A,CAM-018,Entrega completada sin novedad
+2025-02-11,C,CAM-034,Entrega completada sin novedad
+2024-08-30,C,CAM-077,Revisión del sistema de frío
+2025-11-29,A,CAM-029,Cliente reportó temperatura fuera de rango
+2025-06-28,C,CAM-017,Demora por tráfico
+2024-04-02,B,CAM-004,Revisión del sistema de frío
+2024-05-06,B,CAM-039,Demora por tráfico
+2024-01-27,C,CAM-046,Demora por tráfico
+2025-06-30,B,CAM-038,Se verificó cierre de puerta
+2024-06-29,C,CAM-099,Revisión del sistema de frío
+2025-10-30,C,CAM-006,Demora por tráfico
+2024-01-10,B,CAM-029,Cliente reportó temperatura fuera de rango
+2024-09-18,B,CAM-055,Demora por tráfico
+2025-10-04,A,CAM-013,Entrega completada sin novedad
+2024-05-30,A,CAM-027,Revisión del sistema de frío
+2025-01-03,B,CAM-067,Cliente reportó temperatura fuera de rango
+2025-06-28,B,CAM-022,Demora por tráfico
+2024-08-31,A,CAM-028,Revisión del sistema de frío
+2025-03-22,C,CAM-041,Entrega completada sin novedad
+2024-08-31,A,CAM-009,Se verificó cierre de puerta
+2024-08-31,C,CAM-096,Demora por tráfico
+2025-08-01,C,CAM-046,Revisión del sistema de frío
+2025-12-15,A,CAM-081,Demora por tráfico
+2024-03-28,C,CAM-048,Cliente reportó temperatura fuera de rango
+2025-05-12,A,CAM-013,Cliente reportó temperatura fuera de rango
+2024-12-27,B,CAM-076,Entrega completada sin novedad
+2024-06-18,C,CAM-086,Se verificó cierre de puerta
+2024-05-02,A,CAM-088,Revisión del sistema de frío
+2025-07-05,A,CAM-085,Revisión del sistema de frío
+2025-01-31,A,CAM-095,Se verificó cierre de puerta
+2024-05-05,A,CAM-030,Revisión del sistema de frío
+2024-05-16,A,CAM-040,Cliente reportó temperatura fuera de rango
+2024-12-10,C,CAM-048,Demora por tráfico
+2024-08-10,B,CAM-083,Se verificó cierre de puerta
+2025-03-02,A,CAM-086,Se verificó cierre de puerta
+2024-01-24,B,CAM-070,Entrega completada sin novedad
+2024-04-01,A,CAM-050,Revisión del sistema de frío
+2024-12-15,C,CAM-031,Revisión del sistema de frío
+2025-05-20,B,CAM-036,Entrega completada sin novedad
+2025-09-20,C,CAM-052,Cliente reportó temperatura fuera de rango
+2025-09-22,B,CAM-050,Cliente reportó temperatura fuera de rango
+2025-04-06,A,CAM-051,Se verificó cierre de puerta
+2024-03-30,C,CAM-068,Revisión del sistema de frío
+2024-11-06,C,CAM-009,Entrega completada sin novedad
+2024-06-29,A,CAM-040,Entrega completada sin novedad
+2025-07-14,A,CAM-054,Se verificó cierre de puerta
+2024-12-28,B,CAM-035,Revisión del sistema de frío
+2024-12-03,B,CAM-045,Entrega completada sin novedad
+2024-06-06,B,CAM-091,Revisión del sistema de frío
+2024-10-18,C,CAM-028,Revisión del sistema de frío
+2025-12-14,B,CAM-081,Entrega completada sin novedad
+2025-05-05,B,CAM-013,Revisión del sistema de frío
+2024-06-07,B,CAM-014,Revisión del sistema de frío
+2024-12-09,B,CAM-090,Entrega completada sin novedad
+2024-07-08,C,CAM-055,Se verificó cierre de puerta
+2025-10-31,C,CAM-073,Se verificó cierre de puerta
+2024-05-25,C,CAM-055,Revisión del sistema de frío
+2024-08-24,B,CAM-082,Entrega completada sin novedad
+2025-04-11,C,CAM-073,Revisión del sistema de frío
+2025-10-28,B,CAM-048,Entrega completada sin novedad
+2024-06-24,B,CAM-020,Demora por tráfico
+2025-11-07,C,CAM-083,Entrega completada sin novedad
+2025-09-13,B,CAM-029,Se verificó cierre de puerta
+2024-03-31,A,CAM-048,Cliente reportó temperatura fuera de rango
+2025-06-29,C,CAM-056,Entrega completada sin novedad
+2025-12-18,B,CAM-045,Cliente reportó temperatura fuera de rango
+2024-03-01,C,CAM-020,Entrega completada sin novedad
+2024-08-04,C,CAM-088,Entrega completada sin novedad
+2024-01-11,A,CAM-018,Demora por tráfico
+2024-08-12,C,CAM-008,Cliente reportó temperatura fuera de rango
+2025-10-27,A,CAM-033,Se verificó cierre de puerta
+2025-06-07,B,CAM-056,Demora por tráfico
+2025-11-19,C,CAM-030,Cliente reportó temperatura fuera de rango
+2024-01-04,B,CAM-080,Demora por tráfico
+2024-03-26,B,CAM-085,Se verificó cierre de puerta
+2025-02-22,B,CAM-071,Revisión del sistema de frío
+2024-07-30,B,CAM-024,Entrega completada sin novedad
+2025-11-08,A,CAM-061,Demora por tráfico
+2024-03-08,A,CAM-081,Demora por tráfico
+2025-06-26,C,CAM-081,Cliente reportó temperatura fuera de rango
+2024-07-29,A,CAM-080,Entrega completada sin novedad
+2024-08-20,C,CAM-067,Entrega completada sin novedad
+2024-11-24,A,CAM-095,Entrega completada sin novedad
+2024-05-19,C,CAM-085,Se verificó cierre de puerta
+2025-02-24,A,CAM-031,Cliente reportó temperatura fuera de rango
+2024-04-02,B,CAM-083,Revisión del sistema de frío
+2025-09-21,B,CAM-074,Se verificó cierre de puerta
+2025-05-28,A,CAM-018,Se verificó cierre de puerta
+2024-04-02,B,CAM-062,Se verificó cierre de puerta
+2024-01-30,B,CAM-018,Revisión del sistema de frío
+2025-11-26,C,CAM-041,Entrega completada sin novedad
+2024-06-26,C,CAM-099,Revisión del sistema de frío
+2024-10-24,B,CAM-001,Revisión del sistema de frío
+2025-05-30,B,CAM-087,Cliente reportó temperatura fuera de rango
+2024-09-10,C,CAM-072,Entrega completada sin novedad
+2024-10-09,B,CAM-012,Demora por tráfico
+2024-01-22,B,CAM-018,Se verificó cierre de puerta
+2024-11-09,A,CAM-089,Se verificó cierre de puerta
+2024-02-13,B,CAM-003,Cliente reportó temperatura fuera de rango
+2024-01-09,C,CAM-029,Demora por tráfico
+2024-07-22,C,CAM-018,Entrega completada sin novedad
+2025-07-06,B,CAM-042,Demora por tráfico
+2025-11-10,A,CAM-028,Revisión del sistema de frío
+2024-11-10,A,CAM-005,Entrega completada sin novedad
+2025-05-01,A,CAM-006,Cliente reportó temperatura fuera de rango
+2024-07-11,C,CAM-089,Se verificó cierre de puerta
+2025-05-27,C,CAM-069,Cliente reportó temperatura fuera de rango
+2025-06-08,C,CAM-086,Se verificó cierre de puerta
+2024-08-12,A,CAM-071,Demora por tráfico
+2024-07-02,B,CAM-086,Revisión del sistema de frío
+2025-07-08,A,CAM-048,Revisión del sistema de frío
+2025-12-02,C,CAM-060,Revisión del sistema de frío
+2024-07-05,A,CAM-092,Revisión del sistema de frío
+2024-12-13,A,CAM-089,Cliente reportó temperatura fuera de rango
+2025-10-14,B,CAM-091,Se verificó cierre de puerta
+2025-03-03,C,CAM-098,Se verificó cierre de puerta
+2024-02-23,C,CAM-059,Se verificó cierre de puerta
+2024-09-16,B,CAM-007,Se verificó cierre de puerta
+2024-02-27,A,CAM-012,Revisión del sistema de frío
+2024-04-07,C,CAM-093,Entrega completada sin novedad
+2025-05-16,B,CAM-065,Entrega completada sin novedad
+2025-09-17,A,CAM-062,Se verificó cierre de puerta
+2025-11-29,A,CAM-025,Entrega completada sin novedad
+2024-09-28,A,CAM-050,Se verificó cierre de puerta
+2025-12-02,C,CAM-013,Cliente reportó temperatura fuera de rango
+2024-04-06,C,CAM-078,Entrega completada sin novedad
+2025-09-18,C,CAM-097,Cliente reportó temperatura fuera de rango
+2024-01-06,C,CAM-019,Se verificó cierre de puerta
+2024-11-28,B,CAM-013,Revisión del sistema de frío
+2024-08-25,A,CAM-094,Cliente reportó temperatura fuera de rango
+2025-09-06,C,CAM-099,Revisión del sistema de frío
+2025-09-25,B,CAM-070,Entrega completada sin novedad
+2024-09-20,B,CAM-085,Demora por tráfico
+2025-05-09,B,CAM-003,Se verificó cierre de puerta
+2025-09-27,A,CAM-008,Cliente reportó temperatura fuera de rango
+2025-06-10,C,CAM-053,Demora por tráfico
+2025-05-19,A,CAM-053,Se verificó cierre de puerta
+2024-08-21,C,CAM-082,Revisión del sistema de frío
+2024-08-27,B,CAM-071,Se verificó cierre de puerta
+2025-10-10,B,CAM-045,Cliente reportó temperatura fuera de rango
+2025-10-01,A,CAM-014,Se verificó cierre de puerta
+2025-07-22,C,CAM-081,Revisión del sistema de frío
+2024-01-29,A,CAM-034,Se verificó cierre de puerta
+2024-10-08,B,CAM-027,Entrega completada sin novedad
+2025-07-23,C,CAM-082,Se verificó cierre de puerta
+2024-04-18,A,CAM-079,Revisión del sistema de frío
+2024-06-29,B,CAM-015,Revisión del sistema de frío
+2025-08-12,B,CAM-009,Revisión del sistema de frío
+2024-10-16,C,CAM-065,Revisión del sistema de frío
+2024-07-11,A,CAM-025,Se verificó cierre de puerta
+2025-12-04,B,CAM-077,Entrega completada sin novedad
+2024-07-27,C,CAM-079,Revisión del sistema de frío
+2025-07-16,B,CAM-013,Revisión del sistema de frío
+2025-11-25,C,CAM-080,Cliente reportó temperatura fuera de rango
+2025-08-25,A,CAM-018,Entrega completada sin novedad
+2024-03-15,B,CAM-096,Se verificó cierre de puerta
+2024-06-24,A,CAM-068,Demora por tráfico
+2024-01-08,B,CAM-078,Revisión del sistema de frío
+2025-09-27,A,CAM-096,Revisión del sistema de frío
+2025-08-07,A,CAM-066,Revisión del sistema de frío
+2024-12-24,C,CAM-037,Demora por tráfico
+2025-10-24,A,CAM-088,Se verificó cierre de puerta
+2024-01-01,C,CAM-012,Cliente reportó temperatura fuera de rango
+2025-11-04,B,CAM-047,Se verificó cierre de puerta
+2025-05-20,B,CAM-030,Cliente reportó temperatura fuera de rango
+2024-01-06,A,CAM-072,Entrega completada sin novedad
+2024-09-28,C,CAM-011,Revisión del sistema de frío
+2025-08-05,B,CAM-008,Revisión del sistema de frío
+2025-06-02,B,CAM-035,Demora por tráfico
+2024-04-10,C,CAM-072,Se verificó cierre de puerta
+2024-10-05,B,CAM-015,Entrega completada sin novedad
+2024-10-06,A,CAM-041,Demora por tráfico
+2024-06-22,A,CAM-088,Entrega completada sin novedad
+2024-12-18,C,CAM-065,Demora por tráfico
+2024-07-08,A,CAM-033,Demora por tráfico
+2025-01-19,B,CAM-042,Demora por tráfico
+2024-06-06,B,CAM-035,Cliente reportó temperatura fuera de rango
+2024-09-24,A,CAM-034,Cliente reportó temperatura fuera de rango
+2024-09-10,B,CAM-011,Cliente reportó temperatura fuera de rango
+2024-03-28,C,CAM-078,Revisión del sistema de frío
+2025-02-14,C,CAM-022,Demora por tráfico
+2025-03-13,B,CAM-072,Cliente reportó temperatura fuera de rango
+2024-03-01,C,CAM-057,Cliente reportó temperatura fuera de rango
+2024-04-06,A,CAM-072,Entrega completada sin novedad
+2025-11-07,C,CAM-041,Revisión del sistema de frío
+2025-09-03,B,CAM-016,Demora por tráfico
+2024-04-10,B,CAM-083,Entrega completada sin novedad
+2024-05-05,C,CAM-015,Demora por tráfico
+2024-03-03,B,CAM-052,Cliente reportó temperatura fuera de rango
+2025-07-23,A,CAM-071,Se verificó cierre de puerta
+2025-11-19,B,CAM-014,Se verificó cierre de puerta
+2024-01-02,A,CAM-030,Entrega completada sin novedad
+2024-12-05,A,CAM-043,Entrega completada sin novedad
+2024-04-10,A,CAM-005,Entrega completada sin novedad
+2025-09-25,A,CAM-087,Demora por tráfico
+2025-07-19,A,CAM-077,Entrega completada sin novedad
+2025-05-29,B,CAM-084,Entrega completada sin novedad
+2024-12-09,A,CAM-033,Demora por tráfico
+2025-05-18,B,CAM-083,Cliente reportó temperatura fuera de rango
+2024-07-12,B,CAM-005,Entrega completada sin novedad
+2024-06-17,B,CAM-091,Demora por tráfico
+2024-01-19,B,CAM-005,Se verificó cierre de puerta
+2025-02-25,B,CAM-070,Se verificó cierre de puerta
+2024-07-30,A,CAM-014,Demora por tráfico
+2025-03-15,A,CAM-014,Entrega completada sin novedad
+2025-09-28,A,CAM-045,Se verificó cierre de puerta
+2024-03-23,C,CAM-071,Cliente reportó temperatura fuera de rango
+2025-05-05,A,CAM-005,Revisión del sistema de frío
+2024-08-06,B,CAM-051,Revisión del sistema de frío
+2025-03-30,B,CAM-045,Entrega completada sin novedad
+2024-07-10,A,CAM-099,Entrega completada sin novedad
+2024-10-03,B,CAM-070,Demora por tráfico
+2025-04-05,A,CAM-099,Cliente reportó temperatura fuera de rango
+2025-04-19,C,CAM-008,Entrega completada sin novedad
+2025-10-28,B,CAM-054,Revisión del sistema de frío
+2025-06-15,A,CAM-068,Se verificó cierre de puerta
+2025-11-09,C,CAM-017,Entrega completada sin novedad
+2024-02-01,A,CAM-022,Demora por tráfico
+2024-01-13,B,CAM-046,Cliente reportó temperatura fuera de rango
+2025-01-05,A,CAM-083,Entrega completada sin novedad
+2025-12-26,A,CAM-041,Revisión del sistema de frío
+2025-10-05,A,CAM-054,Demora por tráfico
+2025-02-08,C,CAM-023,Entrega completada sin novedad
+2025-02-20,B,CAM-008,Se verificó cierre de puerta
+2024-03-02,C,CAM-097,Cliente reportó temperatura fuera de rango
+2025-07-23,C,CAM-024,Cliente reportó temperatura fuera de rango
+2025-09-06,A,CAM-066,Se verificó cierre de puerta
+2024-08-20,B,CAM-037,Se verificó cierre de puerta
+2025-07-31,B,CAM-057,Revisión del sistema de frío
+2025-04-02,B,CAM-054,Demora por tráfico
+2024-09-27,C,CAM-005,Revisión del sistema de frío
+2025-01-22,C,CAM-046,Revisión del sistema de frío
+2025-07-24,C,CAM-088,Se verificó cierre de puerta
+2024-11-30,B,CAM-071,Cliente reportó temperatura fuera de rango
+2024-07-13,C,CAM-054,Se verificó cierre de puerta
+2024-12-25,C,CAM-033,Entrega completada sin novedad
+2025-11-26,A,CAM-007,Revisión del sistema de frío
+2024-11-29,A,CAM-005,Demora por tráfico
+2024-02-24,C,CAM-021,Revisión del sistema de frío
+2024-10-04,B,CAM-053,Demora por tráfico
+2025-01-16,C,CAM-009,Demora por tráfico
+2024-04-13,C,CAM-087,Cliente reportó temperatura fuera de rango
+2025-02-17,B,CAM-045,Cliente reportó temperatura fuera de rango
+2025-03-13,A,CAM-028,Entrega completada sin novedad
+2024-08-03,A,CAM-019,Se verificó cierre de puerta
+2025-10-20,B,CAM-034,Cliente reportó temperatura fuera de rango
+2025-05-23,C,CAM-072,Se verificó cierre de puerta
+2025-08-12,B,CAM-007,Revisión del sistema de frío
+2024-06-12,A,CAM-076,Revisión del sistema de frío
+2024-11-24,C,CAM-002,Se verificó cierre de puerta
+2025-05-05,B,CAM-055,Revisión del sistema de frío
+2025-05-06,C,CAM-062,Revisión del sistema de frío
+2025-07-16,C,CAM-045,Se verificó cierre de puerta
+2024-07-25,C,CAM-004,Se verificó cierre de puerta
+2025-07-14,B,CAM-097,Se verificó cierre de puerta
+2025-04-01,B,CAM-013,Revisión del sistema de frío

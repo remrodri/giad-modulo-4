@@ -1,0 +1,19 @@
+table 'Reglas de alerta termica'
+	lineageTag: 0b55dabc-9ac7-4c93-a7c6-a3e4b328a301
+
+	column id
+		dataType: int64
+		lineageTag: 21f89aab-aa91-4405-8fe6-44b33558954d
+		summarizeBy: none
+		sourceColumn: [id]
+
+	column regla
+		dataType: string
+		lineageTag: 675e39d1-3762-4ff1-ae0c-55b613fae6c0
+		summarizeBy: none
+		sourceColumn: [regla]
+
+	partition 'Reglas de alerta termica' = calculated
+		mode: import
+		source = DATATABLE("id", INTEGER, "regla", STRING, {{1, "Variacion > 0,5 C"}, {2, "Desviacion actual"}, {3, "Regla combinada"}})
+

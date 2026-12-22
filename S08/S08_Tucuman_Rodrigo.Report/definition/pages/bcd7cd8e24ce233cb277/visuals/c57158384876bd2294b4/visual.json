@@ -1,0 +1,88 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "c57158384876bd2294b4",
+  "position": {
+    "x": 462.85714285714289,
+    "y": 148.57142857142858,
+    "z": 6000,
+    "height": 153,
+    "width": 201,
+    "tabOrder": 6000
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_produccion_turno"
+                    }
+                  },
+                  "Property": "Meta OEE"
+                }
+              },
+              "queryRef": "fact_produccion_turno.Meta OEE",
+              "nativeQueryRef": "Meta OEE"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "fact_produccion_turno"
+                  }
+                },
+                "Property": "Meta OEE"
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": true
+      }
+    },
+    "visualContainerObjects": {
+      "general": [
+        {
+          "properties": {
+            "altText": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Tarjeta que muestra la meta de OEE correspondiente al año y área seleccionados, actualmente establecida en 85 %.'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "7b43024efde17f5ecb8e",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "fact_produccion_turno"
+              }
+            },
+            "Property": "Meta OEE"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}

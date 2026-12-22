@@ -1,0 +1,67 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "55e41dc4a03641adbd6e",
+  "position": {
+    "x": 35,
+    "y": 100,
+    "z": 1000,
+    "height": 110,
+    "width": 420,
+    "tabOrder": 1000
+  },
+  "visual": {
+    "visualType": "slicer",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Dias Maximo Refrigerados"
+                    }
+                  },
+                  "Property": "Dias Maximo Refrigerados"
+                }
+              },
+              "queryRef": "Dias Maximo Refrigerados.Dias Maximo Refrigerados",
+              "nativeQueryRef": "Maximo hipotetico de dias",
+              "active": true,
+              "displayName": "Maximo hipotetico de dias"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "data": [
+        {
+          "properties": {
+            "mode": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Dropdown'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "selection": [
+        {
+          "properties": {
+            "singleSelect": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

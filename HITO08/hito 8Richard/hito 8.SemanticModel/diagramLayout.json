@@ -1,0 +1,126 @@
+{
+  "version": "1.1.0",
+  "diagrams": [
+    {
+      "ordinal": 0,
+      "scrollPosition": {
+        "x": 50.400001525878906,
+        "y": 0
+      },
+      "nodes": [
+        {
+          "location": {
+            "x": 382.03977527776658,
+            "y": 650.3189536315524
+          },
+          "nodeIndex": "andinalog_flota_silver",
+          "nodeLineageTag": "65dfbea7-c1a1-4170-93a8-537b58f05bbd",
+          "size": {
+            "height": 224,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 700.78597517635774,
+            "y": -50
+          },
+          "nodeIndex": "andinalog_inventory_tracking_silver",
+          "nodeLineageTag": "ad92593a-2b9b-49ba-805a-d1ab40dd0259",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 513.62896053554437,
+            "y": 300.132571266429
+          },
+          "nodeIndex": "andinalog_iot_telemetry_silver",
+          "nodeLineageTag": "6f2258d0-6861-41c8-a090-e379ee97600d",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 50,
+            "y": 491.04616315299779
+          },
+          "nodeIndex": "andinalog_iot_viaje_consolidado",
+          "nodeLineageTag": "10a2662a-5641-4ea5-a9e0-6539853a3ca5",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 229.44478795693561,
+            "y": 192.85222011429062
+          },
+          "nodeIndex": "andinalog_productos_silver",
+          "nodeLineageTag": "00375f7e-29a1-47a1-a7df-01ced8fa144f",
+          "size": {
+            "height": 248,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1209.9508717965355,
+            "y": 315.89954596950975
+          },
+          "nodeIndex": "andinalog_warehouse_costs_silver",
+          "nodeLineageTag": "fa623cee-21f3-42fa-b63b-f61baa37ab98",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 797.79756160133707,
+            "y": 586.96293123129726
+          },
+          "nodeIndex": "dim_centro",
+          "nodeLineageTag": "11fd9e18-6391-459c-a92a-9e21d23ee786",
+          "size": {
+            "height": 104,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 984.95956310258373,
+            "y": 41.736683851392968
+          },
+          "nodeIndex": "dim_fecha",
+          "nodeLineageTag": "0b202db7-1ead-479c-8fd0-082806ba5bdb",
+          "size": {
+            "height": 224,
+            "width": 234
+          },
+          "zIndex": 0
+        }
+      ],
+      "name": "Todas las tablas",
+      "zoomValue": 100,
+      "pinKeyFieldsToTop": false,
+      "showExtraHeaderInfo": false,
+      "hideKeyFieldsWhenCollapsed": false,
+      "tablesLocked": false
+    }
+  ],
+  "selectedDiagram": "Todas las tablas",
+  "defaultDiagram": "Todas las tablas"
+}

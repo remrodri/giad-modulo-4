@@ -1,0 +1,31 @@
+table dim_turno
+	lineageTag: 33815321-4e42-4c71-b0f9-1cbdcee2ec74
+
+	column turno
+		dataType: string
+		lineageTag: 0cf5ac75-dd11-471f-8ea9-07331a63dc84
+		summarizeBy: none
+		sourceColumn: turno
+
+		annotation SummarizationSetBy = Automatic
+
+	column horario_turno
+		dataType: string
+		lineageTag: 916e9782-67fb-4a14-9097-1769374e5a21
+		summarizeBy: none
+		sourceColumn: horario_turno
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_turno = m
+		mode: import
+		source =
+				let
+				  Source = produccion,
+				  #"Removed other columns" = Table.SelectColumns(Source, {"turno", "horario_turno"}),
+				  #"Removed duplicates" = Table.Distinct(#"Removed other columns", {"turno"})
+				in
+				  #"Removed duplicates"
+
+	annotation PBI_ResultType = Table
+

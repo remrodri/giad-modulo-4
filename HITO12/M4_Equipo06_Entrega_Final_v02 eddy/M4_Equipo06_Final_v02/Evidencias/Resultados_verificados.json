@@ -1,0 +1,96 @@
+{
+  "lotes": 7782,
+  "refrigerados": 2653,
+  "vencidos": 1069,
+  "costo_vencido": 58939340.129999995,
+  "fefo_lotes": 157,
+  "fefo_pares": 159,
+  "fefo_antes_lotes": 120,
+  "fefo_antes_pares": 121,
+  "rules": [
+    {
+      "regla": "Variacion > 0,5 C",
+      "alertas": 6573,
+      "aciertos": 2412,
+      "falsas": 4161,
+      "precision": 0.36695572797809217,
+      "cobertura": 0.1850686718330392
+    },
+    {
+      "regla": "Desviacion actual",
+      "alertas": 11770,
+      "aciertos": 10594,
+      "falsas": 1176,
+      "precision": 0.9000849617672048,
+      "cobertura": 0.8128596639300237
+    },
+    {
+      "regla": "Actual o variacion",
+      "alertas": 17205,
+      "aciertos": 11897,
+      "falsas": 5308,
+      "precision": 0.6914850334205173,
+      "cobertura": 0.9128366454385023
+    }
+  ],
+  "scenarios": [
+    {
+      "max_dias": 30,
+      "evitables": 1069,
+      "residuales": 0,
+      "anticipar": 1629
+    },
+    {
+      "max_dias": 40,
+      "evitables": 1069,
+      "residuales": 0,
+      "anticipar": 1253
+    },
+    {
+      "max_dias": 45,
+      "evitables": 1069,
+      "residuales": 0,
+      "anticipar": 1069
+    },
+    {
+      "max_dias": 50,
+      "evitables": 0,
+      "residuales": 1069,
+      "anticipar": 889
+    },
+    {
+      "max_dias": 60,
+      "evitables": 0,
+      "residuales": 1069,
+      "anticipar": 528
+    }
+  ],
+  "merma": [
+    {
+      "desviacion": 0,
+      "lotes": 3022,
+      "merma": 0.0759337275170283,
+      "cantidad_merma": 317065,
+      "cantidad_ingreso": 4175549
+    },
+    {
+      "desviacion": 1,
+      "lotes": 1044,
+      "merma": 0.07568634727837496,
+      "cantidad_merma": 109720,
+      "cantidad_ingreso": 1449667
+    }
+  ],
+  "lecturas": 191710,
+  "futuros": 13033,
+  "centros": [
+    "Cochabamba",
+    "La Paz",
+    "Oruro",
+    "Santa Cruz",
+    "Sucre",
+    "Tarija"
+  ],
+  "fecha_min": "2023-11-03 20:31:12",
+  "fecha_max_salida": "2025-12-30 23:59:25"
+}

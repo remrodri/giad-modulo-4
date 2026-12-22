@@ -1,0 +1,229 @@
+table andinalog_iot_telemetry_silver
+	lineageTag: 6f2258d0-6861-41c8-a090-e379ee97600d
+
+	measure 'Prob. Desviación 60 min' =
+			
+			AVERAGE ( andinalog_iot_telemetry_silver[desviacion_proximos_60min_flag] )
+		formatString: 0.00\ %;-0.00\ %;0.00\ %
+		lineageTag: 693e888e-bfa4-4f45-a248-221675a8c6e6
+
+	measure 'Prob. Desviación Escenario' = ```
+			
+			VAR u = [Valor de Umbral Variación] / 10
+			RETURN 
+			CALCULATE ( 
+			    [Prob. Desviación 60 min], 
+			    andinalog_iot_telemetry_silver[Variación 30 min] > u 
+			)
+			```
+		formatString: 0.0\ %;-0.0\ %;0.0\ %
+		lineageTag: 93f93cc7-7a75-475b-9f55-05316e603fbe
+
+	measure 'Cobertura Escenario' = ```
+			
+			VAR u = [Valor de Umbral Variación] / 10
+			RETURN 
+			DIVIDE ( 
+			    CALCULATE ( 
+			        SUM ( andinalog_iot_telemetry_silver[desviacion_proximos_60min_flag] ), 
+			        andinalog_iot_telemetry_silver[Variación 30 min] > u 
+			    ), 
+			    SUM ( andinalog_iot_telemetry_silver[desviacion_proximos_60min_flag] ) 
+			)
+			```
+		formatString: 0.0\ %;-0.0\ %;0.0\ %
+		lineageTag: aed6bd48-9d02-4ede-a57f-b773930b579b
+
+	column timestamp
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 5591ca54-7824-44ca-a7c3-81e73f291714
+		summarizeBy: none
+		sourceColumn: timestamp
+
+		annotation SummarizationSetBy = Automatic
+
+	column viaje_id
+		dataType: string
+		lineageTag: 92e98a0e-afe7-4f44-adc5-d65e110fd97c
+		summarizeBy: none
+		sourceColumn: viaje_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column order_id
+		dataType: string
+		lineageTag: 3ad32ce1-b1f6-4ea1-87fe-55c87d4510d5
+		summarizeBy: none
+		sourceColumn: order_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column camion_id
+		dataType: string
+		lineageTag: 5b872af4-dc0f-464a-8cff-8996866b4e0e
+		summarizeBy: none
+		sourceColumn: camion_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column producto_id
+		dataType: string
+		lineageTag: 66b24c5a-f5a0-4295-bd44-a6e59656713f
+		summarizeBy: none
+		sourceColumn: producto_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column temperatura_cabina_c
+		dataType: double
+		lineageTag: 14471060-87e7-44d9-903e-c70a729b7f27
+		summarizeBy: sum
+		sourceColumn: temperatura_cabina_c
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column temp_unit
+		dataType: string
+		lineageTag: c31adc91-7d5e-4b0c-9164-c773a4f51ca6
+		summarizeBy: none
+		sourceColumn: temp_unit
+
+		annotation SummarizationSetBy = Automatic
+
+	column humedad_cabina_pct
+		dataType: double
+		lineageTag: 5efa0861-abe3-4e38-8c7a-ae808957c0df
+		summarizeBy: sum
+		sourceColumn: humedad_cabina_pct
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column desviacion_termica_flag
+		dataType: int64
+		formatString: 0
+		lineageTag: 6bd4b6e9-6cf1-4636-9ab7-6731b36166b8
+		summarizeBy: sum
+		sourceColumn: desviacion_termica_flag
+
+		annotation SummarizationSetBy = Automatic
+
+	column desviacion_proximos_60min_flag
+		dataType: int64
+		formatString: 0
+		lineageTag: 2e2effc6-34c3-4919-b760-924216e798ef
+		summarizeBy: sum
+		sourceColumn: desviacion_proximos_60min_flag
+
+		annotation SummarizationSetBy = Automatic
+
+	column temperatura_ambiente_c
+		dataType: double
+		lineageTag: 952aebae-d80d-4dd5-829b-001ec837b8bb
+		summarizeBy: sum
+		sourceColumn: temperatura_ambiente_c
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column puerta_abierta_flag
+		dataType: int64
+		formatString: 0
+		lineageTag: e1e61b07-d4fe-4b3e-a247-39045504fcd1
+		summarizeBy: sum
+		sourceColumn: puerta_abierta_flag
+
+		annotation SummarizationSetBy = Automatic
+
+	column setpoint_c
+		dataType: int64
+		formatString: 0
+		lineageTag: cf520464-35b0-45e2-a8df-7a3a45c86a4d
+		summarizeBy: sum
+		sourceColumn: setpoint_c
+
+		annotation SummarizationSetBy = Automatic
+
+	column minutos_desde_despacho
+		dataType: int64
+		formatString: 0
+		lineageTag: b4265109-23a8-43fb-8e4b-34a96380669d
+		summarizeBy: sum
+		sourceColumn: minutos_desde_despacho
+
+		annotation SummarizationSetBy = Automatic
+
+	column particion_modelo
+		dataType: string
+		lineageTag: d2817313-92cc-400f-88da-4a96a47a21d8
+		summarizeBy: none
+		sourceColumn: particion_modelo
+
+		annotation SummarizationSetBy = Automatic
+
+	column lectura_iot_invalida_flag
+		dataType: int64
+		formatString: 0
+		lineageTag: d39dc48a-4ed4-44c1-a1ec-fb5789971272
+		summarizeBy: sum
+		sourceColumn: lectura_iot_invalida_flag
+
+		annotation SummarizationSetBy = Automatic
+
+	column fecha_lectura
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 8d7705a3-91e5-42d7-adba-608b908dfe5b
+		summarizeBy: none
+		sourceColumn: fecha_lectura
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'Variación 30 min' = ```
+			
+			VAR viaje_actual = andinalog_iot_telemetry_silver[viaje_id]
+			VAR minuto_anterior = andinalog_iot_telemetry_silver[minutos_desde_despacho] - 30
+			VAR temp_anterior = 
+			    LOOKUPVALUE (
+			        andinalog_iot_telemetry_silver[temperatura_cabina_c],
+			        andinalog_iot_telemetry_silver[viaje_id], viaje_actual,
+			        andinalog_iot_telemetry_silver[minutos_desde_despacho], minuto_anterior
+			    )
+			RETURN
+			    IF (
+			        ISBLANK ( temp_anterior ),
+			        BLANK (),
+			        andinalog_iot_telemetry_silver[temperatura_cabina_c] - temp_anterior
+			    )
+			```
+		formatString: 0.00\ %;-0.00\ %;0.00\ %
+		lineageTag: 175a32a7-a6e6-4b48-976f-61a638c9bea7
+		summarizeBy: sum
+
+		annotation SummarizationSetBy = Automatic
+
+	partition andinalog_iot_telemetry_silver = m
+		mode: import
+		source =
+				let
+				    Origen = Csv.Document(File.Contents(RutaSilver & "andinalog_iot_telemetry_silver.csv"),[Delimiter=",", Columns=15, Encoding=1252, QuoteStyle=QuoteStyle.None]),
+				    #"Encabezados promovidos" = Table.PromoteHeaders(Origen, [PromoteAllScalars=true]),
+				    #"Tipo cambiado" = Table.TransformColumnTypes(#"Encabezados promovidos",{{"timestamp", type datetime}, {"viaje_id", type text}, {"order_id", type text}, {"camion_id", type text}, {"producto_id", type text}, {"temperatura_cabina_c", type number}, {"temp_unit", type text}, {"humedad_cabina_pct", type number}, {"desviacion_termica_flag", Int64.Type}, {"desviacion_proximos_60min_flag", Int64.Type}, {"temperatura_ambiente_c", type number}, {"puerta_abierta_flag", Int64.Type}, {"setpoint_c", Int64.Type}, {"minutos_desde_despacho", Int64.Type}, {"particion_modelo", type text}}),
+				    #"Personalizada agregada" = Table.AddColumn(#"Tipo cambiado", "lectura_iot_invalida_flag", each if [viaje_id] = null or [viaje_id] = "" or [producto_id] = null or [producto_id] = "" or [timestamp] = null or [desviacion_termica_flag] = null then 1 else 0),
+				    Marcar_lectura_IoT_invalida = Table.TransformColumnTypes(#"Personalizada agregada",{{"lectura_iot_invalida_flag", Int64.Type}}),
+				    #"Fecha insertada" = Table.AddColumn(Marcar_lectura_IoT_invalida, "Fecha", each DateTime.Date([timestamp]), type date),
+				    Agregar_fecha_lectura = Table.RenameColumns(#"Fecha insertada",{{"Fecha", "fecha_lectura"}})
+				in
+				    Agregar_fecha_lectura
+
+	annotation PBI_NavigationStepName = Navegación
+
+	annotation PBI_ResultType = Table
+

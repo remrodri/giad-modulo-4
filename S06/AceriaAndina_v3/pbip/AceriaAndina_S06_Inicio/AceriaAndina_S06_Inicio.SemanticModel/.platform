@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "AceriaAndina_S06_Inicio"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "f48d436d-4a9f-4a42-90e8-eccbe77431a9"
+  }
+}

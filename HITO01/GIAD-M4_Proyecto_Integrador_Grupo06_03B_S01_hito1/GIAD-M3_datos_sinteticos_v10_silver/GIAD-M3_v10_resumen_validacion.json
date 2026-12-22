@@ -1,0 +1,44 @@
+{
+  "version": 10,
+  "seed": 202610,
+  "objetivo_diseno": "Generalización temporal y por entidad con objetivos observados y sin fuga de datos.",
+  "aitsa": {
+    "clientes": 120,
+    "instalaciones": 180,
+    "proyectos": 1200,
+    "tickets": 7588,
+    "incumplimiento_sla_pct": 19.4,
+    "margen_mediano_pct": 28.54,
+    "periodo": "2022-01 a 2025-12"
+  },
+  "rednexo": {
+    "abonados": 8000,
+    "snapshots": 209847,
+    "meses": 36,
+    "churn_90d_pct": 5.06,
+    "tickets": 12000,
+    "nodos": 126,
+    "periodo": "2023-01 a 2025-12"
+  },
+  "andinalog": {
+    "ordenes": 30000,
+    "clientes": 400,
+    "otif_pct": 82.18,
+    "encuestas": 21600,
+    "viajes_iot": 8000,
+    "lecturas_iot": 191710,
+    "desviacion_60m_pct": 6.8,
+    "lotes": 7782,
+    "periodo": "2024-01 a 2025-12"
+  },
+  "silver": {
+    "tablas_negocio": 33,
+    "filas_bronze": 635709,
+    "filas_silver": 633859,
+    "duplicados_eliminados": 1850,
+    "celdas_centinela_corregidas": 634,
+    "conversiones_f_a_c": 9718,
+    "duplicados_finales": 0,
+    "centinelas_finales": 0
+  }
+}

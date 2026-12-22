@@ -1,0 +1,15 @@
+supervisor_id,supervisor,correo,rol,area,id_activo,turno
+SUP-01,Hernán Villca Rojas,hvillca@aceria-andina.example,Supervisor de turno,Colada,COMP-03,A
+SUP-02,Mónica Aguilar Soria,maguilar@aceria-andina.example,Supervisor de turno,Colada,COMP-03,B
+SUP-03,Julio Mamani Terrazas,jmamani@aceria-andina.example,Supervisor de turno,Colada,COMP-03,C
+SUP-04,Carla Fernández Ugarte,cfernandez@aceria-andina.example,Supervisor de turno,Colada,COMP-05,A
+SUP-05,Óscar Condori Lima,ocondori@aceria-andina.example,Supervisor de turno,Colada,COMP-05,B
+SUP-06,Paola Gutiérrez Arce,pgutierrez@aceria-andina.example,Supervisor de turno,Colada,COMP-05,C
+SUP-07,Wilson Ticona Paz,wticona@aceria-andina.example,Supervisor de turno,Laminación,COMP-04,A
+SUP-08,Sandra Loayza Vega,sloayza@aceria-andina.example,Supervisor de turno,Laminación,COMP-04,B
+SUP-09,Marco Antezana Ríos,mantezana@aceria-andina.example,Supervisor de turno,Laminación,COMP-04,C
+SUP-10,Elena Quiroga Salinas,equiroga@aceria-andina.example,Supervisor de turno,Laminación,COMP-07,A
+SUP-11,Rubén Chambi Tórrez,rchambi@aceria-andina.example,Supervisor de turno,Laminación,COMP-07,B
+SUP-12,Gabriela Rocha Medina,grocha@aceria-andina.example,Supervisor de turno,Laminación,COMP-07,C
+GER-01,Lorena Paredes Ibáñez,lparedes@aceria-andina.example,Gerencia de planta,*,*,*
+GER-02,Andrés Salinas Coca,asalinas@aceria-andina.example,Jefe de área,Laminación,*,*

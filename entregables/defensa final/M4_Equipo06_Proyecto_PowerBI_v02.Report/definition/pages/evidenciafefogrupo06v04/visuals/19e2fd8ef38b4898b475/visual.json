@@ -1,0 +1,35 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "19e2fd8ef38b4898b475",
+  "position": {
+    "x": 34.826498422712937,
+    "y": 955.45741324921141,
+    "z": 0,
+    "height": 65.110410094637231,
+    "width": 1839.7476340694006,
+    "tabOrder": 0
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Un incumplimiento FEFO ocurre cuando se despacha un lote con vencimiento posterior mientras había otro lote del mismo producto y centro que vencía antes. De los 154 incumplimientos identificados, 121 corresponden a lotes vencidos que pudieron ser priorizados oportunamente. Estos 121 casos forman parte de los 154 incumplimientos y no deben sumarse como un beneficio adicional.",
+                    "textStyle": {
+                      "fontSize": "14pt"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

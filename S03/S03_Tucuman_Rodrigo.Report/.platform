@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "S03_Tucuman_Rodrigo"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "4d28979c-7d11-40b0-8aa6-3141e45bce21"
+  }
+}

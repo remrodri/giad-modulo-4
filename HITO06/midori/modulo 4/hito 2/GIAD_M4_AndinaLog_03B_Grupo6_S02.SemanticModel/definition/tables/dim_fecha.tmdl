@@ -1,0 +1,30 @@
+table dim_fecha
+	lineageTag: 6c9c6e52-969f-4230-bcc9-810bd5f42f79
+
+	column Date
+		formatString: General Date
+		lineageTag: ba5c0e21-94e4-4414-9f91-e5ae4e9245d1
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Date]
+
+		variation Variation
+			isDefault
+			relationship: 72770299-3c23-481e-ac35-83dc421f38f8
+			defaultHierarchy: LocalDateTable_9b3ce2cb-1142-4168-8037-1ae81d56586c.'Jerarquía de fechas'
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_fecha = calculated
+		mode: import
+		source = ```
+				
+				CALENDAR(
+				    DATE(2023, 1, 1),
+				    DATE(2026, 12, 31)
+				)
+				
+				```
+
+	annotation PBI_Id = 16f4f8a653ea4ed2a3ec02231bca27f0
+

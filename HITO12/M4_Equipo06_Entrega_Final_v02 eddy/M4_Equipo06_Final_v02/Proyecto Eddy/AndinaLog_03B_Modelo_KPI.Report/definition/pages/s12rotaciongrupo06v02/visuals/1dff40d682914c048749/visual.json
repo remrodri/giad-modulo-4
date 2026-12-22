@@ -1,0 +1,83 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "1dff40d682914c048749",
+  "position": {
+    "x": 35,
+    "y": 230,
+    "width": 1820,
+    "height": 180,
+    "z": 1000,
+    "tabOrder": 1000
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_inventory_tracking_silver"
+                    }
+                  },
+                  "Property": "S12 Refrigerados"
+                }
+              },
+              "queryRef": "andinalog_inventory_tracking_silver.S12 Refrigerados",
+              "nativeQueryRef": "S12 Refrigerados",
+              "displayName": "S12 Refrigerados"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_inventory_tracking_silver"
+                    }
+                  },
+                  "Property": "S12 Refrigerados Vencidos"
+                }
+              },
+              "queryRef": "andinalog_inventory_tracking_silver.S12 Refrigerados Vencidos",
+              "nativeQueryRef": "S12 Refrigerados Vencidos",
+              "displayName": "S12 Refrigerados Vencidos"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_inventory_tracking_silver"
+                    }
+                  },
+                  "Property": "S12 Refrigerados Vencidos %"
+                }
+              },
+              "queryRef": "andinalog_inventory_tracking_silver.S12 Refrigerados Vencidos %",
+              "nativeQueryRef": "S12 Refrigerados Vencidos %",
+              "displayName": "S12 Refrigerados Vencidos %"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_inventory_tracking_silver"
+                    }
+                  },
+                  "Property": "S12 Despachado Vencido Bs"
+                }
+              },
+              "queryRef": "andinalog_inventory_tracking_silver.S12 Despachado Vencido Bs",
+              "nativeQueryRef": "S12 Despachado Vencido Bs",
+              "displayName": "S12 Despachado Vencido Bs"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

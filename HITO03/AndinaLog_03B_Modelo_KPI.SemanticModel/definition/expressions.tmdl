@@ -1,0 +1,10 @@
+/// Ruta de los archivos Silver
+expression RutaSilver =
+		let
+		    Source = "C:\GIAD\GIAD-M3_datos_sinteticos_v10_silver\" meta [IsParameterQuery = true, IsParameterQueryRequired = false, Type = type text]
+		in
+		    Source
+	lineageTag: d36bd03c-b6b5-4e71-a3c4-3392dfbc451d
+
+	annotation PBI_ResultType = Text
+

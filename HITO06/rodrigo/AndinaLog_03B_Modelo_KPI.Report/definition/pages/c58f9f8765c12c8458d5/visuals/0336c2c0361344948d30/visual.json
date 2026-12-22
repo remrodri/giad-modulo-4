@@ -1,0 +1,127 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "0336c2c0361344948d30",
+  "position": {
+    "x": 30,
+    "y": 30,
+    "z": 0,
+    "height": 400,
+    "width": 920,
+    "tabOrder": 0
+  },
+  "visual": {
+    "visualType": "pivotTable",
+    "query": {
+      "queryState": {
+        "Rows": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_centro"
+                    }
+                  },
+                  "Property": "centro_distribucion"
+                }
+              },
+              "queryRef": "dim_centro.centro_distribucion",
+              "nativeQueryRef": "centro_distribucion",
+              "active": true
+            }
+          ]
+        },
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_inventory_tracking_silver"
+                    }
+                  },
+                  "Property": "Movimientos"
+                }
+              },
+              "queryRef": "andinalog_inventory_tracking_silver.Movimientos",
+              "nativeQueryRef": "Movimientos"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_warehouse_costs_silver"
+                    }
+                  },
+                  "Property": "Registros costos"
+                }
+              },
+              "queryRef": "andinalog_warehouse_costs_silver.Registros costos",
+              "nativeQueryRef": "Registros costos"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_warehouse_costs_silver"
+                    }
+                  },
+                  "Property": "Costo almacenamiento"
+                }
+              },
+              "queryRef": "andinalog_warehouse_costs_silver.Costo almacenamiento",
+              "nativeQueryRef": "Costo almacenamiento"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_flota_silver"
+                    }
+                  },
+                  "Property": "Camiones"
+                }
+              },
+              "queryRef": "andinalog_flota_silver.Camiones",
+              "nativeQueryRef": "Camiones"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_iot_viaje_consolidado"
+                    }
+                  },
+                  "Property": "Viajes totales"
+                }
+              },
+              "queryRef": "andinalog_iot_viaje_consolidado.Viajes totales",
+              "nativeQueryRef": "Viajes totales"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_iot_telemetry_silver"
+                    }
+                  },
+                  "Property": "Lecturas"
+                }
+              },
+              "queryRef": "andinalog_iot_telemetry_silver.Lecturas",
+              "nativeQueryRef": "Lecturas"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

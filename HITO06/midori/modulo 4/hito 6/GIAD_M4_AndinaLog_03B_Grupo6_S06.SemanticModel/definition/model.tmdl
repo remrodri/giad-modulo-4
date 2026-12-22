@@ -1,0 +1,26 @@
+model Model
+	culture: es-MX
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+	valueFilterBehavior: independent
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 0
+
+annotation PBI_QueryOrder = ["andinalog_iot_telemetry_silver","andinalog_productos_silver","andinalog_flota_silver","andinalog_inventory_tracking_silver","andinalog_warehouse_costs_silver","dim_centro","RutaSilver","resumen_viajes_S05","excepciones_producto_S05","prueba_combinacion_S05","excepciones_camion_S06"]
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table andinalog_iot_telemetry_silver
+ref table andinalog_productos_silver
+ref table andinalog_flota_silver
+ref table andinalog_inventory_tracking_silver
+ref table andinalog_warehouse_costs_silver
+ref table dim_centro
+ref table dim_fecha
+ref table resumen_viajes_S05
+
+ref cultureInfo es-MX
+

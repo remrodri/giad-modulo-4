@@ -1,0 +1,77 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "82bc4e7de9cf95113a9a",
+  "position": {
+    "x": 427.01236968616649,
+    "y": 143.81245611192136,
+    "z": 2,
+    "height": 205.76243720628747,
+    "width": 365.06238859180036,
+    "tabOrder": 2
+  },
+  "visual": {
+    "visualType": "slicer",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_productos_silver"
+                    }
+                  },
+                  "Property": "categoria_logistica"
+                }
+              },
+              "queryRef": "andinalog_productos_silver.categoria_logistica",
+              "nativeQueryRef": "categoria_logistica",
+              "active": true
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "data": [
+        {
+          "properties": {
+            "mode": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Basic'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "general": [
+        {
+          "properties": {}
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "de134b1a8c6f1fc103d4",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "andinalog_productos_silver"
+              }
+            },
+            "Property": "categoria_logistica"
+          }
+        },
+        "type": "Categorical"
+      }
+    ]
+  }
+}

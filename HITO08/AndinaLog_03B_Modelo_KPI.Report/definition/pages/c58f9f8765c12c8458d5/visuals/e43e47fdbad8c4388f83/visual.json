@@ -1,0 +1,66 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "e43e47fdbad8c4388f83",
+  "position": {
+    "x": 120.33426183844011,
+    "y": 149.74930362116993,
+    "z": 0,
+    "height": 180.50139275766017,
+    "width": 431.86629526462394,
+    "tabOrder": 0
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_iot_viaje_consolidado"
+                    }
+                  },
+                  "Property": "% viajes con desviacion"
+                }
+              },
+              "queryRef": "andinalog_iot_viaje_consolidado.% viajes con desviacion",
+              "nativeQueryRef": "% viajes con desviacion"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_inventory_tracking_silver"
+                    }
+                  },
+                  "Property": "Lotes salidos vencidos"
+                }
+              },
+              "queryRef": "andinalog_inventory_tracking_silver.Lotes salidos vencidos",
+              "nativeQueryRef": "Lotes salidos vencidos"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_inventory_tracking_silver"
+                    }
+                  },
+                  "Property": "Merma %"
+                }
+              },
+              "queryRef": "andinalog_inventory_tracking_silver.Merma %",
+              "nativeQueryRef": "Merma %"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

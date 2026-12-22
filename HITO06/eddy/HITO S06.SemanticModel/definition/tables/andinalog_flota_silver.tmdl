@@ -1,0 +1,70 @@
+table andinalog_flota_silver
+	lineageTag: 79753ea0-e492-4f9d-a26a-91ac63d9509c
+
+	column camion_id
+		dataType: string
+		lineageTag: 77f3b840-1f57-459a-af9e-441629f8ae68
+		summarizeBy: none
+		sourceColumn: camion_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column centro_distribucion_base
+		dataType: string
+		lineageTag: 2af34427-04cb-4872-87be-5dce4a9bb030
+		summarizeBy: none
+		sourceColumn: centro_distribucion_base
+
+		annotation SummarizationSetBy = Automatic
+
+	column capacidad_kg
+		dataType: int64
+		formatString: 0
+		lineageTag: a0511edb-52ce-41ef-aad1-ede95c7af982
+		summarizeBy: sum
+		sourceColumn: capacidad_kg
+
+		annotation SummarizationSetBy = Automatic
+
+	column tipo_camion
+		dataType: string
+		lineageTag: 2dfbf063-5074-4f1c-abd3-5c4bff019ed8
+		summarizeBy: none
+		sourceColumn: tipo_camion
+
+		annotation SummarizationSetBy = Automatic
+
+	column antiguedad_anios
+		dataType: int64
+		formatString: 0
+		lineageTag: fe127f12-bba6-49d9-850c-e6cad6ca4589
+		summarizeBy: sum
+		sourceColumn: antiguedad_anios
+
+		annotation SummarizationSetBy = Automatic
+
+	column fecha_ultimo_mantenimiento
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 7176cb11-8cb1-48e1-9e11-68db5963f5d0
+		summarizeBy: none
+		sourceColumn: fecha_ultimo_mantenimiento
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	partition andinalog_flota_silver = m
+		mode: import
+		source =
+				let
+				    Origen = Csv.Document(File.Contents(RutaSilver & "andinalog_flota_silver.csv"),[Delimiter=",", Columns=6, Encoding=1252, QuoteStyle=QuoteStyle.None]),
+				    #"Usar la primera fila como encabezado" = Table.PromoteHeaders(Origen, [PromoteAllScalars=true]),
+				    #"Cambiar tipo" = Table.TransformColumnTypes(#"Usar la primera fila como encabezado",{{"camion_id", type text}, {"centro_distribucion_base", type text}, {"capacidad_kg", Int64.Type}, {"tipo_camion", type text}, {"antiguedad_anios", Int64.Type}, {"fecha_ultimo_mantenimiento", type date}})
+				in
+				    #"Cambiar tipo"
+
+	annotation PBI_NavigationStepName = Navegación
+
+	annotation PBI_ResultType = Table
+

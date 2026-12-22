@@ -1,0 +1,31 @@
+/// Ruta de archivos Silver de AndinaLog
+expression RutaSilver =
+		let
+		    Origen = "C:\GIAD\GIAD-M3_datos_sinteticos_v10_silver\" meta [IsParameterQuery = true, IsParameterQueryRequired = true, Type = type text]
+		in
+		    Origen
+	lineageTag: 97fb77fa-72a1-47df-9572-531a2d297791
+
+	annotation PBI_ResultType = Text
+
+expression excepciones_producto_S05 =
+		let
+		  Origen = andinalog_iot_telemetry_silver,
+		  #"Consultas combinadas" = Table.NestedJoin(Origen, {"producto_id"}, andinalog_productos_silver, {"producto_id"}, "andinalog_productos_silver", JoinKind.LeftAnti)
+		in
+		  #"Consultas combinadas"
+	lineageTag: 26ab1b6e-b069-487f-aa8c-08045756e50f
+
+	annotation PBI_ResultType = Table
+
+expression prueba_combinacion_S05 =
+		let
+		  Origen = andinalog_iot_telemetry_silver,
+		  #"Consultas combinadas" = Table.NestedJoin(Origen, {"producto_id"}, andinalog_productos_silver, {"producto_id"}, "andinalog_productos_silver", JoinKind.LeftOuter),
+		  #"andinalog_productos_silver expandido" = Table.ExpandTableColumn(#"Consultas combinadas", "andinalog_productos_silver", {"categoria_logistica"}, {"categoria_logistica"})
+		in
+		  #"andinalog_productos_silver expandido"
+	lineageTag: 4018bbc5-395c-41b7-9605-02381aebffdc
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,101 @@
+camion_id,centro_distribucion_base,capacidad_kg,tipo_camion,antiguedad_anios,fecha_ultimo_mantenimiento
+CAM-001,Tarija,8000,Refrigerado,11,2024-07-30
+CAM-002,Cochabamba,3500,Seco,8,2025-01-10
+CAM-003,Sucre,18000,Refrigerado,9,2024-03-28
+CAM-004,Oruro,3500,Refrigerado,8,2025-03-28
+CAM-005,Cochabamba,8000,Refrigerado,9,2025-06-30
+CAM-006,Santa Cruz,3500,Congelado,2,2025-04-10
+CAM-007,Santa Cruz,5000,Seco,1,2025-09-01
+CAM-008,Oruro,12000,Refrigerado,1,2024-02-26
+CAM-009,Cochabamba,12000,Refrigerado,8,2025-03-21
+CAM-010,Santa Cruz,8000,Refrigerado,5,2024-05-23
+CAM-011,Oruro,12000,Congelado,7,2024-08-12
+CAM-012,La Paz,5000,Seco,12,2024-07-16
+CAM-013,Sucre,5000,Congelado,1,2025-01-22
+CAM-014,Sucre,5000,Refrigerado,12,2025-10-08
+CAM-015,Santa Cruz,8000,Congelado,12,2024-05-17
+CAM-016,Santa Cruz,18000,Refrigerado,11,2025-01-27
+CAM-017,Tarija,18000,Refrigerado,11,2023-12-05
+CAM-018,Santa Cruz,8000,Refrigerado,9,2023-11-05
+CAM-019,Sucre,8000,Congelado,6,2024-10-07
+CAM-020,Sucre,3500,Seco,6,2024-01-16
+CAM-021,Santa Cruz,12000,Congelado,10,2024-09-02
+CAM-022,Sucre,18000,Seco,2,2025-05-27
+CAM-023,Sucre,5000,Seco,2,2024-10-02
+CAM-024,Sucre,8000,Refrigerado,2,2024-01-20
+CAM-025,Sucre,8000,Refrigerado,7,2024-12-08
+CAM-026,Sucre,5000,Refrigerado,3,2024-08-05
+CAM-027,Sucre,8000,Seco,10,2025-08-28
+CAM-028,Oruro,12000,Seco,15,2024-11-13
+CAM-029,Santa Cruz,12000,Seco,11,2024-11-25
+CAM-030,Oruro,8000,Refrigerado,6,2025-06-12
+CAM-031,Sucre,18000,Congelado,5,2025-04-24
+CAM-032,Sucre,12000,Seco,7,2023-11-22
+CAM-033,La Paz,3500,Refrigerado,3,2025-11-06
+CAM-034,Santa Cruz,5000,Congelado,13,2024-06-17
+CAM-035,Cochabamba,12000,Seco,7,2024-08-21
+CAM-036,Sucre,5000,Seco,10,2024-10-19
+CAM-037,Santa Cruz,8000,Congelado,15,2025-11-27
+CAM-038,La Paz,12000,Seco,8,2023-11-07
+CAM-039,Cochabamba,5000,Seco,8,2025-02-18
+CAM-040,La Paz,8000,Refrigerado,4,2025-10-23
+CAM-041,La Paz,18000,Refrigerado,11,2025-08-27
+CAM-042,La Paz,3500,Congelado,4,2023-12-20
+CAM-043,Sucre,3500,Congelado,5,2025-07-05
+CAM-044,Oruro,12000,Refrigerado,6,2023-12-03
+CAM-045,Cochabamba,3500,Refrigerado,7,2024-02-05
+CAM-046,Cochabamba,12000,Congelado,4,2024-06-01
+CAM-047,Cochabamba,18000,Refrigerado,2,2025-05-21
+CAM-048,Santa Cruz,12000,Seco,14,2023-10-11
+CAM-049,Sucre,8000,Seco,4,2023-12-26
+CAM-050,Oruro,12000,Refrigerado,3,2023-12-08
+CAM-051,Cochabamba,12000,Refrigerado,6,2025-06-11
+CAM-052,Tarija,5000,Refrigerado,9,2025-10-16
+CAM-053,Santa Cruz,18000,Seco,10,2024-04-10
+CAM-054,Cochabamba,5000,Refrigerado,14,2024-01-23
+CAM-055,Tarija,3500,Congelado,13,2025-04-27
+CAM-056,Oruro,3500,Refrigerado,14,2024-06-20
+CAM-057,Oruro,5000,Seco,5,2024-07-20
+CAM-058,La Paz,3500,Refrigerado,1,2025-06-08
+CAM-059,Cochabamba,12000,Refrigerado,11,2023-12-09
+CAM-060,Cochabamba,12000,Refrigerado,3,2024-12-02
+CAM-061,Cochabamba,18000,Refrigerado,6,2023-12-18
+CAM-062,La Paz,5000,Refrigerado,3,2024-10-30
+CAM-063,Oruro,3500,Refrigerado,4,2024-05-20
+CAM-064,Oruro,12000,Refrigerado,2,2025-10-24
+CAM-065,Tarija,3500,Seco,10,2024-03-19
+CAM-066,Sucre,18000,Congelado,6,2025-04-11
+CAM-067,Oruro,3500,Seco,15,2023-11-02
+CAM-068,Sucre,18000,Refrigerado,9,2025-07-26
+CAM-069,Sucre,8000,Refrigerado,4,2025-01-07
+CAM-070,Cochabamba,8000,Refrigerado,9,2024-07-10
+CAM-071,Santa Cruz,8000,Refrigerado,1,2024-07-15
+CAM-072,La Paz,8000,Refrigerado,12,2024-11-08
+CAM-073,Tarija,3500,Refrigerado,9,2024-01-27
+CAM-074,Tarija,12000,Seco,10,2025-11-10
+CAM-075,Oruro,18000,Refrigerado,2,2024-08-19
+CAM-076,Oruro,18000,Seco,9,2024-08-04
+CAM-077,Cochabamba,5000,Seco,12,2024-12-15
+CAM-078,Tarija,8000,Refrigerado,12,2024-06-25
+CAM-079,Sucre,5000,Seco,2,2023-10-20
+CAM-080,Oruro,18000,Congelado,7,2025-09-17
+CAM-081,La Paz,12000,Refrigerado,7,2024-04-30
+CAM-082,Oruro,12000,Congelado,8,2025-07-25
+CAM-083,La Paz,8000,Seco,9,2024-04-15
+CAM-084,Oruro,12000,Congelado,14,2024-05-17
+CAM-085,Santa Cruz,8000,Congelado,7,2025-09-24
+CAM-086,Cochabamba,3500,Seco,10,2024-05-01
+CAM-087,Cochabamba,18000,Congelado,10,2024-08-31
+CAM-088,Tarija,12000,Refrigerado,1,2025-02-23
+CAM-089,Tarija,18000,Refrigerado,7,2023-10-14
+CAM-090,Tarija,5000,Refrigerado,1,2025-03-26
+CAM-091,La Paz,12000,Refrigerado,4,2025-06-12
+CAM-092,Sucre,18000,Congelado,5,2024-08-14
+CAM-093,Cochabamba,12000,Refrigerado,15,2024-03-30
+CAM-094,Oruro,3500,Seco,10,2024-01-01
+CAM-095,La Paz,3500,Refrigerado,2,2025-06-14
+CAM-096,Oruro,8000,Refrigerado,10,2024-08-01
+CAM-097,La Paz,5000,Refrigerado,8,2024-08-02
+CAM-098,La Paz,5000,Refrigerado,12,2024-02-12
+CAM-099,Tarija,3500,Seco,3,2024-12-11
+CAM-100,Cochabamba,12000,Seco,2,2024-04-09

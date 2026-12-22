@@ -1,0 +1,137 @@
+table ordenes_activo
+	lineageTag: a4168dce-a628-4474-8c08-9edb9a6644d5
+
+	column id_orden
+		dataType: string
+		lineageTag: c07c26e7-a2e9-4e3d-b145-17b8214d2d83
+		summarizeBy: none
+		sourceColumn: id_orden
+
+		annotation SummarizationSetBy = Automatic
+
+	column id_activo
+		dataType: string
+		lineageTag: d15b90ea-4739-4190-a80f-abe3c4a35006
+		summarizeBy: none
+		sourceColumn: id_activo
+
+		annotation SummarizationSetBy = Automatic
+
+	column fecha_apertura
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 2d84695e-216f-4584-a600-f3ec7561a2bd
+		summarizeBy: none
+		sourceColumn: fecha_apertura
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column fecha_cierre
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 5c9aea66-2f7a-4354-a39c-dce90f3c83d7
+		summarizeBy: none
+		sourceColumn: fecha_cierre
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column tipo_orden
+		dataType: string
+		lineageTag: 23f450b7-9b3d-428b-812d-73522ac60709
+		summarizeBy: none
+		sourceColumn: tipo_orden
+
+		annotation SummarizationSetBy = Automatic
+
+	column estado
+		dataType: string
+		lineageTag: edee3626-f523-4610-a48a-b96516e82726
+		summarizeBy: none
+		sourceColumn: estado
+
+		annotation SummarizationSetBy = Automatic
+
+	column horas_parada
+		dataType: double
+		lineageTag: 6786e0e9-9613-4ba4-b513-235432915492
+		summarizeBy: sum
+		sourceColumn: horas_parada
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column tarifa_hora_bs
+		dataType: int64
+		formatString: 0
+		lineageTag: b7a31582-5f44-4ed4-85ce-94aa8e7b1f56
+		summarizeBy: sum
+		sourceColumn: tarifa_hora_bs
+
+		annotation SummarizationSetBy = Automatic
+
+	column costo_bs
+		dataType: int64
+		formatString: 0
+		lineageTag: dc1df907-2c28-4a3e-95d6-c3038c4a0e27
+		summarizeBy: sum
+		sourceColumn: costo_bs
+
+		annotation SummarizationSetBy = Automatic
+
+	column responsable
+		dataType: string
+		lineageTag: 1652e725-fca2-4b6f-9172-59c6643ba0b0
+		summarizeBy: none
+		sourceColumn: responsable
+
+		annotation SummarizationSetBy = Automatic
+
+	column id_activo_planta
+		dataType: string
+		lineageTag: 0ea21f24-6ed4-440c-b6a8-9b8db3ef2429
+		summarizeBy: none
+		sourceColumn: id_activo_planta
+
+		annotation SummarizationSetBy = Automatic
+
+	column nombre_activo
+		dataType: string
+		lineageTag: 0bb04e42-06d6-4024-bb2c-c4641d53c44f
+		summarizeBy: none
+		sourceColumn: nombre_activo
+
+		annotation SummarizationSetBy = Automatic
+
+	column area
+		dataType: string
+		lineageTag: 6c42d9ed-3559-45d7-a249-ce76a20c312c
+		summarizeBy: none
+		sourceColumn: area
+
+		annotation SummarizationSetBy = Automatic
+
+	column criticidad
+		dataType: string
+		lineageTag: a7cd37b0-e03b-4450-93e4-5d117624e664
+		summarizeBy: none
+		sourceColumn: criticidad
+
+		annotation SummarizationSetBy = Automatic
+
+	partition ordenes_activo = m
+		mode: import
+		source =
+				let
+				  Source = fact_ordenes_silver,
+				  #"Merged queries" = Table.NestedJoin(Source, {"id_activo"}, catalogo_activos, {"id_activo_erp"}, "catalogo_activos", JoinKind.LeftOuter),
+				  #"Expanded catalogo_activos" = Table.ExpandTableColumn(#"Merged queries", "catalogo_activos", {"id_activo_planta", "nombre_activo", "area", "criticidad"}, {"id_activo_planta", "nombre_activo", "area", "criticidad"})
+				in
+				  #"Expanded catalogo_activos"
+
+	annotation PBI_ResultType = Table
+

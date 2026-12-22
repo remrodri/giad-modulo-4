@@ -1,0 +1,158 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "b94a19bea5094b8ab755",
+  "position": {
+    "x": 35,
+    "y": 360,
+    "width": 1820,
+    "height": 520,
+    "z": 1000,
+    "tabOrder": 1000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_inventory_tracking_silver"
+                    }
+                  },
+                  "Property": "lote_id"
+                }
+              },
+              "queryRef": "andinalog_inventory_tracking_silver.lote_id",
+              "nativeQueryRef": "lote_id",
+              "displayName": "lote_id"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_inventory_tracking_silver"
+                    }
+                  },
+                  "Property": "producto_id"
+                }
+              },
+              "queryRef": "andinalog_inventory_tracking_silver.producto_id",
+              "nativeQueryRef": "producto_id",
+              "displayName": "producto_id"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_inventory_tracking_silver"
+                    }
+                  },
+                  "Property": "centro_distribucion"
+                }
+              },
+              "queryRef": "andinalog_inventory_tracking_silver.centro_distribucion",
+              "nativeQueryRef": "centro_distribucion",
+              "displayName": "centro_distribucion"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_inventory_tracking_silver"
+                    }
+                  },
+                  "Property": "S12 Ingreso Timestamp"
+                }
+              },
+              "queryRef": "andinalog_inventory_tracking_silver.S12 Ingreso Timestamp",
+              "nativeQueryRef": "S12 Ingreso Timestamp",
+              "displayName": "S12 Ingreso Timestamp"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_inventory_tracking_silver"
+                    }
+                  },
+                  "Property": "S12 Salida Timestamp"
+                }
+              },
+              "queryRef": "andinalog_inventory_tracking_silver.S12 Salida Timestamp",
+              "nativeQueryRef": "S12 Salida Timestamp",
+              "displayName": "S12 Salida Timestamp"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_inventory_tracking_silver"
+                    }
+                  },
+                  "Property": "S12 Vencimiento Timestamp"
+                }
+              },
+              "queryRef": "andinalog_inventory_tracking_silver.S12 Vencimiento Timestamp",
+              "nativeQueryRef": "S12 Vencimiento Timestamp",
+              "displayName": "S12 Vencimiento Timestamp"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_inventory_tracking_silver"
+                    }
+                  },
+                  "Property": "S12 FEFO Inversion"
+                }
+              },
+              "queryRef": "andinalog_inventory_tracking_silver.S12 FEFO Inversion",
+              "nativeQueryRef": "S12 FEFO Inversion",
+              "displayName": "S12 FEFO Inversion"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_inventory_tracking_silver"
+                    }
+                  },
+                  "Property": "S12 FEFO Oportunidad"
+                }
+              },
+              "queryRef": "andinalog_inventory_tracking_silver.S12 FEFO Oportunidad",
+              "nativeQueryRef": "S12 FEFO Oportunidad",
+              "displayName": "S12 FEFO Oportunidad"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "total": [
+        {
+          "properties": {
+            "totals": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

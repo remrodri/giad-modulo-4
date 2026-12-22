@@ -1,0 +1,74 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "7b01df291e8b4b812ce0",
+  "position": {
+    "x": 367.94952681388014,
+    "y": 78.738170347003162,
+    "z": 2000,
+    "height": 300,
+    "width": 300,
+    "tabOrder": 2000
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_wms_orders_silver"
+                    }
+                  },
+                  "Property": "In Full (%)"
+                }
+              },
+              "queryRef": "andinalog_wms_orders_silver.In Full (%)",
+              "nativeQueryRef": "In Full (%)"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "andinalog_wms_orders_silver"
+                  }
+                },
+                "Property": "In Full (%)"
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": true
+      }
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "ddef09b5ef21dfcc382c",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "andinalog_wms_orders_silver"
+              }
+            },
+            "Property": "In Full (%)"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "fefoScenarioCard20261026",
+  "position": {
+    "x": 980,
+    "y": 300,
+    "z": 2000,
+    "height": 250,
+    "width": 800,
+    "tabOrder": 4000
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_inventory_tracking_silver"
+                    }
+                  },
+                  "Property": "Lotes Salvables Escenario"
+                }
+              },
+              "queryRef": "andinalog_inventory_tracking_silver.Lotes Salvables Escenario",
+              "nativeQueryRef": "Lotes vencidos alcanzados por alerta",
+              "displayName": "Lotes vencidos alcanzados por alerta"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_inventory_tracking_silver"
+                    }
+                  },
+                  "Property": "Casos Incumplimiento FEFO"
+                }
+              },
+              "queryRef": "andinalog_inventory_tracking_silver.Casos Incumplimiento FEFO",
+              "nativeQueryRef": "Casos con falla FEFO",
+              "displayName": "Casos con falla FEFO"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_inventory_tracking_silver"
+                    }
+                  },
+                  "Property": "Costo Despachado Vencido BOB"
+                }
+              },
+              "queryRef": "andinalog_inventory_tracking_silver.Costo Despachado Vencido BOB",
+              "nativeQueryRef": "Costo despachado vencido",
+              "displayName": "Costo despachado vencido"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "general": [
+        {
+          "properties": {
+            "altText": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Impacto del escenario de alerta de rotación, FEFO y bloqueo de vencidos.'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#FFE8A3'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,16 @@
+GRUPO 06 - ANDINALOG 03B - ENTREGA FINAL v02
+
+Decision: aprobar rotacion de refrigerados (alerta dia 30, FEFO y bloqueo de despacho vencido) y validar por separado una regla termica combinada.
+
+ABRIR EL PROYECTO
+1. Extraer TODO el ZIP en C:\GIAD\. La carpeta resultante debe ser C:\GIAD\M4_Equipo06_Final_v02\ y contener Datos, Proyecto, Documentos y Evidencias.
+2. Abrir Proyecto\AndinaLog_03B_Modelo_KPI.pbip en Power BI Desktop.
+3. Inicio > Actualizar. El modelo debe procesar las nuevas tablas y columnas calculadas. No se incluye cache antigua para evitar mostrar resultados previos como actuales.
+4. Si usa otra ubicacion, Transformar datos > Administrar parametros > RutaSilver: indicar la carpeta Datos con barra final. Cerrar y aplicar.
+5. Abrir las paginas S12 Rotacion refrigerados, S12 Comparacion reglas frio y S12 Evidencia FEFO. Probar dias 30, 40 y 50.
+6. Guardar. Comprobar RLS con Ver como, rol Seguridad_Centros y Otro usuario: gerencia@andinalog.example, tarija@andinalog.example y sinmapa@andinalog.example. Para negativa: fuera de simulacion filtrar La Paz y luego simular Tarija.
+
+ALCANCE DE VALIDACION
+Se recalcularon resultados desde los CSV oficiales con Python, se verificaron referencias de objetos y se actualizaron definiciones TMDL/PBIR. No se ejecuto Power BI Desktop ni un piloto. La carga nativa, tiempos, prueba negativa RLS y portabilidad deben comprobarse en Desktop. Las capturas historicas son evidencia del paquete previo, no ejecuciones de esta version.
+
+El escenario supone adelantar salidas con demanda y capacidad suficientes. El bloqueo es una propuesta al proceso operativo, no una funcion que Power BI ejecute sobre el ERP. La vida minima al cliente y la politica del dia de vencimiento requieren aprobacion. Los importes expuestos no son ahorro logrado.

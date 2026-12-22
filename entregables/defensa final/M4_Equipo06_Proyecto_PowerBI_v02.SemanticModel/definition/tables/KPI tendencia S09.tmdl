@@ -1,0 +1,49 @@
+table 'KPI tendencia S09'
+	lineageTag: 88717c34-d350-4e1a-9dd2-92a84c4d68af
+
+	column 'KPI tendencia S09'
+		lineageTag: f64c3639-fce1-47cc-969a-6f713953dd36
+		summarizeBy: none
+		sourceColumn: [Value1]
+		sortByColumn: 'KPI tendencia S09 Order'
+
+		relatedColumnDetails
+			groupByColumn: 'KPI tendencia S09 Fields'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'KPI tendencia S09 Fields'
+		isHidden
+		lineageTag: 879e4ec2-58a3-4251-a0a3-952d2fa39a1a
+		summarizeBy: none
+		sourceColumn: [Value2]
+		sortByColumn: 'KPI tendencia S09 Order'
+
+		extendedProperty ParameterMetadata =
+				{
+				  "version": 3,
+				  "kind": 2
+				}
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'KPI tendencia S09 Order'
+		isHidden
+		formatString: 0
+		lineageTag: 401888ba-25ca-49ab-8011-fb0873068805
+		summarizeBy: sum
+		sourceColumn: [Value3]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'KPI tendencia S09' = calculated
+		mode: import
+		source =
+				{
+				    ("Viajes con desviacion", NAMEOF('andinalog_iot_telemetry_silver'[% Viajes con Desviacion]), 0),
+				    ("Merma", NAMEOF('andinalog_inventory_tracking_silver'[Merma %]), 1),
+				    ("Lotes salidos vencidos", NAMEOF('andinalog_inventory_tracking_silver'[% Lotes Salidos Vencidos]), 2)
+				}
+
+	annotation PBI_Id = 90de891b8e504fc9904202407ef321b7
+

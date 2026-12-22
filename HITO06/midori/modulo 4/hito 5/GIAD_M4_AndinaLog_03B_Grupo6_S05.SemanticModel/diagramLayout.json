@@ -1,0 +1,126 @@
+{
+  "version": "1.1.0",
+  "diagrams": [
+    {
+      "ordinal": 0,
+      "scrollPosition": {
+        "x": 0,
+        "y": 6.4000000953674316
+      },
+      "nodes": [
+        {
+          "location": {
+            "x": 357,
+            "y": 0
+          },
+          "nodeIndex": "andinalog_iot_telemetry_silver",
+          "nodeLineageTag": "358d5b4b-9b21-4777-b75b-4fb740acad5a",
+          "size": {
+            "height": 145,
+            "width": 234
+          },
+          "zIndex": 2
+        },
+        {
+          "location": {
+            "x": 710,
+            "y": 217
+          },
+          "nodeIndex": "andinalog_productos_silver",
+          "nodeLineageTag": "f7f96327-4ed9-4820-8823-b571a8596a84",
+          "size": {
+            "height": 145,
+            "width": 234
+          },
+          "zIndex": 3
+        },
+        {
+          "location": {
+            "x": 0,
+            "y": 0
+          },
+          "nodeIndex": "andinalog_flota_silver",
+          "nodeLineageTag": "32d42166-43e2-4c93-9054-b77dd4a44bee",
+          "size": {
+            "height": 226,
+            "width": 234
+          },
+          "zIndex": 4
+        },
+        {
+          "location": {
+            "x": 356,
+            "y": 175.40000915527344
+          },
+          "nodeIndex": "andinalog_inventory_tracking_silver",
+          "nodeLineageTag": "65d1cc64-4363-48ce-9d6b-9618c0216710",
+          "size": {
+            "height": 148,
+            "width": 227
+          },
+          "zIndex": 6
+        },
+        {
+          "location": {
+            "x": 0,
+            "y": 303.60000610351563
+          },
+          "nodeIndex": "andinalog_warehouse_costs_silver",
+          "nodeLineageTag": "56787e10-c3e3-44ab-ae5f-ff30ad91c41e",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 5
+        },
+        {
+          "location": {
+            "x": 358.59999084472656,
+            "y": 378.60000610351563
+          },
+          "nodeIndex": "dim_centro",
+          "nodeLineageTag": "e0d77f9b-0f60-48bf-af8f-fd5a575b42f8",
+          "size": {
+            "height": 145,
+            "width": 234
+          },
+          "zIndex": 1
+        },
+        {
+          "location": {
+            "x": 727.59999465942383,
+            "y": 0
+          },
+          "nodeIndex": "dim_fecha",
+          "nodeLineageTag": "6c9c6e52-969f-4230-bcc9-810bd5f42f79",
+          "size": {
+            "height": 145,
+            "width": 234
+          },
+          "zIndex": 7
+        },
+        {
+          "location": {
+            "x": 1011.5999946594238,
+            "y": 197.80000305175781
+          },
+          "nodeIndex": "resumen_viajes_S05",
+          "nodeLineageTag": "af95e4a9-0182-4d7f-a8a1-ebcdba85cccd",
+          "size": {
+            "height": 128,
+            "width": 234
+          },
+          "zIndex": 0
+        }
+      ],
+      "name": "Todas las tablas",
+      "zoomValue": 100,
+      "pinKeyFieldsToTop": false,
+      "showExtraHeaderInfo": false,
+      "hideKeyFieldsWhenCollapsed": false,
+      "tablesLocked": false
+    }
+  ],
+  "selectedDiagram": "Todas las tablas",
+  "defaultDiagram": "Todas las tablas"
+}

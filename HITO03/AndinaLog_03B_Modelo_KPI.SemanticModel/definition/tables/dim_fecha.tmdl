@@ -1,0 +1,81 @@
+table dim_fecha
+	lineageTag: b1acc367-b074-420e-8358-68411585d892
+	dataCategory: Time
+
+	column Date
+		isKey
+		formatString: General Date
+		lineageTag: 178fc7af-f690-4d85-9e43-d9c17428ebc9
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Date]
+
+		annotation SummarizationSetBy = Automatic
+
+	column Año
+		formatString: 0
+		lineageTag: 6a0268dd-3844-4ad6-b18e-e1c8ae0eba2d
+		summarizeBy: sum
+		isNameInferred
+		sourceColumn: [Año]
+
+		annotation SummarizationSetBy = Automatic
+
+	column MesNumero
+		formatString: 0
+		lineageTag: 0ce20397-1c30-433a-8a0b-64b9b16c5594
+		summarizeBy: sum
+		isNameInferred
+		sourceColumn: [MesNumero]
+
+		annotation SummarizationSetBy = Automatic
+
+	column Mes
+		lineageTag: 7f74f368-2544-4471-a1eb-d6ad79bd96d8
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Mes]
+
+		annotation SummarizationSetBy = Automatic
+
+	column Trimestre
+		lineageTag: 8a100f6e-9b17-44f8-95fa-81c3edfe5313
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Trimestre]
+
+		annotation SummarizationSetBy = Automatic
+
+	column Dia
+		formatString: 0
+		lineageTag: 6307948f-f66b-4645-8d58-8cac07891b1a
+		summarizeBy: sum
+		isNameInferred
+		sourceColumn: [Dia]
+
+		annotation SummarizationSetBy = Automatic
+
+	column AñoMes
+		lineageTag: ca4a682b-3243-4b68-ade9-c9c80ac9d04f
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [AñoMes]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_fecha = calculated
+		mode: import
+		source =
+				
+				ADDCOLUMNS(
+				    CALENDAR(DATE(2023, 1, 1), DATE(2026, 12, 31)),
+				    "Año", YEAR([Date]),
+				    "MesNumero", MONTH([Date]),
+				    "Mes", FORMAT([Date], "MMMM"),
+				    "Trimestre", "T" & QUARTER([Date]),
+				    "Dia", DAY([Date]),
+				    "AñoMes", FORMAT([Date], "YYYY-MM")
+				)
+
+	annotation PBI_Id = 69545666dce1464788ea7fed924091fc
+

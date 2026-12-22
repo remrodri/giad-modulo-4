@@ -1,0 +1,68 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "s11cards20261021",
+  "position": {
+    "x": 70,
+    "y": 150,
+    "z": 1000,
+    "height": 300,
+    "width": 1100,
+    "tabOrder": 1
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_inventory_tracking_silver"
+                    }
+                  },
+                  "Property": "Filas Lotes"
+                }
+              },
+              "queryRef": "andinalog_inventory_tracking_silver.Filas Lotes",
+              "nativeQueryRef": "Filas Lotes",
+              "displayName": "Filas Lotes"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_iot_telemetry_silver"
+                    }
+                  },
+                  "Property": "Filas Lecturas"
+                }
+              },
+              "queryRef": "andinalog_iot_telemetry_silver.Filas Lecturas",
+              "nativeQueryRef": "Filas Lecturas",
+              "displayName": "Filas Lecturas"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "general": [
+        {
+          "properties": {
+            "altText": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Conteos afectados por el rol dinámico RLS y el usuario probado.'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,136 @@
+table andinalog_iot_viaje_consolidado
+	lineageTag: 51f40cf5-4ee1-44ee-b196-92eb630c0b70
+
+	measure 'Viajes totales' = COUNTROWS(andinalog_iot_viaje_consolidado)
+		formatString: #,0
+		lineageTag: ac3479ac-cd2a-4079-9192-6db554f2b0a2
+
+	measure '% viajes con desviacion' = DIVIDE([Viajes con desviacion], [Viajes totales])
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: f35c9af1-a9ef-4fbd-8afc-bf7b913f1810
+
+	measure 'Lecturas conciliadas' = SUM(andinalog_iot_viaje_consolidado[lecturas])
+		formatString: #,0
+		lineageTag: 1cb8ef88-2c8d-45e3-8dbd-5bc478e97bcc
+
+	measure 'Viajes con desviacion' = SUM(andinalog_iot_viaje_consolidado[tiene_desviacion_flag])
+		formatString: #,0
+		lineageTag: 6d9666b7-a5f5-4f41-900d-9c7fa8e31036
+
+	column viaje_id
+		dataType: string
+		lineageTag: a17edc91-d2c7-45df-a363-8ddac0f8432d
+		summarizeBy: none
+		sourceColumn: viaje_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column order_id
+		dataType: string
+		lineageTag: 62f4b177-3bac-4e02-a7ad-8f1d5eb0ac62
+		summarizeBy: none
+		sourceColumn: order_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column camion_id
+		dataType: string
+		lineageTag: 5a38bcc1-92f5-4114-adde-5203e3eb8792
+		summarizeBy: none
+		sourceColumn: camion_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column producto_id
+		dataType: string
+		lineageTag: 06fdf940-6166-4767-a43d-cc36647a6539
+		summarizeBy: none
+		sourceColumn: producto_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column fecha_viaje
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 1cddf266-5af8-46c2-80c6-b168d54e561d
+		summarizeBy: none
+		sourceColumn: fecha_viaje
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column lecturas
+		dataType: int64
+		formatString: 0
+		lineageTag: e02508ef-a054-49e4-b0fe-d1cefd929d09
+		summarizeBy: sum
+		sourceColumn: lecturas
+
+		annotation SummarizationSetBy = Automatic
+
+	column tiene_desviacion_flag
+		dataType: int64
+		formatString: 0
+		lineageTag: 8d243adc-59fa-450e-aa06-90944576df64
+		summarizeBy: sum
+		sourceColumn: tiene_desviacion_flag
+
+		annotation SummarizationSetBy = Automatic
+
+	column categoria_logistica
+		dataType: string
+		lineageTag: 89d23041-21c5-49cc-a2ca-73a4058702ad
+		summarizeBy: none
+		sourceColumn: categoria_logistica
+
+		annotation SummarizationSetBy = Automatic
+
+	column tipo_camion
+		dataType: string
+		lineageTag: 99c6141a-8931-4c42-b0b2-af1518383f12
+		summarizeBy: none
+		sourceColumn: tipo_camion
+
+		annotation SummarizationSetBy = Automatic
+
+	column centro_distribucion_base
+		dataType: string
+		lineageTag: a0edff6b-b655-429c-a83c-b096af23dfe2
+		summarizeBy: none
+		sourceColumn: centro_distribucion_base
+
+		annotation SummarizationSetBy = Automatic
+
+	partition andinalog_iot_viaje_consolidado = m
+		mode: import
+		source =
+				let
+				    IoT_tipos = Table.TransformColumnTypes(
+				        andinalog_iot_telemetry_silver,
+				        {{"viaje_id", type text}, {"order_id", type text}, {"camion_id", type text}, {"producto_id", type text}}
+				    ),
+				    IoT_validas = Table.SelectRows(IoT_tipos, each [lectura_iot_invalida_flag] = 0),
+				    Por_viaje = Table.Group(
+				        IoT_validas,
+				        {"viaje_id"},
+				        {
+				            {"order_id", each List.First(List.RemoveNulls([order_id])), type nullable text},
+				            {"camion_id", each List.First(List.RemoveNulls([camion_id])), type nullable text},
+				            {"producto_id", each List.First(List.RemoveNulls([producto_id])), type nullable text},
+				            {"fecha_viaje", each Date.From(List.Min([timestamp])), type date},
+				            {"lecturas", each Table.RowCount(_), Int64.Type},
+				            {"tiene_desviacion_flag", each List.Max([desviacion_termica_flag]), Int64.Type}
+				        }
+				    ),
+				    Productos_clave_unica = Table.Distinct(Table.TransformColumnTypes(andinalog_productos_silver, {{"producto_id", type text}}), {"producto_id"}),
+				    Con_producto = Table.NestedJoin(Por_viaje, {"producto_id"}, Productos_clave_unica, {"producto_id"}, "producto", JoinKind.LeftOuter),
+				    Producto_expandido = Table.ExpandTableColumn(Con_producto, "producto", {"categoria_logistica"}, {"categoria_logistica"}),
+				    Flota_clave_unica = Table.Distinct(Table.TransformColumnTypes(andinalog_flota_silver, {{"camion_id", type text}}), {"camion_id"}),
+				    Con_flota = Table.NestedJoin(Producto_expandido, {"camion_id"}, Flota_clave_unica, {"camion_id"}, "flota", JoinKind.LeftOuter),
+				    Flota_expandida = Table.ExpandTableColumn(Con_flota, "flota", {"tipo_camion", "centro_distribucion_base"}, {"tipo_camion", "centro_distribucion_base"})
+				in
+				    Flota_expandida
+
+	annotation PBI_ResultType = Table
+

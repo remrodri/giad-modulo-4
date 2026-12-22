@@ -1,0 +1,47 @@
+table dim_activo
+	lineageTag: 60e43869-67d8-4bee-ae7a-cb4a76ac6281
+
+	column id_activo
+		dataType: string
+		lineageTag: e6a0ea8d-155d-4a5b-ada1-631b54e9819a
+		summarizeBy: none
+		sourceColumn: id_activo
+
+		annotation SummarizationSetBy = Automatic
+
+	column nombre_activo
+		dataType: string
+		lineageTag: d1ccb0c4-639f-4e61-a25b-7613bdcf181a
+		summarizeBy: none
+		sourceColumn: nombre_activo
+
+		annotation SummarizationSetBy = Automatic
+
+	column area
+		dataType: string
+		lineageTag: 35ef8557-940a-41ed-a884-34e2bd9993c9
+		summarizeBy: none
+		sourceColumn: area
+
+		annotation SummarizationSetBy = Automatic
+
+	column criticidad
+		dataType: string
+		lineageTag: b2c374e2-35cd-4ed8-a98c-5af2df362bf1
+		summarizeBy: none
+		sourceColumn: criticidad
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_activo = m
+		mode: import
+		source =
+				let
+				  Source = catalogo_activos,
+				  #"Renamed columns" = Table.RenameColumns(Source, {{"id_activo_erp", "id_activo"}}),
+				  #"Removed other columns" = Table.SelectColumns(#"Renamed columns", {"id_activo", "nombre_activo", "area", "criticidad"})
+				in
+				  #"Removed other columns"
+
+	annotation PBI_ResultType = Table
+

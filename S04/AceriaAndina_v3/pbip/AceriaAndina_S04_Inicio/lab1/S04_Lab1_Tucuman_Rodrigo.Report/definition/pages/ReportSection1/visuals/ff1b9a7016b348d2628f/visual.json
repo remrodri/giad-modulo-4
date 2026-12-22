@@ -1,0 +1,95 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "ff1b9a7016b348d2628f",
+  "position": {
+    "x": 841.46086956521742,
+    "y": 93.495652173913044,
+    "z": 2,
+    "height": 193.81703470031547,
+    "width": 299.81072555205049,
+    "tabOrder": 2
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "catalogo_activos"
+                    }
+                  },
+                  "Property": "Total Minutos Parada"
+                }
+              },
+              "queryRef": "catalogo_activos.Total Minutos Parada",
+              "nativeQueryRef": "Total Minutos Parada"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "catalogo_activos"
+                  }
+                },
+                "Property": "Total Minutos Parada"
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": true
+      }
+    },
+    "objects": {
+      "layout": [
+        {
+          "properties": {
+            "calloutSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "100D"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'top'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "b043731683ab40154a99",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "catalogo_activos"
+              }
+            },
+            "Property": "Total Minutos Parada"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}

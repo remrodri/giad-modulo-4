@@ -1,0 +1,156 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "af3d7133b51dec9fc03e",
+  "position": {
+    "x": 541.42857142857144,
+    "y": 370,
+    "z": 10000,
+    "height": 274.28571428571428,
+    "width": 432.85714285714289,
+    "tabOrder": 3250
+  },
+  "visual": {
+    "visualType": "clusteredBarChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_eventos_parada"
+                    }
+                  },
+                  "Property": "senal"
+                }
+              },
+              "queryRef": "fact_eventos_parada.senal",
+              "nativeQueryRef": "senal",
+              "active": true
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_eventos_parada"
+                    }
+                  },
+                  "Property": "Minutos Parada Evento"
+                }
+              },
+              "queryRef": "fact_eventos_parada.Minutos Parada Evento",
+              "nativeQueryRef": "Minutos Parada Evento"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "fact_eventos_parada"
+                  }
+                },
+                "Property": "Minutos Parada Evento"
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": true
+      }
+    },
+    "objects": {
+      "labels": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "labelDisplayUnits": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "general": [
+        {
+          "properties": {
+            "altText": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Gráfico de barras horizontales que muestra los minutos acumulados de parada por señal, ordenados de mayor a menor. En Laminación 2026, la vibración elevada es la principal señal, con 8.521 minutos.'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Minutos Parada Evento por senal'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "e21a31a39171f1da045d",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "fact_eventos_parada"
+              }
+            },
+            "Property": "senal"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "1a3a5fdc34a40ae014d7",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "fact_eventos_parada"
+              }
+            },
+            "Property": "Minutos Parada Evento"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}

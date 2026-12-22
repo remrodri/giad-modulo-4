@@ -1,0 +1,5 @@
+expression RutaDatos = "C:\GIAD\AceriaAndina_v3\solucion_estrella\" meta [IsParameterQuery = true, Type = "Text", IsParameterQueryRequired = true]
+	lineageTag: a148565f-237d-5e31-b002-539a78633bb6
+
+	annotation PBI_ResultType = Text
+

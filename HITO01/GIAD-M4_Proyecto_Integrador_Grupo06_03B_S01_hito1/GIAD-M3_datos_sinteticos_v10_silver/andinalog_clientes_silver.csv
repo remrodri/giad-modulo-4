@@ -1,0 +1,401 @@
+cliente_id,nombre_comercial,tipo_cliente,zona_despacho
+CLI-L-0001,Cliente Logístico 0001,Supermercado,Cochabamba
+CLI-L-0002,Cliente Logístico 0002,Minorista,La Paz
+CLI-L-0003,Cliente Logístico 0003,Supermercado,Cochabamba
+CLI-L-0004,Cliente Logístico 0004,Restaurante,Santa Cruz
+CLI-L-0005,Cliente Logístico 0005,Mayorista,Cochabamba
+CLI-L-0006,Cliente Logístico 0006,Mayorista,Oruro
+CLI-L-0007,Cliente Logístico 0007,Supermercado,Sucre
+CLI-L-0008,Cliente Logístico 0008,Restaurante,Cochabamba
+CLI-L-0009,Cliente Logístico 0009,Minorista,Tarija
+CLI-L-0010,Cliente Logístico 0010,Restaurante,Oruro
+CLI-L-0011,Cliente Logístico 0011,Supermercado,Santa Cruz
+CLI-L-0012,Cliente Logístico 0012,Restaurante,Oruro
+CLI-L-0013,Cliente Logístico 0013,Institucional,Santa Cruz
+CLI-L-0014,Cliente Logístico 0014,Supermercado,Tarija
+CLI-L-0015,Cliente Logístico 0015,Mayorista,Santa Cruz
+CLI-L-0016,Cliente Logístico 0016,Mayorista,Santa Cruz
+CLI-L-0017,Cliente Logístico 0017,Restaurante,Tarija
+CLI-L-0018,Cliente Logístico 0018,Mayorista,Tarija
+CLI-L-0019,Cliente Logístico 0019,Institucional,Oruro
+CLI-L-0020,Cliente Logístico 0020,Supermercado,Tarija
+CLI-L-0021,Cliente Logístico 0021,Institucional,Oruro
+CLI-L-0022,Cliente Logístico 0022,Institucional,Tarija
+CLI-L-0023,Cliente Logístico 0023,Mayorista,La Paz
+CLI-L-0024,Cliente Logístico 0024,Minorista,Tarija
+CLI-L-0025,Cliente Logístico 0025,Mayorista,La Paz
+CLI-L-0026,Cliente Logístico 0026,Supermercado,Oruro
+CLI-L-0027,Cliente Logístico 0027,Supermercado,La Paz
+CLI-L-0028,Cliente Logístico 0028,Minorista,Tarija
+CLI-L-0029,Cliente Logístico 0029,Institucional,Cochabamba
+CLI-L-0030,Cliente Logístico 0030,Supermercado,Santa Cruz
+CLI-L-0031,Cliente Logístico 0031,Supermercado,Santa Cruz
+CLI-L-0032,Cliente Logístico 0032,Restaurante,Sucre
+CLI-L-0033,Cliente Logístico 0033,Mayorista,Santa Cruz
+CLI-L-0034,Cliente Logístico 0034,Minorista,Oruro
+CLI-L-0035,Cliente Logístico 0035,Minorista,La Paz
+CLI-L-0036,Cliente Logístico 0036,Restaurante,Oruro
+CLI-L-0037,Cliente Logístico 0037,Restaurante,Oruro
+CLI-L-0038,Cliente Logístico 0038,Mayorista,Santa Cruz
+CLI-L-0039,Cliente Logístico 0039,Mayorista,Cochabamba
+CLI-L-0040,Cliente Logístico 0040,Mayorista,Cochabamba
+CLI-L-0041,Cliente Logístico 0041,Institucional,Santa Cruz
+CLI-L-0042,Cliente Logístico 0042,Minorista,Cochabamba
+CLI-L-0043,Cliente Logístico 0043,Supermercado,Tarija
+CLI-L-0044,Cliente Logístico 0044,Restaurante,Santa Cruz
+CLI-L-0045,Cliente Logístico 0045,Institucional,Sucre
+CLI-L-0046,Cliente Logístico 0046,Restaurante,Cochabamba
+CLI-L-0047,Cliente Logístico 0047,Mayorista,Cochabamba
+CLI-L-0048,Cliente Logístico 0048,Mayorista,Cochabamba
+CLI-L-0049,Cliente Logístico 0049,Minorista,La Paz
+CLI-L-0050,Cliente Logístico 0050,Restaurante,Sucre
+CLI-L-0051,Cliente Logístico 0051,Mayorista,La Paz
+CLI-L-0052,Cliente Logístico 0052,Minorista,La Paz
+CLI-L-0053,Cliente Logístico 0053,Minorista,Sucre
+CLI-L-0054,Cliente Logístico 0054,Institucional,Oruro
+CLI-L-0055,Cliente Logístico 0055,Institucional,Sucre
+CLI-L-0056,Cliente Logístico 0056,Mayorista,Oruro
+CLI-L-0057,Cliente Logístico 0057,Minorista,Oruro
+CLI-L-0058,Cliente Logístico 0058,Supermercado,Tarija
+CLI-L-0059,Cliente Logístico 0059,Institucional,Cochabamba
+CLI-L-0060,Cliente Logístico 0060,Restaurante,Santa Cruz
+CLI-L-0061,Cliente Logístico 0061,Minorista,Oruro
+CLI-L-0062,Cliente Logístico 0062,Minorista,Sucre
+CLI-L-0063,Cliente Logístico 0063,Supermercado,Sucre
+CLI-L-0064,Cliente Logístico 0064,Restaurante,Tarija
+CLI-L-0065,Cliente Logístico 0065,Restaurante,Sucre
+CLI-L-0066,Cliente Logístico 0066,Institucional,Santa Cruz
+CLI-L-0067,Cliente Logístico 0067,Institucional,Santa Cruz
+CLI-L-0068,Cliente Logístico 0068,Minorista,Oruro
+CLI-L-0069,Cliente Logístico 0069,Restaurante,Oruro
+CLI-L-0070,Cliente Logístico 0070,Minorista,La Paz
+CLI-L-0071,Cliente Logístico 0071,Restaurante,La Paz
+CLI-L-0072,Cliente Logístico 0072,Mayorista,Tarija
+CLI-L-0073,Cliente Logístico 0073,Supermercado,Cochabamba
+CLI-L-0074,Cliente Logístico 0074,Supermercado,Oruro
+CLI-L-0075,Cliente Logístico 0075,Minorista,Sucre
+CLI-L-0076,Cliente Logístico 0076,Restaurante,Santa Cruz
+CLI-L-0077,Cliente Logístico 0077,Restaurante,Tarija
+CLI-L-0078,Cliente Logístico 0078,Minorista,Tarija
+CLI-L-0079,Cliente Logístico 0079,Mayorista,Sucre
+CLI-L-0080,Cliente Logístico 0080,Restaurante,La Paz
+CLI-L-0081,Cliente Logístico 0081,Restaurante,Oruro
+CLI-L-0082,Cliente Logístico 0082,Minorista,Cochabamba
+CLI-L-0083,Cliente Logístico 0083,Supermercado,Santa Cruz
+CLI-L-0084,Cliente Logístico 0084,Supermercado,La Paz
+CLI-L-0085,Cliente Logístico 0085,Minorista,La Paz
+CLI-L-0086,Cliente Logístico 0086,Mayorista,Tarija
+CLI-L-0087,Cliente Logístico 0087,Restaurante,Tarija
+CLI-L-0088,Cliente Logístico 0088,Minorista,Oruro
+CLI-L-0089,Cliente Logístico 0089,Minorista,Sucre
+CLI-L-0090,Cliente Logístico 0090,Restaurante,Cochabamba
+CLI-L-0091,Cliente Logístico 0091,Restaurante,Cochabamba
+CLI-L-0092,Cliente Logístico 0092,Minorista,La Paz
+CLI-L-0093,Cliente Logístico 0093,Restaurante,Sucre
+CLI-L-0094,Cliente Logístico 0094,Restaurante,Oruro
+CLI-L-0095,Cliente Logístico 0095,Supermercado,Sucre
+CLI-L-0096,Cliente Logístico 0096,Supermercado,Sucre
+CLI-L-0097,Cliente Logístico 0097,Supermercado,Oruro
+CLI-L-0098,Cliente Logístico 0098,Restaurante,Cochabamba
+CLI-L-0099,Cliente Logístico 0099,Minorista,Cochabamba
+CLI-L-0100,Cliente Logístico 0100,Mayorista,La Paz
+CLI-L-0101,Cliente Logístico 0101,Supermercado,La Paz
+CLI-L-0102,Cliente Logístico 0102,Restaurante,Cochabamba
+CLI-L-0103,Cliente Logístico 0103,Restaurante,Santa Cruz
+CLI-L-0104,Cliente Logístico 0104,Supermercado,La Paz
+CLI-L-0105,Cliente Logístico 0105,Mayorista,Tarija
+CLI-L-0106,Cliente Logístico 0106,Institucional,Sucre
+CLI-L-0107,Cliente Logístico 0107,Supermercado,Sucre
+CLI-L-0108,Cliente Logístico 0108,Restaurante,Oruro
+CLI-L-0109,Cliente Logístico 0109,Institucional,Tarija
+CLI-L-0110,Cliente Logístico 0110,Mayorista,La Paz
+CLI-L-0111,Cliente Logístico 0111,Mayorista,La Paz
+CLI-L-0112,Cliente Logístico 0112,Mayorista,Cochabamba
+CLI-L-0113,Cliente Logístico 0113,Institucional,Tarija
+CLI-L-0114,Cliente Logístico 0114,Supermercado,Santa Cruz
+CLI-L-0115,Cliente Logístico 0115,Minorista,Sucre
+CLI-L-0116,Cliente Logístico 0116,Mayorista,Oruro
+CLI-L-0117,Cliente Logístico 0117,Minorista,Santa Cruz
+CLI-L-0118,Cliente Logístico 0118,Supermercado,Tarija
+CLI-L-0119,Cliente Logístico 0119,Mayorista,Sucre
+CLI-L-0120,Cliente Logístico 0120,Minorista,Santa Cruz
+CLI-L-0121,Cliente Logístico 0121,Mayorista,Cochabamba
+CLI-L-0122,Cliente Logístico 0122,Minorista,Oruro
+CLI-L-0123,Cliente Logístico 0123,Mayorista,Sucre
+CLI-L-0124,Cliente Logístico 0124,Supermercado,Santa Cruz
+CLI-L-0125,Cliente Logístico 0125,Supermercado,Cochabamba
+CLI-L-0126,Cliente Logístico 0126,Restaurante,La Paz
+CLI-L-0127,Cliente Logístico 0127,Restaurante,Sucre
+CLI-L-0128,Cliente Logístico 0128,Restaurante,Tarija
+CLI-L-0129,Cliente Logístico 0129,Mayorista,La Paz
+CLI-L-0130,Cliente Logístico 0130,Minorista,Cochabamba
+CLI-L-0131,Cliente Logístico 0131,Minorista,La Paz
+CLI-L-0132,Cliente Logístico 0132,Mayorista,La Paz
+CLI-L-0133,Cliente Logístico 0133,Minorista,Oruro
+CLI-L-0134,Cliente Logístico 0134,Restaurante,Cochabamba
+CLI-L-0135,Cliente Logístico 0135,Minorista,Oruro
+CLI-L-0136,Cliente Logístico 0136,Mayorista,Santa Cruz
+CLI-L-0137,Cliente Logístico 0137,Minorista,Oruro
+CLI-L-0138,Cliente Logístico 0138,Restaurante,Tarija
+CLI-L-0139,Cliente Logístico 0139,Restaurante,Tarija
+CLI-L-0140,Cliente Logístico 0140,Supermercado,Oruro
+CLI-L-0141,Cliente Logístico 0141,Minorista,Tarija
+CLI-L-0142,Cliente Logístico 0142,Mayorista,La Paz
+CLI-L-0143,Cliente Logístico 0143,Supermercado,Tarija
+CLI-L-0144,Cliente Logístico 0144,Minorista,Oruro
+CLI-L-0145,Cliente Logístico 0145,Institucional,Tarija
+CLI-L-0146,Cliente Logístico 0146,Mayorista,Cochabamba
+CLI-L-0147,Cliente Logístico 0147,Mayorista,Sucre
+CLI-L-0148,Cliente Logístico 0148,Mayorista,Oruro
+CLI-L-0149,Cliente Logístico 0149,Minorista,Sucre
+CLI-L-0150,Cliente Logístico 0150,Supermercado,Santa Cruz
+CLI-L-0151,Cliente Logístico 0151,Minorista,Sucre
+CLI-L-0152,Cliente Logístico 0152,Supermercado,Sucre
+CLI-L-0153,Cliente Logístico 0153,Institucional,Sucre
+CLI-L-0154,Cliente Logístico 0154,Mayorista,Oruro
+CLI-L-0155,Cliente Logístico 0155,Supermercado,Sucre
+CLI-L-0156,Cliente Logístico 0156,Mayorista,Tarija
+CLI-L-0157,Cliente Logístico 0157,Institucional,Sucre
+CLI-L-0158,Cliente Logístico 0158,Supermercado,Cochabamba
+CLI-L-0159,Cliente Logístico 0159,Supermercado,Sucre
+CLI-L-0160,Cliente Logístico 0160,Restaurante,Cochabamba
+CLI-L-0161,Cliente Logístico 0161,Minorista,Cochabamba
+CLI-L-0162,Cliente Logístico 0162,Mayorista,Oruro
+CLI-L-0163,Cliente Logístico 0163,Mayorista,Cochabamba
+CLI-L-0164,Cliente Logístico 0164,Institucional,Oruro
+CLI-L-0165,Cliente Logístico 0165,Supermercado,Tarija
+CLI-L-0166,Cliente Logístico 0166,Institucional,La Paz
+CLI-L-0167,Cliente Logístico 0167,Institucional,Tarija
+CLI-L-0168,Cliente Logístico 0168,Restaurante,La Paz
+CLI-L-0169,Cliente Logístico 0169,Supermercado,La Paz
+CLI-L-0170,Cliente Logístico 0170,Restaurante,La Paz
+CLI-L-0171,Cliente Logístico 0171,Restaurante,Oruro
+CLI-L-0172,Cliente Logístico 0172,Mayorista,Oruro
+CLI-L-0173,Cliente Logístico 0173,Restaurante,Tarija
+CLI-L-0174,Cliente Logístico 0174,Mayorista,Santa Cruz
+CLI-L-0175,Cliente Logístico 0175,Minorista,Cochabamba
+CLI-L-0176,Cliente Logístico 0176,Institucional,Santa Cruz
+CLI-L-0177,Cliente Logístico 0177,Supermercado,Sucre
+CLI-L-0178,Cliente Logístico 0178,Restaurante,Sucre
+CLI-L-0179,Cliente Logístico 0179,Minorista,Cochabamba
+CLI-L-0180,Cliente Logístico 0180,Supermercado,Sucre
+CLI-L-0181,Cliente Logístico 0181,Mayorista,La Paz
+CLI-L-0182,Cliente Logístico 0182,Mayorista,Santa Cruz
+CLI-L-0183,Cliente Logístico 0183,Restaurante,Santa Cruz
+CLI-L-0184,Cliente Logístico 0184,Minorista,Cochabamba
+CLI-L-0185,Cliente Logístico 0185,Supermercado,Sucre
+CLI-L-0186,Cliente Logístico 0186,Minorista,Tarija
+CLI-L-0187,Cliente Logístico 0187,Institucional,Santa Cruz
+CLI-L-0188,Cliente Logístico 0188,Restaurante,Sucre
+CLI-L-0189,Cliente Logístico 0189,Mayorista,Oruro
+CLI-L-0190,Cliente Logístico 0190,Minorista,Tarija
+CLI-L-0191,Cliente Logístico 0191,Supermercado,Tarija
+CLI-L-0192,Cliente Logístico 0192,Mayorista,Cochabamba
+CLI-L-0193,Cliente Logístico 0193,Minorista,Cochabamba
+CLI-L-0194,Cliente Logístico 0194,Supermercado,Tarija
+CLI-L-0195,Cliente Logístico 0195,Mayorista,Oruro
+CLI-L-0196,Cliente Logístico 0196,Restaurante,Tarija
+CLI-L-0197,Cliente Logístico 0197,Restaurante,Sucre
+CLI-L-0198,Cliente Logístico 0198,Mayorista,Sucre
+CLI-L-0199,Cliente Logístico 0199,Institucional,Tarija
+CLI-L-0200,Cliente Logístico 0200,Minorista,La Paz
+CLI-L-0201,Cliente Logístico 0201,Minorista,Oruro
+CLI-L-0202,Cliente Logístico 0202,Minorista,La Paz
+CLI-L-0203,Cliente Logístico 0203,Restaurante,Cochabamba
+CLI-L-0204,Cliente Logístico 0204,Mayorista,Tarija
+CLI-L-0205,Cliente Logístico 0205,Supermercado,Tarija
+CLI-L-0206,Cliente Logístico 0206,Supermercado,Oruro
+CLI-L-0207,Cliente Logístico 0207,Minorista,Cochabamba
+CLI-L-0208,Cliente Logístico 0208,Restaurante,Sucre
+CLI-L-0209,Cliente Logístico 0209,Restaurante,Sucre
+CLI-L-0210,Cliente Logístico 0210,Supermercado,Cochabamba
+CLI-L-0211,Cliente Logístico 0211,Restaurante,Oruro
+CLI-L-0212,Cliente Logístico 0212,Restaurante,Tarija
+CLI-L-0213,Cliente Logístico 0213,Restaurante,La Paz
+CLI-L-0214,Cliente Logístico 0214,Mayorista,Sucre
+CLI-L-0215,Cliente Logístico 0215,Restaurante,Sucre
+CLI-L-0216,Cliente Logístico 0216,Mayorista,Cochabamba
+CLI-L-0217,Cliente Logístico 0217,Minorista,Tarija
+CLI-L-0218,Cliente Logístico 0218,Supermercado,La Paz
+CLI-L-0219,Cliente Logístico 0219,Mayorista,Santa Cruz
+CLI-L-0220,Cliente Logístico 0220,Institucional,Tarija
+CLI-L-0221,Cliente Logístico 0221,Institucional,Cochabamba
+CLI-L-0222,Cliente Logístico 0222,Supermercado,Santa Cruz
+CLI-L-0223,Cliente Logístico 0223,Minorista,Oruro
+CLI-L-0224,Cliente Logístico 0224,Institucional,Sucre
+CLI-L-0225,Cliente Logístico 0225,Minorista,Tarija
+CLI-L-0226,Cliente Logístico 0226,Minorista,Sucre
+CLI-L-0227,Cliente Logístico 0227,Institucional,Oruro
+CLI-L-0228,Cliente Logístico 0228,Supermercado,Cochabamba
+CLI-L-0229,Cliente Logístico 0229,Mayorista,La Paz
+CLI-L-0230,Cliente Logístico 0230,Minorista,La Paz
+CLI-L-0231,Cliente Logístico 0231,Supermercado,Santa Cruz
+CLI-L-0232,Cliente Logístico 0232,Supermercado,Santa Cruz
+CLI-L-0233,Cliente Logístico 0233,Institucional,Tarija
+CLI-L-0234,Cliente Logístico 0234,Minorista,Tarija
+CLI-L-0235,Cliente Logístico 0235,Mayorista,Tarija
+CLI-L-0236,Cliente Logístico 0236,Minorista,Oruro
+CLI-L-0237,Cliente Logístico 0237,Supermercado,Santa Cruz
+CLI-L-0238,Cliente Logístico 0238,Mayorista,Sucre
+CLI-L-0239,Cliente Logístico 0239,Supermercado,Cochabamba
+CLI-L-0240,Cliente Logístico 0240,Mayorista,Tarija
+CLI-L-0241,Cliente Logístico 0241,Institucional,Santa Cruz
+CLI-L-0242,Cliente Logístico 0242,Institucional,Tarija
+CLI-L-0243,Cliente Logístico 0243,Restaurante,Santa Cruz
+CLI-L-0244,Cliente Logístico 0244,Mayorista,La Paz
+CLI-L-0245,Cliente Logístico 0245,Institucional,La Paz
+CLI-L-0246,Cliente Logístico 0246,Supermercado,Tarija
+CLI-L-0247,Cliente Logístico 0247,Mayorista,Oruro
+CLI-L-0248,Cliente Logístico 0248,Restaurante,Santa Cruz
+CLI-L-0249,Cliente Logístico 0249,Mayorista,Sucre
+CLI-L-0250,Cliente Logístico 0250,Restaurante,Santa Cruz
+CLI-L-0251,Cliente Logístico 0251,Institucional,Cochabamba
+CLI-L-0252,Cliente Logístico 0252,Minorista,Tarija
+CLI-L-0253,Cliente Logístico 0253,Mayorista,La Paz
+CLI-L-0254,Cliente Logístico 0254,Minorista,Santa Cruz
+CLI-L-0255,Cliente Logístico 0255,Restaurante,Cochabamba
+CLI-L-0256,Cliente Logístico 0256,Institucional,Santa Cruz
+CLI-L-0257,Cliente Logístico 0257,Supermercado,Cochabamba
+CLI-L-0258,Cliente Logístico 0258,Restaurante,Tarija
+CLI-L-0259,Cliente Logístico 0259,Mayorista,Sucre
+CLI-L-0260,Cliente Logístico 0260,Supermercado,Tarija
+CLI-L-0261,Cliente Logístico 0261,Restaurante,La Paz
+CLI-L-0262,Cliente Logístico 0262,Restaurante,Sucre
+CLI-L-0263,Cliente Logístico 0263,Mayorista,Oruro
+CLI-L-0264,Cliente Logístico 0264,Supermercado,La Paz
+CLI-L-0265,Cliente Logístico 0265,Mayorista,Cochabamba
+CLI-L-0266,Cliente Logístico 0266,Restaurante,Santa Cruz
+CLI-L-0267,Cliente Logístico 0267,Institucional,Sucre
+CLI-L-0268,Cliente Logístico 0268,Mayorista,Cochabamba
+CLI-L-0269,Cliente Logístico 0269,Mayorista,Oruro
+CLI-L-0270,Cliente Logístico 0270,Institucional,Tarija
+CLI-L-0271,Cliente Logístico 0271,Mayorista,Cochabamba
+CLI-L-0272,Cliente Logístico 0272,Restaurante,La Paz
+CLI-L-0273,Cliente Logístico 0273,Restaurante,Tarija
+CLI-L-0274,Cliente Logístico 0274,Mayorista,Sucre
+CLI-L-0275,Cliente Logístico 0275,Restaurante,La Paz
+CLI-L-0276,Cliente Logístico 0276,Supermercado,Sucre
+CLI-L-0277,Cliente Logístico 0277,Minorista,Tarija
+CLI-L-0278,Cliente Logístico 0278,Restaurante,La Paz
+CLI-L-0279,Cliente Logístico 0279,Minorista,Santa Cruz
+CLI-L-0280,Cliente Logístico 0280,Mayorista,Oruro
+CLI-L-0281,Cliente Logístico 0281,Restaurante,La Paz
+CLI-L-0282,Cliente Logístico 0282,Mayorista,Sucre
+CLI-L-0283,Cliente Logístico 0283,Supermercado,Tarija
+CLI-L-0284,Cliente Logístico 0284,Restaurante,Tarija
+CLI-L-0285,Cliente Logístico 0285,Minorista,La Paz
+CLI-L-0286,Cliente Logístico 0286,Institucional,La Paz
+CLI-L-0287,Cliente Logístico 0287,Restaurante,La Paz
+CLI-L-0288,Cliente Logístico 0288,Restaurante,Sucre
+CLI-L-0289,Cliente Logístico 0289,Restaurante,La Paz
+CLI-L-0290,Cliente Logístico 0290,Mayorista,Santa Cruz
+CLI-L-0291,Cliente Logístico 0291,Institucional,Tarija
+CLI-L-0292,Cliente Logístico 0292,Mayorista,La Paz
+CLI-L-0293,Cliente Logístico 0293,Restaurante,Tarija
+CLI-L-0294,Cliente Logístico 0294,Institucional,Tarija
+CLI-L-0295,Cliente Logístico 0295,Restaurante,Tarija
+CLI-L-0296,Cliente Logístico 0296,Supermercado,Oruro
+CLI-L-0297,Cliente Logístico 0297,Mayorista,Cochabamba
+CLI-L-0298,Cliente Logístico 0298,Institucional,La Paz
+CLI-L-0299,Cliente Logístico 0299,Supermercado,Sucre
+CLI-L-0300,Cliente Logístico 0300,Supermercado,Sucre
+CLI-L-0301,Cliente Logístico 0301,Minorista,La Paz
+CLI-L-0302,Cliente Logístico 0302,Minorista,Oruro
+CLI-L-0303,Cliente Logístico 0303,Minorista,Sucre
+CLI-L-0304,Cliente Logístico 0304,Supermercado,La Paz
+CLI-L-0305,Cliente Logístico 0305,Restaurante,Santa Cruz
+CLI-L-0306,Cliente Logístico 0306,Institucional,La Paz
+CLI-L-0307,Cliente Logístico 0307,Institucional,Santa Cruz
+CLI-L-0308,Cliente Logístico 0308,Minorista,Cochabamba
+CLI-L-0309,Cliente Logístico 0309,Supermercado,Oruro
+CLI-L-0310,Cliente Logístico 0310,Mayorista,Sucre
+CLI-L-0311,Cliente Logístico 0311,Minorista,Oruro
+CLI-L-0312,Cliente Logístico 0312,Mayorista,Sucre
+CLI-L-0313,Cliente Logístico 0313,Minorista,Tarija
+CLI-L-0314,Cliente Logístico 0314,Supermercado,Santa Cruz
+CLI-L-0315,Cliente Logístico 0315,Minorista,La Paz
+CLI-L-0316,Cliente Logístico 0316,Minorista,La Paz
+CLI-L-0317,Cliente Logístico 0317,Supermercado,La Paz
+CLI-L-0318,Cliente Logístico 0318,Restaurante,La Paz
+CLI-L-0319,Cliente Logístico 0319,Minorista,Tarija
+CLI-L-0320,Cliente Logístico 0320,Restaurante,Oruro
+CLI-L-0321,Cliente Logístico 0321,Restaurante,Tarija
+CLI-L-0322,Cliente Logístico 0322,Mayorista,Tarija
+CLI-L-0323,Cliente Logístico 0323,Minorista,Oruro
+CLI-L-0324,Cliente Logístico 0324,Mayorista,Tarija
+CLI-L-0325,Cliente Logístico 0325,Mayorista,La Paz
+CLI-L-0326,Cliente Logístico 0326,Institucional,La Paz
+CLI-L-0327,Cliente Logístico 0327,Supermercado,Tarija
+CLI-L-0328,Cliente Logístico 0328,Supermercado,Cochabamba
+CLI-L-0329,Cliente Logístico 0329,Restaurante,Sucre
+CLI-L-0330,Cliente Logístico 0330,Institucional,La Paz
+CLI-L-0331,Cliente Logístico 0331,Institucional,Tarija
+CLI-L-0332,Cliente Logístico 0332,Institucional,Oruro
+CLI-L-0333,Cliente Logístico 0333,Supermercado,Santa Cruz
+CLI-L-0334,Cliente Logístico 0334,Mayorista,Cochabamba
+CLI-L-0335,Cliente Logístico 0335,Supermercado,Oruro
+CLI-L-0336,Cliente Logístico 0336,Minorista,Tarija
+CLI-L-0337,Cliente Logístico 0337,Institucional,Sucre
+CLI-L-0338,Cliente Logístico 0338,Restaurante,La Paz
+CLI-L-0339,Cliente Logístico 0339,Supermercado,Oruro
+CLI-L-0340,Cliente Logístico 0340,Mayorista,Cochabamba
+CLI-L-0341,Cliente Logístico 0341,Minorista,Oruro
+CLI-L-0342,Cliente Logístico 0342,Restaurante,Cochabamba
+CLI-L-0343,Cliente Logístico 0343,Mayorista,Oruro
+CLI-L-0344,Cliente Logístico 0344,Minorista,Tarija
+CLI-L-0345,Cliente Logístico 0345,Minorista,Cochabamba
+CLI-L-0346,Cliente Logístico 0346,Institucional,Tarija
+CLI-L-0347,Cliente Logístico 0347,Supermercado,Oruro
+CLI-L-0348,Cliente Logístico 0348,Minorista,Santa Cruz
+CLI-L-0349,Cliente Logístico 0349,Supermercado,Cochabamba
+CLI-L-0350,Cliente Logístico 0350,Restaurante,La Paz
+CLI-L-0351,Cliente Logístico 0351,Minorista,Cochabamba
+CLI-L-0352,Cliente Logístico 0352,Mayorista,La Paz
+CLI-L-0353,Cliente Logístico 0353,Supermercado,Sucre
+CLI-L-0354,Cliente Logístico 0354,Institucional,Cochabamba
+CLI-L-0355,Cliente Logístico 0355,Institucional,Santa Cruz
+CLI-L-0356,Cliente Logístico 0356,Institucional,Cochabamba
+CLI-L-0357,Cliente Logístico 0357,Supermercado,La Paz
+CLI-L-0358,Cliente Logístico 0358,Minorista,Santa Cruz
+CLI-L-0359,Cliente Logístico 0359,Mayorista,La Paz
+CLI-L-0360,Cliente Logístico 0360,Supermercado,Oruro
+CLI-L-0361,Cliente Logístico 0361,Restaurante,Santa Cruz
+CLI-L-0362,Cliente Logístico 0362,Minorista,Santa Cruz
+CLI-L-0363,Cliente Logístico 0363,Restaurante,La Paz
+CLI-L-0364,Cliente Logístico 0364,Restaurante,La Paz
+CLI-L-0365,Cliente Logístico 0365,Minorista,Tarija
+CLI-L-0366,Cliente Logístico 0366,Supermercado,Tarija
+CLI-L-0367,Cliente Logístico 0367,Mayorista,Santa Cruz
+CLI-L-0368,Cliente Logístico 0368,Mayorista,Santa Cruz
+CLI-L-0369,Cliente Logístico 0369,Institucional,Santa Cruz
+CLI-L-0370,Cliente Logístico 0370,Minorista,Tarija
+CLI-L-0371,Cliente Logístico 0371,Restaurante,Santa Cruz
+CLI-L-0372,Cliente Logístico 0372,Supermercado,Tarija
+CLI-L-0373,Cliente Logístico 0373,Mayorista,Tarija
+CLI-L-0374,Cliente Logístico 0374,Restaurante,Oruro
+CLI-L-0375,Cliente Logístico 0375,Minorista,Santa Cruz
+CLI-L-0376,Cliente Logístico 0376,Supermercado,La Paz
+CLI-L-0377,Cliente Logístico 0377,Supermercado,Tarija
+CLI-L-0378,Cliente Logístico 0378,Institucional,Sucre
+CLI-L-0379,Cliente Logístico 0379,Minorista,Cochabamba
+CLI-L-0380,Cliente Logístico 0380,Institucional,Oruro
+CLI-L-0381,Cliente Logístico 0381,Supermercado,La Paz
+CLI-L-0382,Cliente Logístico 0382,Institucional,Oruro
+CLI-L-0383,Cliente Logístico 0383,Restaurante,Tarija
+CLI-L-0384,Cliente Logístico 0384,Supermercado,Cochabamba
+CLI-L-0385,Cliente Logístico 0385,Mayorista,La Paz
+CLI-L-0386,Cliente Logístico 0386,Minorista,Cochabamba
+CLI-L-0387,Cliente Logístico 0387,Supermercado,Santa Cruz
+CLI-L-0388,Cliente Logístico 0388,Restaurante,Tarija
+CLI-L-0389,Cliente Logístico 0389,Minorista,Tarija
+CLI-L-0390,Cliente Logístico 0390,Minorista,Cochabamba
+CLI-L-0391,Cliente Logístico 0391,Minorista,Oruro
+CLI-L-0392,Cliente Logístico 0392,Mayorista,Cochabamba
+CLI-L-0393,Cliente Logístico 0393,Mayorista,Sucre
+CLI-L-0394,Cliente Logístico 0394,Restaurante,La Paz
+CLI-L-0395,Cliente Logístico 0395,Institucional,Cochabamba
+CLI-L-0396,Cliente Logístico 0396,Supermercado,Cochabamba
+CLI-L-0397,Cliente Logístico 0397,Mayorista,Santa Cruz
+CLI-L-0398,Cliente Logístico 0398,Supermercado,Santa Cruz
+CLI-L-0399,Cliente Logístico 0399,Minorista,Tarija
+CLI-L-0400,Cliente Logístico 0400,Restaurante,La Paz

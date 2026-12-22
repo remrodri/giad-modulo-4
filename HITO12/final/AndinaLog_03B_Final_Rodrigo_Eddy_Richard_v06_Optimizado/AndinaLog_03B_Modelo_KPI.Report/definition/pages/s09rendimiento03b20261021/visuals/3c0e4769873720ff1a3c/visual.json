@@ -1,0 +1,36 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "3c0e4769873720ff1a3c",
+  "position": {
+    "x": 57.539432176656156,
+    "y": 1005.4258675078864,
+    "z": 6000,
+    "height": 54.511041009463725,
+    "width": 1602.0189274447951,
+    "tabOrder": 6000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Los dos métodos deben producir exactamente la misma curva. El Analizador de rendimiento permite comparar sus tiempos de respuesta y elegir el método más eficiente sin modificar el resultado.",
+                    "textStyle": {
+                      "fontSize": "14pt"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

@@ -1,0 +1,87 @@
+table catalogo_tecnicos
+	lineageTag: a7ab6410-f7aa-4a7c-a3db-a1544f2fdfc6
+
+	column id_activo_erp
+		dataType: string
+		lineageTag: bfe92c2d-f6b1-4325-8096-059c8f54f343
+		summarizeBy: none
+		sourceColumn: id_activo_erp
+
+		annotation SummarizationSetBy = Automatic
+
+	column id_activo_planta
+		dataType: string
+		lineageTag: 2aaa5c24-53c2-4da5-915a-93a26efb31fb
+		summarizeBy: none
+		sourceColumn: id_activo_planta
+
+		annotation SummarizationSetBy = Automatic
+
+	column nombre_activo
+		dataType: string
+		lineageTag: ef35fee5-8f6c-4edc-a5ee-ec0399cb2c1b
+		summarizeBy: none
+		sourceColumn: nombre_activo
+
+		annotation SummarizationSetBy = Automatic
+
+	column area
+		dataType: string
+		lineageTag: 7a0252e7-5b91-4616-b9bb-bb9b6ceea948
+		summarizeBy: none
+		sourceColumn: area
+
+		annotation SummarizationSetBy = Automatic
+
+	column criticidad
+		dataType: string
+		lineageTag: b04c8c5a-f7d4-41d1-be31-a4e29076b9bf
+		summarizeBy: none
+		sourceColumn: criticidad
+
+		annotation SummarizationSetBy = Automatic
+
+	column responsable
+		dataType: string
+		lineageTag: 04843e04-c4c7-454e-831f-f14cf50a04a9
+		summarizeBy: none
+		sourceColumn: responsable
+
+		annotation SummarizationSetBy = Automatic
+
+	column fecha_instalacion
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 8cb01f91-fa79-4deb-b328-75f42f319c13
+		summarizeBy: none
+		sourceColumn: fecha_instalacion
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column tecnico_enmascarado
+		dataType: string
+		lineageTag: df0e9915-ac18-4bb1-8136-6e1cebf2297d
+		summarizeBy: none
+		sourceColumn: tecnico_enmascarado
+
+		annotation SummarizationSetBy = Automatic
+
+	partition catalogo_tecnicos = m
+		mode: import
+		source =
+				let
+				  Source = Excel.Workbook(File.Contents(RutaCrudo & "catalogo_activos_S04Lab1_con_tecnico_asignado.xlsx"), null, true),
+				  #"Navigation 1" = Source{[Item = "Maestro_Activos", Kind = "Sheet"]}[Data],
+				  #"Changed column type" = Table.TransformColumnTypes(#"Navigation 1", {{"Column1", type text}, {"Column2", type text}, {"Column3", type text}, {"Column4", type text}, {"Column5", type text}, {"Column6", type text}, {"Column7", type text}, {"Column8", type text}}, "en-US"),
+				  #"Promoted headers" = Table.PromoteHeaders(#"Changed column type", [PromoteAllScalars = true]),
+				  #"Invoked custom function" = Table.TransformColumnTypes(Table.AddColumn(#"Promoted headers", "Invoked custom function", each fnEnmascarar([tecnico_asignado])), {{"Invoked custom function", type text}}),
+				  #"Renamed columns" = Table.RenameColumns(#"Invoked custom function", {{"Invoked custom function", "tecnico_enmascarado"}}),
+				  #"Removed columns" = Table.RemoveColumns(#"Renamed columns", {"tecnico_asignado"}),
+				  #"Changed column type with locale" = Table.TransformColumnTypes(#"Removed columns", {{"fecha_instalacion", type date}}, "es-BO")
+				in
+				  #"Changed column type with locale"
+
+	annotation PBI_ResultType = Table
+

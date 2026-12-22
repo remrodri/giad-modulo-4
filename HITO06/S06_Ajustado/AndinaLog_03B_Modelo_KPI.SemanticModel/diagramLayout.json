@@ -1,0 +1,113 @@
+{
+  "version": "1.1.0",
+  "diagrams": [
+    {
+      "ordinal": 0,
+      "scrollPosition": {
+        "x": 0,
+        "y": 0
+      },
+      "nodes": [
+        {
+          "location": {
+            "x": 0,
+            "y": 0.21451560812630532
+          },
+          "nodeIndex": "andinalog_flota_silver",
+          "nodeLineageTag": "1ba85a2b-42b5-4d01-ac96-a9406cc40e7e",
+          "size": {
+            "height": 224,
+            "width": 234
+          },
+          "zIndex": 2
+        },
+        {
+          "location": {
+            "x": 5.6058468207030074,
+            "y": 460.01371328655347
+          },
+          "nodeIndex": "andinalog_inventory_tracking_silver",
+          "nodeLineageTag": "b303e8b5-d46d-41d3-a4d3-93d7a8c0cd42",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 3
+        },
+        {
+          "location": {
+            "x": 435.702015031409,
+            "y": 0
+          },
+          "nodeIndex": "andinalog_iot_telemetry_silver",
+          "nodeLineageTag": "b4776758-0645-4749-8f20-c8d795b47e81",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 4
+        },
+        {
+          "location": {
+            "x": 408.01693180032169,
+            "y": 509.55826993350615
+          },
+          "nodeIndex": "andinalog_productos_silver",
+          "nodeLineageTag": "582621df-d377-433b-b4d0-15da74dfdbaa",
+          "size": {
+            "height": 248,
+            "width": 234
+          },
+          "zIndex": 5
+        },
+        {
+          "location": {
+            "x": 922.97782081328569,
+            "y": 579.64456126069115
+          },
+          "nodeIndex": "andinalog_warehouse_costs_silver",
+          "nodeLineageTag": "b4a7b79a-34c3-4fc4-b267-8b9ae5d5e004",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 6
+        },
+        {
+          "location": {
+            "x": 1074.2469511177228,
+            "y": 348.3550421922609
+          },
+          "nodeIndex": "dim_centro",
+          "nodeLineageTag": "d75630bd-a40d-4fd9-b75b-594e40d497ce",
+          "size": {
+            "height": 104,
+            "width": 234
+          },
+          "zIndex": 1
+        },
+        {
+          "location": {
+            "x": 930.71753584837029,
+            "y": 0
+          },
+          "nodeIndex": "dim_fecha",
+          "nodeLineageTag": "a54be56e-358f-4f87-8227-bfb2f05ea797",
+          "size": {
+            "height": 248,
+            "width": 234
+          },
+          "zIndex": 8
+        }
+      ],
+      "name": "All tables",
+      "zoomValue": 89.192590520569524,
+      "pinKeyFieldsToTop": false,
+      "showExtraHeaderInfo": false,
+      "hideKeyFieldsWhenCollapsed": false,
+      "tablesLocked": false
+    }
+  ],
+  "selectedDiagram": "All tables",
+  "defaultDiagram": "All tables"
+}

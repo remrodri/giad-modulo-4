@@ -1,0 +1,83 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "s10observadocard20261021",
+  "position": {
+    "x": 70,
+    "y": 300,
+    "z": 2000,
+    "height": 250,
+    "width": 800,
+    "tabOrder": 3000
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_iot_telemetry_silver"
+                    }
+                  },
+                  "Property": "Precision Regla Variacion 0.5"
+                }
+              },
+              "queryRef": "andinalog_iot_telemetry_silver.Precision Regla Variacion 0.5",
+              "nativeQueryRef": "Precisión: variación >0,5 °C",
+              "displayName": "Precisión: variación >0,5 °C"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_iot_telemetry_silver"
+                    }
+                  },
+                  "Property": "Precision Regla Desviacion Actual"
+                }
+              },
+              "queryRef": "andinalog_iot_telemetry_silver.Precision Regla Desviacion Actual",
+              "nativeQueryRef": "Precisión: desviación actual",
+              "displayName": "Precisión: desviación actual"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_iot_telemetry_silver"
+                    }
+                  },
+                  "Property": "Precision Regla Combinada"
+                }
+              },
+              "queryRef": "andinalog_iot_telemetry_silver.Precision Regla Combinada",
+              "nativeQueryRef": "Precisión: regla combinada",
+              "displayName": "Precisión: regla combinada"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "general": [
+        {
+          "properties": {
+            "altText": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Precisión de las tres reglas de alerta térmica comparadas.'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

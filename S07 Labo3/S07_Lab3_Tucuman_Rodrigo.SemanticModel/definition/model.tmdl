@@ -1,0 +1,21 @@
+model Model
+	culture: es-ES
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: es-ES
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 0
+
+annotation PBI_QueryOrder = ["RutaDatos", "dim_activo", "dim_turno", "dim_fecha", "fact_produccion_turno", "fact_eventos_parada", "metas_kpi"]
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table dim_activo
+ref table dim_turno
+ref table dim_fecha
+ref table fact_produccion_turno
+ref table fact_eventos_parada
+ref table metas_kpi
+

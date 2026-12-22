@@ -1,0 +1,79 @@
+table andinalog_flota_silver
+	lineageTag: 1ba85a2b-42b5-4d01-ac96-a9406cc40e7e
+
+	measure 'Camiones' = COUNTROWS(andinalog_flota_silver)
+		formatString: #,0
+		lineageTag: 69c818df-9780-4fda-a716-ce91e2c06c77
+
+	column camion_id
+		dataType: string
+		lineageTag: cef139a9-4816-4482-acd4-82f927e9b632
+		summarizeBy: none
+		sourceColumn: camion_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column centro_distribucion_base
+		dataType: string
+		lineageTag: 37db7003-1187-4792-957b-5c515612585d
+		summarizeBy: none
+		sourceColumn: centro_distribucion_base
+
+		annotation SummarizationSetBy = Automatic
+
+	column capacidad_kg
+		dataType: int64
+		formatString: 0
+		lineageTag: fc2f1b1f-0bf0-4a22-b614-e53f492b1c1a
+		summarizeBy: sum
+		sourceColumn: capacidad_kg
+
+		annotation SummarizationSetBy = Automatic
+
+	column tipo_camion
+		dataType: string
+		lineageTag: efd1607d-5e6b-4dde-a62c-e88b20d75867
+		summarizeBy: none
+		sourceColumn: tipo_camion
+
+		annotation SummarizationSetBy = Automatic
+
+	column antiguedad_anios
+		dataType: int64
+		formatString: 0
+		lineageTag: 3fdb30da-1667-4640-8703-806f70c90d2b
+		summarizeBy: sum
+		sourceColumn: antiguedad_anios
+
+		annotation SummarizationSetBy = Automatic
+
+	column fecha_ultimo_mantenimiento
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 8792b63f-bb10-4981-a1b0-98d65dac6089
+		summarizeBy: none
+		sourceColumn: fecha_ultimo_mantenimiento
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	partition andinalog_flota_silver = m
+		mode: import
+		source =
+				let
+				    Origen = Csv.Document(
+				        File.Contents(RutaSilver & "andinalog_flota_silver.csv"),
+				        [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]
+				    ),
+				    Encabezados = Table.PromoteHeaders(
+				        Origen,
+				        [PromoteAllScalars=true]
+				    ),
+				  #"Changed column type" = Table.TransformColumnTypes(Encabezados, {{"capacidad_kg", Int64.Type}, {"camion_id", type text}, {"centro_distribucion_base", type text}, {"tipo_camion", type text}, {"antiguedad_anios", Int64.Type}, {"fecha_ultimo_mantenimiento", type date}}),
+				  #"Changed column type with locale" = Table.TransformColumnTypes(#"Changed column type", {{"fecha_ultimo_mantenimiento", type date}}, "en-US")
+				in
+				    if Table.RowCount(#"Changed column type with locale") = List.Count(List.Distinct(Table.Column(#"Changed column type with locale", "camion_id"))) and List.AllTrue(List.Transform(Table.Column(#"Changed column type with locale", "camion_id"), each _ <> null and Text.Trim(Text.From(_)) <> "")) then #"Changed column type with locale" else error "Clave camion_id duplicada o vacia"
+
+	annotation PBI_ResultType = Table
+

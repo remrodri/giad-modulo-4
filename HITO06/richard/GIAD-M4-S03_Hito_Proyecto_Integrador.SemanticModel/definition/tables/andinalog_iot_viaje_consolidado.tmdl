@@ -1,0 +1,130 @@
+table andinalog_iot_viaje_consolidado
+	lineageTag: 10a2662a-5641-4ea5-a9e0-6539853a3ca5
+
+	column viaje_id
+		dataType: string
+		lineageTag: d9baece4-e5ac-4e9a-a32a-9ab82bb29ee4
+		summarizeBy: none
+		sourceColumn: viaje_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column camion_id
+		dataType: string
+		lineageTag: 5c9f7974-a65b-427c-ba43-491c3b7c3ea9
+		summarizeBy: none
+		sourceColumn: camion_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column producto_id
+		dataType: string
+		lineageTag: d89fe9a0-5f74-4c15-ad4c-c5d13c2248a4
+		summarizeBy: none
+		sourceColumn: producto_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column order_id
+		dataType: string
+		lineageTag: e2cb0cbd-13ef-4bb7-bed9-6325c8ad469f
+		summarizeBy: none
+		sourceColumn: order_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column total_lecturas
+		dataType: int64
+		formatString: 0
+		lineageTag: 9acf68d9-99b9-49c5-ac8e-c629cbe60f16
+		summarizeBy: sum
+		sourceColumn: total_lecturas
+
+		annotation SummarizationSetBy = Automatic
+
+	column desviacion_termica_flag
+		dataType: double
+		lineageTag: 3ea98966-da1b-4c84-80b5-572c7e5eca87
+		summarizeBy: sum
+		sourceColumn: desviacion_termica_flag
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column fecha_inicio_viaje
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 829b40e0-c95e-4259-b511-57703f86feb6
+		summarizeBy: none
+		sourceColumn: fecha_inicio_viaje
+
+		annotation SummarizationSetBy = Automatic
+
+	column fecha_fin_viaje
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 621f6f4a-ea39-464b-a461-0c85bd4daca9
+		summarizeBy: none
+		sourceColumn: fecha_fin_viaje
+
+		annotation SummarizationSetBy = Automatic
+
+	column temperatura_cabina_max
+		dataType: double
+		lineageTag: 2971cc2f-7ef4-45c2-8586-ff372039f3db
+		summarizeBy: sum
+		sourceColumn: temperatura_cabina_max
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column temperatura_cabina_min
+		dataType: double
+		lineageTag: afdbcaee-0aa5-4b8a-9cb0-48f08131e1eb
+		summarizeBy: sum
+		sourceColumn: temperatura_cabina_min
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Fecha
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 6ee03455-ffe3-4c4b-82ba-9444e1ba664a
+		summarizeBy: none
+		sourceColumn: Fecha
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column fecha_viaje
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 6f84a90f-767b-4af5-a65e-cffcd5bfc019
+		summarizeBy: none
+		sourceColumn: fecha_viaje
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	partition andinalog_iot_viaje_consolidado = m
+		mode: import
+		source =
+				let
+				    Origen = andinalog_iot_telemetry_silver,
+				    #"Filas agrupadas" = Table.Group(Origen, {"viaje_id", "camion_id", "producto_id", "order_id"}, {{"total_lecturas", each Table.RowCount(_), Int64.Type}, {"desviacion_termica_flag", each List.Max([desviacion_termica_flag]), type nullable number}, {"fecha_inicio_viaje", each List.Min([timestamp]), type nullable datetime}, {"fecha_fin_viaje", each List.Max([timestamp]), type nullable datetime}, {"temperatura_cabina_max", each List.Max([temperatura_cabina_c]), type nullable number}, {"temperatura_cabina_min", each List.Min([temperatura_cabina_c]), type nullable number}}),
+				    #"Fecha insertada" = Table.AddColumn(#"Filas agrupadas", "Fecha", each DateTime.Date([fecha_inicio_viaje]), type date),
+				    #"Fecha insertada1" = Table.AddColumn(#"Fecha insertada", "Fecha.1", each DateTime.Date([fecha_inicio_viaje]), type date),
+				    #"Columnas con nombre cambiado" = Table.RenameColumns(#"Fecha insertada1",{{"Fecha.1", "fecha_viaje"}})
+				in
+				    #"Columnas con nombre cambiado"
+
+	annotation PBI_NavigationStepName = Navegación
+
+	annotation PBI_ResultType = Table
+

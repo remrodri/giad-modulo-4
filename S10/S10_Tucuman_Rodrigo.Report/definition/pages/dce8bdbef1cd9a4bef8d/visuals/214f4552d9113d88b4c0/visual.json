@@ -1,0 +1,113 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "214f4552d9113d88b4c0",
+  "position": {
+    "x": 10,
+    "y": 719.16666666666674,
+    "z": 5000,
+    "height": 150,
+    "width": 328,
+    "tabOrder": 5000
+  },
+  "visual": {
+    "visualType": "slicer",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "% Beneficio"
+                    }
+                  },
+                  "Property": "% Beneficio"
+                }
+              },
+              "queryRef": "% Beneficio.% Beneficio",
+              "nativeQueryRef": "% Beneficio",
+              "active": true
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "data": [
+        {
+          "properties": {
+            "numericStart": {
+              "expr": {
+                "Literal": {
+                  "Value": "100D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "general": [
+        {
+          "properties": {
+            "filter": {
+              "filter": {
+                "Version": 2,
+                "From": [
+                  {
+                    "Name": "%",
+                    "Entity": "% Beneficio",
+                    "Type": 0
+                  }
+                ],
+                "Where": [
+                  {
+                    "Condition": {
+                      "Comparison": {
+                        "ComparisonKind": 0,
+                        "Left": {
+                          "Column": {
+                            "Expression": {
+                              "SourceRef": {
+                                "Source": "%"
+                              }
+                            },
+                            "Property": "% Beneficio"
+                          }
+                        },
+                        "Right": {
+                          "Literal": {
+                            "Value": "100D"
+                          }
+                        }
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        }
+      ]
+    }
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "2c0cfa23af5c1cb43faf",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "% Beneficio"
+              }
+            },
+            "Property": "% Beneficio"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}

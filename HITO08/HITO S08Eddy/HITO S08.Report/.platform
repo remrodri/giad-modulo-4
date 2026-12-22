@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "HITO S08"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "db792965-44d1-47f8-b624-974a32b4688a"
+  }
+}

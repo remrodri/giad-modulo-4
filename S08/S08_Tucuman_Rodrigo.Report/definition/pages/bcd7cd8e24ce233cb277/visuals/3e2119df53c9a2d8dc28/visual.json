@@ -1,0 +1,227 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "3e2119df53c9a2d8dc28",
+  "position": {
+    "x": 1008.5714285714287,
+    "y": 370,
+    "z": 11000,
+    "height": 510.00000000000006,
+    "width": 494.28571428571433,
+    "tabOrder": 2000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_eventos_parada"
+                    }
+                  },
+                  "Property": "evento_id"
+                }
+              },
+              "queryRef": "fact_eventos_parada.evento_id",
+              "nativeQueryRef": "evento_id"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_eventos_parada"
+                    }
+                  },
+                  "Property": "fecha"
+                }
+              },
+              "queryRef": "fact_eventos_parada.fecha",
+              "nativeQueryRef": "fecha"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_eventos_parada"
+                    }
+                  },
+                  "Property": "turno"
+                }
+              },
+              "queryRef": "fact_eventos_parada.turno",
+              "nativeQueryRef": "turno"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_eventos_parada"
+                    }
+                  },
+                  "Property": "id_activo"
+                }
+              },
+              "queryRef": "fact_eventos_parada.id_activo",
+              "nativeQueryRef": "id_activo"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_eventos_parada"
+                    }
+                  },
+                  "Property": "senal"
+                }
+              },
+              "queryRef": "fact_eventos_parada.senal",
+              "nativeQueryRef": "senal"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_eventos_parada"
+                    }
+                  },
+                  "Property": "duracion_min"
+                }
+              },
+              "queryRef": "fact_eventos_parada.duracion_min",
+              "nativeQueryRef": "duracion_min"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "fact_eventos_parada"
+                  }
+                },
+                "Property": "fecha"
+              }
+            },
+            "direction": "Descending"
+          }
+        ]
+      }
+    },
+    "visualContainerObjects": {
+      "general": [
+        {
+          "properties": {
+            "altText": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Gráfico de líneas que muestra la evolución mensual del OEE de COMP-04 durante 2026. El OEE disminuye de 78,6 % en julio a 74,8 % en septiembre. El eje vertical comienza en 70 %.'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "6efd707b5d2d3988aa2e",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "fact_eventos_parada"
+              }
+            },
+            "Property": "evento_id"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "fc1457bc3fccf8ece9c5",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "fact_eventos_parada"
+              }
+            },
+            "Property": "fecha"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "ea6964218c821ee2ff31",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "fact_eventos_parada"
+              }
+            },
+            "Property": "turno"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "5863a512b1ac965d59c7",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "fact_eventos_parada"
+              }
+            },
+            "Property": "id_activo"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "19dcfacfc09080759a0d",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "fact_eventos_parada"
+              }
+            },
+            "Property": "senal"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "c39ead0797d4c4c2eab8",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "fact_eventos_parada"
+              }
+            },
+            "Property": "duracion_min"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}

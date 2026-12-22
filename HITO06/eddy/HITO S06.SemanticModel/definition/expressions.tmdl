@@ -1,0 +1,127 @@
+expression RutaSilver = "C:\GIAD\GIAD-M3_datos_sinteticos_v10_silver\" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: 3b91c389-6d25-4fae-ba24-ee89fbf32251
+
+	annotation PBI_NavigationStepName = Navegación
+
+	annotation PBI_ResultType = Text
+
+expression EXC_IoT_SinProducto =
+		let
+		    Origen = Table.NestedJoin(andinalog_iot_telemetry_silver, {"producto_id"}, andinalog_productos_silver, {"producto_id"}, "andinalog_productos_silver", JoinKind.LeftAnti)
+		in
+		    Origen
+	lineageTag: 16ef5cb4-bbc7-4864-b13f-dae0140dd54c
+
+	annotation PBI_NavigationStepName = Navegación
+
+	annotation PBI_ResultType = Table
+
+expression EXC_Inventario_SinProducto =
+		let
+		    Origen = Table.NestedJoin(andinalog_inventory_tracking_silver, {"producto_id"}, andinalog_productos_silver, {"producto_id"}, "andinalog_productos_silver", JoinKind.LeftAnti)
+		in
+		    Origen
+	lineageTag: 6284a189-10cb-4256-b018-efce0821bdf9
+
+	annotation PBI_NavigationStepName = Navegación
+
+	annotation PBI_ResultType = Table
+
+expression Control_S05_Viajes =
+		let
+		    Detalle = S05_IoT_Consolidada,
+		    Viajes = S05_Telemetria_PorViaje,
+		
+		    FilasDetalle = Table.RowCount(Detalle),
+		    TotalViajes = Table.RowCount(Viajes),
+		
+		    LecturasAgrupadas =
+		        List.Sum(Viajes[lecturas_viaje]),
+		
+		    DesviacionesDetalle =
+		        List.Sum(Detalle[desviacion_termica_flag]),
+		
+		    DesviacionesAgrupadas =
+		        List.Sum(Viajes[lecturas_con_desviacion]),
+		
+		    ViajesConDesviacion =
+		        List.Sum(Viajes[viaje_con_desviacion_flag]),
+		
+		    Resultado = #table(
+		        {"Control", "Resultado"},
+		        {
+		            {"Filas de detalle", FilasDetalle},
+		            {"Viajes agrupados", TotalViajes},
+		            {"Lecturas después de agrupar", LecturasAgrupadas},
+		            {"Diferencia de lecturas",
+		                LecturasAgrupadas - FilasDetalle},
+		            {"Lecturas desviadas antes",
+		                DesviacionesDetalle},
+		            {"Lecturas desviadas después",
+		                DesviacionesAgrupadas},
+		            {"Diferencia de desviaciones",
+		                DesviacionesAgrupadas - DesviacionesDetalle},
+		            {"Viajes con desviación",
+		                ViajesConDesviacion},
+		            {"Porcentaje de viajes con desviación",
+		                if TotalViajes = 0 then null
+		                else 100 * ViajesConDesviacion / TotalViajes}
+		        }
+		    )
+		in
+		    Resultado
+	lineageTag: a00e39aa-1000-4298-9ece-8ad628c5c3fb
+
+	annotation PBI_NavigationStepName = Navegación
+
+	annotation PBI_ResultType = Table
+
+expression S05_IoT_Productos =
+		let
+		    Origen = Table.NestedJoin(andinalog_iot_telemetry_silver, {"producto_id"}, andinalog_productos_silver, {"producto_id"}, "andinalog_productos_silver", JoinKind.LeftOuter),
+		    #"Se expandió andinalog_productos_silver" = Table.ExpandTableColumn(Origen, "andinalog_productos_silver", {"nombre_producto", "categoria_logistica"}, {"nombre_producto", "categoria_logistica"})
+		in
+		    #"Se expandió andinalog_productos_silver"
+	lineageTag: 7f70c877-9fc2-4819-9864-7a384f0b16c3
+
+	annotation PBI_NavigationStepName = Navegación
+
+	annotation PBI_ResultType = Table
+
+expression S05_IoT_Consolidada =
+		let
+		    Origen = Table.NestedJoin(S05_IoT_Productos, {"camion_id"}, andinalog_flota_silver, {"camion_id"}, "andinalog_flota_silver", JoinKind.LeftOuter),
+		    #"Se expandió andinalog_flota_silver" = Table.ExpandTableColumn(Origen, "andinalog_flota_silver", {"tipo_camion"}, {"tipo_camion"})
+		in
+		    #"Se expandió andinalog_flota_silver"
+	lineageTag: 68f14d03-2693-496a-8e89-6efa3a1ebd8c
+
+	annotation PBI_NavigationStepName = Navegación
+
+	annotation PBI_ResultType = Table
+
+expression S05_Inventario_Consolidado =
+		let
+		    Origen = Table.NestedJoin(andinalog_inventory_tracking_silver, {"producto_id"}, andinalog_productos_silver, {"producto_id"}, "andinalog_productos_silver", JoinKind.LeftOuter),
+		    #"Se expandió andinalog_productos_silver" = Table.ExpandTableColumn(Origen, "andinalog_productos_silver", {"nombre_producto", "categoria_logistica"}, {"nombre_producto", "categoria_logistica"})
+		in
+		    #"Se expandió andinalog_productos_silver"
+	lineageTag: 5218ecf3-b470-466f-97cf-4692065b0d92
+
+	annotation PBI_NavigationStepName = Navegación
+
+	annotation PBI_ResultType = Table
+
+expression S05_Telemetria_PorViaje =
+		let
+		    Origen = S05_IoT_Consolidada,
+		    S05_AgruparPorViaje = Table.Group(Origen, {"viaje_id"}, {{"lecturas_viaje", each Table.RowCount(Table.Distinct(_)), Int64.Type}, {"lecturas_con_desviacion", each List.Sum([desviacion_termica_flag]), type nullable number}, {"viaje_con_desviacion_flag", each List.Max([desviacion_termica_flag]), type nullable number}}),
+		    #"Tipo cambiado" = Table.TransformColumnTypes(S05_AgruparPorViaje,{{"lecturas_con_desviacion", Int64.Type}, {"viaje_con_desviacion_flag", Int64.Type}})
+		in
+		    #"Tipo cambiado"
+	lineageTag: 15466825-fe93-4f11-bafa-4506eb559136
+
+	annotation PBI_NavigationStepName = Navegación
+
+	annotation PBI_ResultType = Table
+

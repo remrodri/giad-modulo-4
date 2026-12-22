@@ -1,0 +1,158 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "50bc08a436de46cdaec6",
+  "position": {
+    "x": 35,
+    "y": 740,
+    "width": 1820,
+    "height": 290,
+    "z": 1000,
+    "tabOrder": 1000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_inventory_tracking_silver"
+                    }
+                  },
+                  "Property": "lote_id"
+                }
+              },
+              "queryRef": "andinalog_inventory_tracking_silver.lote_id",
+              "nativeQueryRef": "lote_id",
+              "displayName": "lote_id"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_inventory_tracking_silver"
+                    }
+                  },
+                  "Property": "centro_distribucion"
+                }
+              },
+              "queryRef": "andinalog_inventory_tracking_silver.centro_distribucion",
+              "nativeQueryRef": "centro_distribucion",
+              "displayName": "centro_distribucion"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_inventory_tracking_silver"
+                    }
+                  },
+                  "Property": "S12 Refrigerado"
+                }
+              },
+              "queryRef": "andinalog_inventory_tracking_silver.S12 Refrigerado",
+              "nativeQueryRef": "S12 Refrigerado",
+              "displayName": "S12 Refrigerado"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_inventory_tracking_silver"
+                    }
+                  },
+                  "Property": "fecha_ingreso"
+                }
+              },
+              "queryRef": "andinalog_inventory_tracking_silver.fecha_ingreso",
+              "nativeQueryRef": "fecha_ingreso",
+              "displayName": "fecha_ingreso"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_inventory_tracking_silver"
+                    }
+                  },
+                  "Property": "fecha_salida"
+                }
+              },
+              "queryRef": "andinalog_inventory_tracking_silver.fecha_salida",
+              "nativeQueryRef": "fecha_salida",
+              "displayName": "fecha_salida"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_inventory_tracking_silver"
+                    }
+                  },
+                  "Property": "fecha_vencimiento"
+                }
+              },
+              "queryRef": "andinalog_inventory_tracking_silver.fecha_vencimiento",
+              "nativeQueryRef": "fecha_vencimiento",
+              "displayName": "fecha_vencimiento"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_inventory_tracking_silver"
+                    }
+                  },
+                  "Property": "S12 Permanencia Dias"
+                }
+              },
+              "queryRef": "andinalog_inventory_tracking_silver.S12 Permanencia Dias",
+              "nativeQueryRef": "S12 Permanencia Dias",
+              "displayName": "S12 Permanencia Dias"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_inventory_tracking_silver"
+                    }
+                  },
+                  "Property": "Salio Vencido"
+                }
+              },
+              "queryRef": "andinalog_inventory_tracking_silver.Salio Vencido",
+              "nativeQueryRef": "Salio Vencido",
+              "displayName": "Salio Vencido"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "total": [
+        {
+          "properties": {
+            "totals": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,23 @@
+table comprobacion_productos_iot
+	lineageTag: 0334c691-7f4e-4b25-8430-dc7fa6539e3a
+
+	column producto_id
+		dataType: string
+		lineageTag: 8c1f8623-2bef-4360-a09f-cdb21c552664
+		summarizeBy: none
+		sourceColumn: producto_id
+
+		annotation SummarizationSetBy = Automatic
+
+	partition comprobacion_productos_iot = m
+		mode: import
+		source =
+				let
+				  Source = andinalog_iot_telemetry_silver,
+				  #"Removed other columns" = Table.SelectColumns(Source, {"producto_id"}),
+				  #"Removed duplicates" = Table.Distinct(#"Removed other columns", {"producto_id"})
+				in
+				  #"Removed duplicates"
+
+	annotation PBI_ResultType = Table
+

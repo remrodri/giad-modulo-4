@@ -1,0 +1,257 @@
+table andinalog_inventory_tracking_silver
+	lineageTag: 65d1cc64-4363-48ce-9d6b-9618c0216710
+
+	measure 'Merma %' = ```
+			
+			DIVIDE(
+			    SUM(andinalog_inventory_tracking_silver[cantidad_merma]),
+			    SUM(andinalog_inventory_tracking_silver[cantidad_ingreso])
+			)
+			
+			```
+		formatString: 0.0\ %;-0.0\ %;0.0\ %
+		lineageTag: af1c2801-304a-4c34-b324-49e9a684b7e0
+
+	measure 'Días Promedio en Almacén' = ```
+			
+			AVERAGE(
+			    andinalog_inventory_tracking_silver[dias_en_almacen]
+			)
+			
+			```
+		formatString: 0.00
+		lineageTag: 48e5d6eb-99a8-489c-b2ed-9ba932f46d88
+
+	measure 'Total Lotes Salidos Vencidos' = ```
+			
+			SUM(
+			    andinalog_inventory_tracking_silver[Salió Vencido]
+			)
+			
+			```
+		formatString: 0.000
+		lineageTag: 3f25e7ae-d5d0-4ac2-9c26-b4bead44448e
+
+	column movimiento_id
+		dataType: string
+		lineageTag: afdc6514-4099-4455-ba78-e0f086970fa9
+		summarizeBy: none
+		sourceColumn: movimiento_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column lote_id
+		dataType: string
+		lineageTag: c4756d0c-ad59-4d10-9e87-42690b173b66
+		summarizeBy: none
+		sourceColumn: lote_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column producto_id
+		dataType: string
+		lineageTag: d8d2c3e4-4c27-4044-ba28-97da3231f5f8
+		summarizeBy: none
+		sourceColumn: producto_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column centro_distribucion
+		dataType: string
+		lineageTag: a629eead-bbcb-4a5c-aef8-ca90e5fd4135
+		summarizeBy: none
+		sourceColumn: centro_distribucion
+
+		annotation SummarizationSetBy = Automatic
+
+	column fecha_ingreso
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 59b2c067-baea-436a-bc89-c2252c8dba5e
+		summarizeBy: none
+		sourceColumn: fecha_ingreso
+
+		annotation SummarizationSetBy = Automatic
+
+	column fecha_salida
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: cf3ac77f-4ded-480c-9a79-b32ebdda5d69
+		summarizeBy: none
+		sourceColumn: fecha_salida
+
+		annotation SummarizationSetBy = Automatic
+
+	column fecha_vencimiento
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 5d64300d-8e2e-4f29-a6f1-9773411a3e89
+		summarizeBy: none
+		sourceColumn: fecha_vencimiento
+
+		annotation SummarizationSetBy = Automatic
+
+	column cantidad_ingreso
+		dataType: int64
+		formatString: 0
+		lineageTag: 2cb49692-5025-4c44-8837-d0c562bc1ba7
+		summarizeBy: sum
+		sourceColumn: cantidad_ingreso
+
+		annotation SummarizationSetBy = Automatic
+
+	column cantidad_salida
+		dataType: int64
+		formatString: 0
+		lineageTag: 27b57940-7446-47da-8adb-26c0b1fdbaa6
+		summarizeBy: sum
+		sourceColumn: cantidad_salida
+
+		annotation SummarizationSetBy = Automatic
+
+	column cantidad_merma
+		dataType: int64
+		formatString: 0
+		lineageTag: 2ae7a04b-8809-4425-8176-6b2ef9137241
+		summarizeBy: sum
+		sourceColumn: cantidad_merma
+
+		annotation SummarizationSetBy = Automatic
+
+	column dias_en_almacen
+		dataType: int64
+		formatString: 0
+		lineageTag: 29af695e-5379-46f6-b0c6-f36195ea912f
+		summarizeBy: sum
+		sourceColumn: dias_en_almacen
+
+		annotation SummarizationSetBy = Automatic
+
+	column costo_unitario_bob
+		dataType: double
+		formatString: 0
+		lineageTag: 458c8884-7f95-403d-9974-432b9dc5630d
+		summarizeBy: sum
+		sourceColumn: costo_unitario_bob
+
+		annotation SummarizationSetBy = Automatic
+
+	column fecha
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 02f13f34-8bd1-49f0-8aa8-399963e038fd
+		summarizeBy: none
+		sourceColumn: fecha
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'Vida Remanente al Salir (días)' = ```
+			
+			DATEDIFF(
+			    andinalog_inventory_tracking_silver[fecha_salida],
+			    andinalog_inventory_tracking_silver[fecha_vencimiento],
+			    DAY
+			)
+			
+			```
+		formatString: 0
+		lineageTag: dbd08f66-9aea-4202-b351-e65e9808bd5f
+		summarizeBy: sum
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Salió Vencido' = ```
+			
+			IF(
+			    [Vida Remanente al Salir (días)] < 0,
+			    1,
+			    0
+			)
+			
+			```
+		formatString: 0
+		lineageTag: 11374715-5db9-4a22-b330-3c3e759d9504
+		summarizeBy: sum
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Lotes Salidos Vencidos' = ```
+			
+			SUM(
+			    andinalog_inventory_tracking_silver[Salió Vencido]
+			)
+			
+			```
+		formatString: 0
+		lineageTag: 71d85ee5-19e3-410a-a285-b61fdf3d9a35
+		summarizeBy: sum
+
+		annotation SummarizationSetBy = Automatic
+
+	column Alerta_Salida_Vencida
+		dataType: int64
+		formatString: 0
+		lineageTag: 81a8b188-f360-4ec6-91e9-9beadee3a2e9
+		summarizeBy: sum
+		sourceColumn: Alerta_Salida_Vencida
+
+		annotation SummarizationSetBy = Automatic
+
+	column Alerta_Fecha_Inconsistente
+		dataType: int64
+		formatString: 0
+		lineageTag: 22cb0684-5e2d-45ce-abf2-5ea2027909dd
+		summarizeBy: sum
+		sourceColumn: Alerta_Fecha_Inconsistente
+
+		annotation SummarizationSetBy = Automatic
+
+	partition andinalog_inventory_tracking_silver = m
+		mode: import
+		source =
+				let
+				    Origen = Csv.Document(
+				        File.Contents(RutaSilver & "andinalog_inventory_tracking_silver.csv"),
+				        [Delimiter=",", Columns=12, Encoding=65001, QuoteStyle=QuoteStyle.None]
+				    ),
+				    #"Encabezados promovidos" =
+				        Table.PromoteHeaders(
+				            Origen,
+				            [PromoteAllScalars=true]
+				        ),
+				    #"Tipo de columna cambiado" =
+				        Table.TransformColumnTypes(
+				            #"Encabezados promovidos",
+				            {
+				                {"lote_id", type text},
+				                {"producto_id", type text},
+				                {"centro_distribucion", type text},
+				                {"fecha_ingreso", type datetime},
+				                {"fecha_salida", type datetime},
+				                {"fecha_vencimiento", type datetime},
+				                {"cantidad_ingreso", Int64.Type},
+				                {"cantidad_salida", Int64.Type},
+				                {"cantidad_merma", Int64.Type},
+				                {"costo_unitario_bob", type number},
+				                {"dias_en_almacen", Int64.Type}
+				            },
+				            "en-US"
+				        ),
+				    #"Fecha agregada" =
+				        Table.AddColumn(
+				            #"Tipo de columna cambiado",
+				            "fecha",
+				            each DateTime.Date([fecha_ingreso]),
+				            type date
+				        ),
+				  #"Marcar salidas vencidas" = Table.AddColumn(#"Fecha agregada", "Alerta_Salida_Vencida", each if [fecha_salida] > [fecha_vencimiento] then 1 else 0),
+				  #"Tipo de columna cambiado 1" = Table.TransformColumnTypes(#"Marcar salidas vencidas", {{"Alerta_Salida_Vencida", Int64.Type}}),
+				  #"Validar secuencia de fechas" = Table.AddColumn(#"Tipo de columna cambiado 1", "Alerta_Fecha_Inconsistente", each if [fecha_salida] < [fecha_ingreso] then 1 else 0),
+				  #"Tipo de columna cambiado 2" = Table.TransformColumnTypes(#"Validar secuencia de fechas", {{"Alerta_Fecha_Inconsistente", Int64.Type}})
+				in
+				    #"Tipo de columna cambiado 2"
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,40 @@
+table usuarios_rls
+	lineageTag: bbafbc0d-3d0c-4445-8534-8bd39a9c6701
+
+	column correo
+		dataType: string
+		lineageTag: 756d7a44-c944-4177-a107-f6be2ef5e3cc
+		summarizeBy: none
+		sourceColumn: correo
+
+		annotation SummarizationSetBy = Automatic
+
+	column rol
+		dataType: string
+		lineageTag: 26494d19-ba68-4533-bfb4-3be97a4a0158
+		summarizeBy: none
+		sourceColumn: rol
+
+		annotation SummarizationSetBy = Automatic
+
+	column valor_autorizado
+		dataType: string
+		lineageTag: 66a9239a-2474-4b7e-bba8-35a4ffb08b4b
+		summarizeBy: none
+		sourceColumn: valor_autorizado
+
+		annotation SummarizationSetBy = Automatic
+
+	partition usuarios_rls = m
+		mode: import
+		source =
+				let
+				    Origen = Table.FromRows(Json.Document(Binary.Decompress(Binary.FromText("lc6xCoMwEMbxVwk3i88gZOjeuoUMl+RqI/FOkhTEp1dLqUsXt4OP358zBgbKxD5ihxwiY5KhpQWnORE0cPuO+9lLkAK2MTDSk9qKOY7/0Z3KLFzQJVKBlCauWY7Ch5yJglzR5/d6qfI4lNI7O0te/AsdTu7aQ/rHwNoN", BinaryEncoding.Base64), Compression.Deflate)), let _t = ((type nullable text) meta [Serialized.Text = true]) in type table [correo = _t, rol = _t, valor_autorizado = _t]),
+				    #"Tipo cambiado" = Table.TransformColumnTypes(Origen,{{"correo", type text}, {"rol", type text}, {"valor_autorizado", type text}})
+				in
+				    #"Tipo cambiado"
+
+	changedProperty = Name
+
+	annotation PBI_ResultType = Table
+

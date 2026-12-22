@@ -1,0 +1,122 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "28900c8b113892af1bbd",
+  "position": {
+    "x": 1417.2870662460568,
+    "y": 78.738170347003162,
+    "z": 8000,
+    "height": 300,
+    "width": 300,
+    "tabOrder": 8000
+  },
+  "visual": {
+    "visualType": "clusteredBarChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_centro"
+                    }
+                  },
+                  "Property": "centro_distribucion"
+                }
+              },
+              "queryRef": "dim_centro.centro_distribucion",
+              "nativeQueryRef": "centro_distribucion",
+              "active": true
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_wms_orders_silver"
+                    }
+                  },
+                  "Property": "OTIF (%)"
+                }
+              },
+              "queryRef": "andinalog_wms_orders_silver.OTIF (%)",
+              "nativeQueryRef": "OTIF (%)"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "andinalog_wms_orders_silver"
+                  }
+                },
+                "Property": "OTIF (%)"
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": true
+      }
+    },
+    "objects": {
+      "labels": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "9cf952aafe4c2a7ceca4",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "dim_centro"
+              }
+            },
+            "Property": "centro_distribucion"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "316537ea60ea31f38d4d",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "andinalog_wms_orders_silver"
+              }
+            },
+            "Property": "OTIF (%)"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}

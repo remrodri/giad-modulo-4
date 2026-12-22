@@ -1,0 +1,165 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "1edf077800de88ef42ab",
+  "position": {
+    "x": 1415.9999999999998,
+    "y": 264,
+    "z": 16,
+    "height": 168,
+    "width": 456,
+    "tabOrder": 16
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_inventario"
+                    }
+                  },
+                  "Property": "S08 Meta Vencidos %"
+                }
+              },
+              "queryRef": "fact_inventario.S08 Meta Vencidos %",
+              "nativeQueryRef": "Meta",
+              "displayName": "Meta"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_inventario"
+                    }
+                  },
+                  "Property": "S08 Brecha Vencidos pp"
+                }
+              },
+              "queryRef": "fact_inventario.S08 Brecha Vencidos pp",
+              "nativeQueryRef": "Brecha",
+              "displayName": "Brecha"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_inventario"
+                    }
+                  },
+                  "Property": "S08 Estado Vencidos"
+                }
+              },
+              "queryRef": "fact_inventario.S08 Estado Vencidos",
+              "nativeQueryRef": "Estado",
+              "displayName": "Estado"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "values": [
+        {
+          "properties": {
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "15D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "columnHeaders": [
+        {
+          "properties": {
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "15D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Vencidos'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "adaf288fc4c885ce2786",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "fact_inventario"
+              }
+            },
+            "Property": "S08 Meta Vencidos %"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "d2c716583e2f24579aed",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "fact_inventario"
+              }
+            },
+            "Property": "S08 Brecha Vencidos pp"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "5e71cf398670ac3d7941",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "fact_inventario"
+              }
+            },
+            "Property": "S08 Estado Vencidos"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}

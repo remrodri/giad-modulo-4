@@ -1,0 +1,74 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "ee46b7af13ca450de581",
+  "position": {
+    "x": 43.911671924290225,
+    "y": 78.738170347003162,
+    "z": 1000,
+    "height": 300,
+    "width": 300,
+    "tabOrder": 1000
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_wms_orders_silver"
+                    }
+                  },
+                  "Property": "On Time (%)"
+                }
+              },
+              "queryRef": "andinalog_wms_orders_silver.On Time (%)",
+              "nativeQueryRef": "On Time (%)"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "andinalog_wms_orders_silver"
+                  }
+                },
+                "Property": "On Time (%)"
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": true
+      }
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "98857d5fd3c221518db8",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "andinalog_wms_orders_silver"
+              }
+            },
+            "Property": "On Time (%)"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}

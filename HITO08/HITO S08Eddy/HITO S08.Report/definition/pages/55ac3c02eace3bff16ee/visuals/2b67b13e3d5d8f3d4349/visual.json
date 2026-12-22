@@ -1,0 +1,36 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "2b67b13e3d5d8f3d4349",
+  "position": {
+    "x": 208,
+    "y": 48,
+    "z": 1,
+    "height": 48,
+    "width": 1680,
+    "tabOrder": 1
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Viajes evaluados por lecturas del periodo. Inventario filtrado por fecha de ingreso. Centro en telemetría = base del camión. Metas académicas propuestas.",
+                    "textStyle": {
+                      "fontSize": "18pt"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

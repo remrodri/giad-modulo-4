@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "GIAD_M4_AndinaLog_03B_Grupo6_S02"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "31c81eff-c1c2-4a92-9e59-edcf1a9663dc"
+  }
+}

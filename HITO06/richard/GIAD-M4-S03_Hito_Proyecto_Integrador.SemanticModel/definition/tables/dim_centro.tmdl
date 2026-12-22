@@ -1,0 +1,25 @@
+table dim_centro
+	lineageTag: 11fd9e18-6391-459c-a92a-9e21d23ee786
+
+	column centro_distribucion
+		dataType: string
+		lineageTag: 9feb428d-e048-4ff3-a30c-8a5f23f35e4b
+		summarizeBy: none
+		sourceColumn: centro_distribucion
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_centro = m
+		mode: import
+		source =
+				let
+				    Origen = andinalog_inventory_tracking_silver,
+				    #"Otras columnas quitadas" = Table.SelectColumns(Origen,{"centro_distribucion"}),
+				    #"Duplicados quitados" = Table.Distinct(#"Otras columnas quitadas")
+				in
+				    #"Duplicados quitados"
+
+	annotation PBI_NavigationStepName = Navegación
+
+	annotation PBI_ResultType = Table
+

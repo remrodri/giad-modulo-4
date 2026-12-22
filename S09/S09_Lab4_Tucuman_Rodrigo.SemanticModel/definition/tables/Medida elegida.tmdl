@@ -1,0 +1,49 @@
+table 'Medida elegida'
+	lineageTag: 7afc3db7-9ff6-4166-98be-f7d259701ecc
+
+	column 'Medida elegida'
+		lineageTag: 3b32180e-e004-4793-ab47-9ada3b5eb042
+		summarizeBy: none
+		sourceColumn: [Value1]
+		sortByColumn: 'Medida elegida Order'
+
+		relatedColumnDetails
+			groupByColumn: 'Medida elegida Fields'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Medida elegida Fields'
+		isHidden
+		lineageTag: 89e44431-a1c9-4968-a177-1835e0deee0a
+		summarizeBy: none
+		sourceColumn: [Value2]
+		sortByColumn: 'Medida elegida Order'
+
+		extendedProperty ParameterMetadata =
+				{
+				  "version": 3,
+				  "kind": 2
+				}
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Medida elegida Order'
+		isHidden
+		formatString: 0
+		lineageTag: 29eeeea2-f5ad-4344-8366-58380bb0f4cd
+		summarizeBy: sum
+		sourceColumn: [Value3]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Medida elegida' = calculated
+		mode: import
+		source =
+				{
+				    ("OEE", NAMEOF('fact_produccion_turno'[OEE]), 0),
+				    ("Disponibilidad", NAMEOF('fact_produccion_turno'[Disponibilidad]), 1),
+				    ("Minutos Parada", NAMEOF('fact_produccion_turno'[Minutos Parada]), 2)
+				}
+
+	annotation PBI_Id = 7589d1744c6142e5aad14803a7a8865d
+

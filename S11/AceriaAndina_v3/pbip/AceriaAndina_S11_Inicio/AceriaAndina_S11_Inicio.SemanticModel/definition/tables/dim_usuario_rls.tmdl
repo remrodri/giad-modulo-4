@@ -1,0 +1,70 @@
+table dim_usuario_rls
+	lineageTag: 6139e50b-d27a-5e1f-889d-ce881f9b019c
+
+	column supervisor_id
+		dataType: string
+		lineageTag: c6314b15-8e73-5b3d-be70-4f9d362f8b12
+		summarizeBy: none
+		sourceColumn: supervisor_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column supervisor
+		dataType: string
+		lineageTag: de9e6789-4dcf-533c-9d06-fbfa0f22b054
+		summarizeBy: none
+		sourceColumn: supervisor
+
+		annotation SummarizationSetBy = Automatic
+
+	column correo
+		dataType: string
+		lineageTag: 3fcf2d18-86c4-5d74-a087-de9ca87e8cbb
+		summarizeBy: none
+		sourceColumn: correo
+
+		annotation SummarizationSetBy = Automatic
+
+	column rol
+		dataType: string
+		lineageTag: fbea6ca7-8bd2-5810-98d1-9a7b560a2b33
+		summarizeBy: none
+		sourceColumn: rol
+
+		annotation SummarizationSetBy = Automatic
+
+	column area
+		dataType: string
+		lineageTag: 7c12eb6f-67d3-5c34-9a89-c0e1f48fecde
+		summarizeBy: none
+		sourceColumn: area
+
+		annotation SummarizationSetBy = Automatic
+
+	column id_activo
+		dataType: string
+		lineageTag: dda880ab-1cd6-5bb7-9fe2-d90db746bdb2
+		summarizeBy: none
+		sourceColumn: id_activo
+
+		annotation SummarizationSetBy = Automatic
+
+	column turno
+		dataType: string
+		lineageTag: 4fbf9f7c-7935-5b71-a705-c7e16aa3b63f
+		summarizeBy: none
+		sourceColumn: turno
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_usuario_rls = m
+		mode: import
+		source =
+				let
+				    Origen = Csv.Document(File.Contents(RutaDatos & "dim_usuario_rls.csv"), [Delimiter = ",", Columns = 7, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Encabezados = Table.PromoteHeaders(Origen, [PromoteAllScalars = true]),
+				    Tipos = Table.TransformColumnTypes(Encabezados, {{"supervisor_id", type text}, {"supervisor", type text}, {"correo", type text}, {"rol", type text}, {"area", type text}, {"id_activo", type text}, {"turno", type text}}, "en-US")
+				in
+				    Tipos
+
+	annotation PBI_ResultType = Table

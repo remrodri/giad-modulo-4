@@ -1,0 +1,147 @@
+table andinalog_iot_telemetry_silver
+	lineageTag: 731f3217-3899-46da-a4b4-ee4560678679
+
+	column timestamp
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 00903cfd-fd55-459c-8598-99a17cc5f73c
+		summarizeBy: none
+		sourceColumn: timestamp
+
+		annotation SummarizationSetBy = Automatic
+
+	column viaje_id
+		dataType: string
+		lineageTag: fa069187-a60c-45b5-8fe4-463e571bbc33
+		summarizeBy: none
+		sourceColumn: viaje_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column order_id
+		dataType: string
+		lineageTag: 007a8eca-0581-4d1b-bd5d-61dd2d5ff936
+		summarizeBy: none
+		sourceColumn: order_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column camion_id
+		dataType: string
+		lineageTag: 6d9a2812-8cf0-4dc5-afbf-ff4efc8fcef7
+		summarizeBy: none
+		sourceColumn: camion_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column producto_id
+		dataType: string
+		lineageTag: 2127768e-6098-489a-9c44-58c4e5ed6169
+		summarizeBy: none
+		sourceColumn: producto_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column temperatura_cabina_c
+		dataType: double
+		lineageTag: 6ef73311-8aa2-48fc-a2ca-c51526dafb56
+		summarizeBy: sum
+		sourceColumn: temperatura_cabina_c
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column temp_unit
+		dataType: string
+		lineageTag: 345ebf05-c798-4ebe-92e2-dc1360aded0e
+		summarizeBy: none
+		sourceColumn: temp_unit
+
+		annotation SummarizationSetBy = Automatic
+
+	column humedad_cabina_pct
+		dataType: double
+		lineageTag: 80bd8370-f409-42f8-bf05-88700860c450
+		summarizeBy: sum
+		sourceColumn: humedad_cabina_pct
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column desviacion_termica_flag
+		dataType: int64
+		formatString: 0
+		lineageTag: 9df4a5e8-a5bd-41c0-9296-6cefb6ece42c
+		summarizeBy: sum
+		sourceColumn: desviacion_termica_flag
+
+		annotation SummarizationSetBy = Automatic
+
+	column desviacion_proximos_60min_flag
+		dataType: int64
+		formatString: 0
+		lineageTag: 9c75f5fd-8156-4a67-9237-70974d7203bd
+		summarizeBy: sum
+		sourceColumn: desviacion_proximos_60min_flag
+
+		annotation SummarizationSetBy = Automatic
+
+	column temperatura_ambiente_c
+		dataType: double
+		lineageTag: d67273ba-6a0e-4058-951f-fd6647f2cb5f
+		summarizeBy: sum
+		sourceColumn: temperatura_ambiente_c
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column puerta_abierta_flag
+		dataType: int64
+		formatString: 0
+		lineageTag: c4d7b57d-3fa7-4c86-b9ec-b75597c1ddeb
+		summarizeBy: sum
+		sourceColumn: puerta_abierta_flag
+
+		annotation SummarizationSetBy = Automatic
+
+	column setpoint_c
+		dataType: int64
+		formatString: 0
+		lineageTag: 89abc2f8-e497-4536-9b3d-d6a20c9b9ceb
+		summarizeBy: sum
+		sourceColumn: setpoint_c
+
+		annotation SummarizationSetBy = Automatic
+
+	column minutos_desde_despacho
+		dataType: int64
+		formatString: 0
+		lineageTag: 82248074-b253-4d13-b8b9-6f3ad8aa9a0d
+		summarizeBy: sum
+		sourceColumn: minutos_desde_despacho
+
+		annotation SummarizationSetBy = Automatic
+
+	column particion_modelo
+		dataType: string
+		lineageTag: a4f02ce9-0a80-49cd-9f65-fb48e0fce392
+		summarizeBy: none
+		sourceColumn: particion_modelo
+
+		annotation SummarizationSetBy = Automatic
+
+	partition andinalog_iot_telemetry_silver = m
+		mode: import
+		source =
+				let
+				  Source = Csv.Document(File.Contents("C:\GIAD\GIAD-M3_datos_sinteticos_v10_silver\andinalog_iot_telemetry_silver.csv"), [Delimiter = ",", Columns = 15, QuoteStyle = QuoteStyle.None]),
+				  #"Promoted headers" = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				  #"Changed column type" = Table.TransformColumnTypes(#"Promoted headers", {{"timestamp", type datetime}, {"viaje_id", type text}, {"order_id", type text}, {"camion_id", type text}, {"producto_id", type text}, {"temperatura_cabina_c", type number}, {"temp_unit", type text}, {"humedad_cabina_pct", type number}, {"desviacion_termica_flag", Int64.Type}, {"desviacion_proximos_60min_flag", Int64.Type}, {"temperatura_ambiente_c", type number}, {"puerta_abierta_flag", Int64.Type}, {"setpoint_c", Int64.Type}, {"minutos_desde_despacho", Int64.Type}, {"particion_modelo", type text}})
+				in
+				  #"Changed column type"
+
+	annotation PBI_ResultType = Table
+

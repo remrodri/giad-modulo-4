@@ -1,0 +1,89 @@
+table dim_activo
+	lineageTag: 357c0e41-2af5-51b6-8767-1d4fc854fd20
+
+	column id_activo
+		dataType: string
+		lineageTag: 6ba26092-bc97-5b64-ba7c-191e6387fd96
+		summarizeBy: none
+		sourceColumn: id_activo
+
+		annotation SummarizationSetBy = Automatic
+
+	column codigo_planta
+		dataType: string
+		lineageTag: ff6792e0-d687-52e3-a6ef-b50038c1d92f
+		summarizeBy: none
+		sourceColumn: codigo_planta
+
+		annotation SummarizationSetBy = Automatic
+
+	column nombre_activo
+		dataType: string
+		lineageTag: c2ec1027-7834-5dd4-b859-ba3f215d0821
+		summarizeBy: none
+		sourceColumn: nombre_activo
+
+		annotation SummarizationSetBy = Automatic
+
+	column area
+		dataType: string
+		lineageTag: 6200ed71-1b3b-5b40-b5aa-e6d254b76ddb
+		summarizeBy: none
+		sourceColumn: area
+
+		annotation SummarizationSetBy = Automatic
+
+	column criticidad
+		dataType: string
+		lineageTag: 022849e7-80fb-5023-bbdb-b1ca6c652da5
+		summarizeBy: none
+		sourceColumn: criticidad
+
+		annotation SummarizationSetBy = Automatic
+
+	column fecha_instalacion
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: 57ecbaeb-43f7-5e31-ab93-e0067409dcc8
+		summarizeBy: none
+		sourceColumn: fecha_instalacion
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column etapa
+		dataType: string
+		lineageTag: da2210a6-1326-5f2d-9770-ae87d6975bc5
+		summarizeBy: none
+		sourceColumn: etapa
+
+		annotation SummarizationSetBy = Automatic
+
+	column peso_unidad_t
+		dataType: double
+		lineageTag: 42f02271-1ec8-54c1-80eb-70600431a5ad
+		summarizeBy: none
+		sourceColumn: peso_unidad_t
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Es Critico' = IF ( dim_activo[criticidad] = "Alta", "Sí", "No" )
+		dataType: string
+		lineageTag: 38e13c9d-c79f-4d65-8b2d-76356eaa8ac9
+		summarizeBy: none
+
+		annotation SummarizationSetBy = User
+
+	partition dim_activo = m
+		mode: import
+		source =
+				let
+				    Origen = Csv.Document(File.Contents(RutaDatos & "dim_activo.csv"), [Delimiter = ",", Columns = 8, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Encabezados = Table.PromoteHeaders(Origen, [PromoteAllScalars = true]),
+				    Tipos = Table.TransformColumnTypes(Encabezados, {{"id_activo", type text}, {"codigo_planta", type text}, {"nombre_activo", type text}, {"area", type text}, {"criticidad", type text}, {"fecha_instalacion", type date}, {"etapa", type text}, {"peso_unidad_t", type number}}, "en-US")
+				in
+				    Tipos
+
+	annotation PBI_ResultType = Table
+

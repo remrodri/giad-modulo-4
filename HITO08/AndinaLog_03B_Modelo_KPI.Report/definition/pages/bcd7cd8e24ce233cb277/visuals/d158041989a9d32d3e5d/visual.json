@@ -1,0 +1,129 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "d158041989a9d32d3e5d",
+  "position": {
+    "x": 31.25,
+    "y": 370,
+    "z": 9000,
+    "height": 311.25,
+    "width": 493.75,
+    "tabOrder": 3500
+  },
+  "visual": {
+    "visualType": "clusteredBarChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_iot_viaje_consolidado"
+                    }
+                  },
+                  "Property": "tipo_camion"
+                }
+              },
+              "queryRef": "andinalog_iot_viaje_consolidado.tipo_camion",
+              "nativeQueryRef": "tipo_camion",
+              "active": true
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_iot_viaje_consolidado"
+                    }
+                  },
+                  "Property": "% viajes con desviacion"
+                }
+              },
+              "queryRef": "andinalog_iot_viaje_consolidado.% viajes con desviacion",
+              "nativeQueryRef": "% viajes con desviacion"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "andinalog_iot_viaje_consolidado"
+                  }
+                },
+                "Property": "% viajes con desviacion"
+              }
+            },
+            "direction": "Ascending"
+          }
+        ]
+      }
+    },
+    "objects": {
+      "labels": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "general": [
+        {
+          "properties": {
+            "altText": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Gráfico de barras horizontales que compara el % viajes con desviacion de los tipo_camions de producción. En Laminación 2026, el tipo_camion C presenta el menor % viajes con desviacion, con 76,5 %.'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'% de viajes con desviación térmica por tipo de camión · periodo completo'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Unidad de análisis: viaje'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

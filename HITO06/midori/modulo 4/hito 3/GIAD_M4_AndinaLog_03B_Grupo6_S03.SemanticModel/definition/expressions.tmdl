@@ -1,0 +1,10 @@
+/// Ruta de archivos Silver de AndinaLog
+expression RutaSilver =
+		let
+		    Origen = "C:\GIAD\GIAD-M3_datos_sinteticos_v10_silver\" meta [IsParameterQuery = true, IsParameterQueryRequired = true, Type = type text]
+		in
+		    Origen
+	lineageTag: 97fb77fa-72a1-47df-9572-531a2d297791
+
+	annotation PBI_ResultType = Text
+

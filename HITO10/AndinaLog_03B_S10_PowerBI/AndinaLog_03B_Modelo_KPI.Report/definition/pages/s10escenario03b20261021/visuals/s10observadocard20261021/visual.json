@@ -1,0 +1,68 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "s10observadocard20261021",
+  "position": {
+    "x": 70,
+    "y": 300,
+    "z": 2000,
+    "height": 250,
+    "width": 800,
+    "tabOrder": 1000
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_iot_telemetry_silver"
+                    }
+                  },
+                  "Property": "Prob Desviacion Observada 0.5"
+                }
+              },
+              "queryRef": "andinalog_iot_telemetry_silver.Prob Desviacion Observada 0.5",
+              "nativeQueryRef": "Probabilidad observada",
+              "displayName": "Probabilidad observada"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_iot_telemetry_silver"
+                    }
+                  },
+                  "Property": "Cobertura Observada 0.5"
+                }
+              },
+              "queryRef": "andinalog_iot_telemetry_silver.Cobertura Observada 0.5",
+              "nativeQueryRef": "Cobertura observada",
+              "displayName": "Cobertura observada"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "general": [
+        {
+          "properties": {
+            "altText": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Resultados observados con el umbral base de 0,5 grados Celsius.'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

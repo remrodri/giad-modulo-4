@@ -1,0 +1,2 @@
+caso_id,descripcion,id_activo,inversion_usd,escenario_base_pct,escenario_mejorado_pct,scrap_evitado_usd,paradas_evitadas_usd,beneficio_anual_usd,roi_simple_pct,payback_meses
+INV-01,Molde de colada para COL-01 (COMP-03): reduce scrap del 4 % al 2 %,COMP-03,12500,4,2,10800,13200,24000,92.0,6.2

@@ -1,0 +1,184 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "11c7c01c814248bc942b",
+  "position": {
+    "x": 593.56466876971615,
+    "y": 348.26498422712933,
+    "z": 1000,
+    "height": 281.64037854889591,
+    "width": 794.95268138801259,
+    "tabOrder": 1000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Reglas de alerta termica"
+                    }
+                  },
+                  "Property": "regla"
+                }
+              },
+              "queryRef": "Reglas de alerta termica.regla",
+              "nativeQueryRef": "Regla evaluada",
+              "displayName": "Regla evaluada"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_iot_telemetry_silver"
+                    }
+                  },
+                  "Property": "Alertas regla seleccionada"
+                }
+              },
+              "queryRef": "andinalog_iot_telemetry_silver.Alertas regla seleccionada",
+              "nativeQueryRef": "Alertas generadas",
+              "displayName": "Alertas generadas"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_iot_telemetry_silver"
+                    }
+                  },
+                  "Property": "Aciertos regla seleccionada"
+                }
+              },
+              "queryRef": "andinalog_iot_telemetry_silver.Aciertos regla seleccionada",
+              "nativeQueryRef": "Aciertos",
+              "displayName": "Aciertos"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_iot_telemetry_silver"
+                    }
+                  },
+                  "Property": "Precision regla seleccionada"
+                }
+              },
+              "queryRef": "andinalog_iot_telemetry_silver.Precision regla seleccionada",
+              "nativeQueryRef": "Precisión",
+              "displayName": "Precisión"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_iot_telemetry_silver"
+                    }
+                  },
+                  "Property": "Cobertura regla seleccionada"
+                }
+              },
+              "queryRef": "andinalog_iot_telemetry_silver.Cobertura regla seleccionada",
+              "nativeQueryRef": "Cobertura",
+              "displayName": "Cobertura"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_iot_telemetry_silver"
+                    }
+                  },
+                  "Property": "Falsas alertas regla seleccionada"
+                }
+              },
+              "queryRef": "andinalog_iot_telemetry_silver.Falsas alertas regla seleccionada",
+              "nativeQueryRef": "Falsas alertas",
+              "displayName": "Falsas alertas"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "total": [
+        {
+          "properties": {
+            "totals": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "dropShadow": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "shadowBlur": {
+              "expr": {
+                "Literal": {
+                  "Value": "10D"
+                }
+              }
+            },
+            "angle": {
+              "expr": {
+                "Literal": {
+                  "Value": "45D"
+                }
+              }
+            },
+            "shadowDistance": {
+              "expr": {
+                "Literal": {
+                  "Value": "10D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Comparación del desempeño de las reglas'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

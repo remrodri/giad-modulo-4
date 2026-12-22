@@ -1,0 +1,36 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "365ef1c5429946159cb2",
+  "position": {
+    "x": 35,
+    "y": 20,
+    "width": 1840,
+    "height": 70,
+    "z": 1000,
+    "tabOrder": 1000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Rotacion de refrigerados: alerta a 30 dias, FEFO y bloqueo de despacho vencido",
+                    "textStyle": {
+                      "fontSize": "16pt",
+                      "color": "#16324F"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

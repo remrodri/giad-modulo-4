@@ -1,0 +1,126 @@
+{
+  "version": "1.1.0",
+  "diagrams": [
+    {
+      "ordinal": 0,
+      "scrollPosition": {
+        "x": 735,
+        "y": 0
+      },
+      "nodes": [
+        {
+          "location": {
+            "x": 7,
+            "y": 0
+          },
+          "nodeIndex": "catalogo_activos",
+          "nodeLineageTag": "0f25fd5c-18a7-59a6-897c-4fde3ded986b",
+          "size": {
+            "height": 248,
+            "width": 234
+          },
+          "zIndex": 1
+        },
+        {
+          "location": {
+            "x": 385,
+            "y": 425
+          },
+          "nodeIndex": "fact_ordenes_silver",
+          "nodeLineageTag": "3799b17f-b264-5f75-b461-348673c2a499",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 2
+        },
+        {
+          "location": {
+            "x": 1056,
+            "y": 133
+          },
+          "nodeIndex": "produccion",
+          "nodeLineageTag": "ad63a3be-5198-59d3-b38e-e0d6dd3b6de8",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 3
+        },
+        {
+          "location": {
+            "x": 740,
+            "y": 95
+          },
+          "nodeIndex": "telemetria",
+          "nodeLineageTag": "0724c1c2-eca5-5407-897b-5f2cef5e4e7e",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 4
+        },
+        {
+          "location": {
+            "x": 392,
+            "y": 95
+          },
+          "nodeIndex": "catalogo_tecnicos",
+          "nodeLineageTag": "e8b06e2a-fb95-4da6-80a0-960e314b37f6",
+          "size": {
+            "height": 272,
+            "width": 234
+          },
+          "zIndex": 5
+        },
+        {
+          "location": {
+            "x": 1420,
+            "y": 0
+          },
+          "nodeIndex": "ordenes_activo",
+          "nodeLineageTag": "a4168dce-a628-4474-8c08-9edb9a6644d5",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 6
+        },
+        {
+          "location": {
+            "x": 1704,
+            "y": 50
+          },
+          "nodeIndex": "telemetria_hora",
+          "nodeLineageTag": "f37daa05-de5a-451f-ba3b-f5bf87d30425",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 8
+        },
+        {
+          "location": {
+            "x": 1981,
+            "y": 286.5
+          },
+          "nodeIndex": "produccion_dia_activo",
+          "nodeLineageTag": "21c37530-d0db-491d-85e3-21e7f17ddccf",
+          "size": {
+            "height": 152,
+            "width": 234
+          },
+          "zIndex": 7
+        }
+      ],
+      "name": "All tables",
+      "zoomValue": 100,
+      "pinKeyFieldsToTop": false,
+      "showExtraHeaderInfo": false,
+      "hideKeyFieldsWhenCollapsed": false,
+      "tablesLocked": false
+    }
+  ],
+  "selectedDiagram": "All tables",
+  "defaultDiagram": "All tables"
+}

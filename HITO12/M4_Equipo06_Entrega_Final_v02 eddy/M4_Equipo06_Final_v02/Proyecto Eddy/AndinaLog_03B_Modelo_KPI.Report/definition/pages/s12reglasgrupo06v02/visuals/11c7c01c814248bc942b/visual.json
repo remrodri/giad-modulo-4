@@ -1,0 +1,128 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "11c7c01c814248bc942b",
+  "position": {
+    "x": 35,
+    "y": 270,
+    "width": 1820,
+    "height": 400,
+    "z": 1000,
+    "tabOrder": 1000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "S12 Reglas Frio"
+                    }
+                  },
+                  "Property": "regla"
+                }
+              },
+              "queryRef": "S12 Reglas Frio.regla",
+              "nativeQueryRef": "regla",
+              "displayName": "regla"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_iot_telemetry_silver"
+                    }
+                  },
+                  "Property": "S12 Alertas Regla"
+                }
+              },
+              "queryRef": "andinalog_iot_telemetry_silver.S12 Alertas Regla",
+              "nativeQueryRef": "S12 Alertas Regla",
+              "displayName": "S12 Alertas Regla"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_iot_telemetry_silver"
+                    }
+                  },
+                  "Property": "S12 Aciertos Regla"
+                }
+              },
+              "queryRef": "andinalog_iot_telemetry_silver.S12 Aciertos Regla",
+              "nativeQueryRef": "S12 Aciertos Regla",
+              "displayName": "S12 Aciertos Regla"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_iot_telemetry_silver"
+                    }
+                  },
+                  "Property": "S12 Precision Regla"
+                }
+              },
+              "queryRef": "andinalog_iot_telemetry_silver.S12 Precision Regla",
+              "nativeQueryRef": "S12 Precision Regla",
+              "displayName": "S12 Precision Regla"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_iot_telemetry_silver"
+                    }
+                  },
+                  "Property": "S12 Cobertura Regla"
+                }
+              },
+              "queryRef": "andinalog_iot_telemetry_silver.S12 Cobertura Regla",
+              "nativeQueryRef": "S12 Cobertura Regla",
+              "displayName": "S12 Cobertura Regla"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_iot_telemetry_silver"
+                    }
+                  },
+                  "Property": "S12 Falsas Alertas"
+                }
+              },
+              "queryRef": "andinalog_iot_telemetry_silver.S12 Falsas Alertas",
+              "nativeQueryRef": "S12 Falsas Alertas",
+              "displayName": "S12 Falsas Alertas"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "total": [
+        {
+          "properties": {
+            "totals": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

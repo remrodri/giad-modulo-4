@@ -1,0 +1,84 @@
+table andinalog_warehouse_costs_silver
+	lineageTag: 56787e10-c3e3-44ab-ae5f-ff30ad91c41e
+
+	column centro_distribucion
+		dataType: string
+		lineageTag: 921ddfc6-0106-4bb5-b38a-3cb46979048a
+		summarizeBy: none
+		sourceColumn: centro_distribucion
+
+		annotation SummarizationSetBy = Automatic
+
+	column rotacion_stock_dias
+		dataType: int64
+		formatString: 0
+		lineageTag: 8fbb013b-c113-4347-9e7f-f3c556a2727b
+		summarizeBy: sum
+		sourceColumn: rotacion_stock_dias
+
+		annotation SummarizationSetBy = Automatic
+
+	column perdida_mermas_bob
+		dataType: int64
+		formatString: 0
+		lineageTag: aa2307ef-fb9b-4fbb-8ddf-4eca63512a39
+		summarizeBy: sum
+		sourceColumn: perdida_mermas_bob
+
+		annotation SummarizationSetBy = Automatic
+
+	column periodo_mes
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 58e86c42-3586-4acb-becb-143445c27f6a
+		summarizeBy: none
+		sourceColumn: periodo_mes
+
+		variation Variation
+			isDefault
+			relationship: b69643c8-5c8c-4c12-8a4f-409232b42aab
+			defaultHierarchy: LocalDateTable_a160649e-d7fe-40b2-9037-5ff57bd22af8.'Jerarquía de fechas'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column costo_almacenamiento_mensual_bob
+		dataType: int64
+		formatString: 0
+		lineageTag: 6c39561e-1c3a-44f9-94dd-9640aac9d159
+		summarizeBy: sum
+		sourceColumn: costo_almacenamiento_mensual_bob
+
+		annotation SummarizationSetBy = Automatic
+
+	partition andinalog_warehouse_costs_silver = m
+		mode: import
+		source =
+				let
+				    Origen = Csv.Document(
+				        File.Contents(RutaSilver & "andinalog_warehouse_costs_silver.csv"),
+				        [Delimiter=",", Columns=5, QuoteStyle=QuoteStyle.None]
+				    ),
+				    #"Encabezados promovidos" =
+				        Table.PromoteHeaders(
+				            Origen,
+				            [PromoteAllScalars=true]
+				        ),
+				    #"Tipo de columna cambiado" =
+				        Table.TransformColumnTypes(
+				            #"Encabezados promovidos",
+				            {
+				                {"centro_distribucion", type text},
+				                {"rotacion_stock_dias", Int64.Type},
+				                {"perdida_mermas_bob", Int64.Type},
+				                {"periodo_mes", type date},
+				                {"costo_almacenamiento_mensual_bob", Int64.Type}
+				            },
+				            "es"
+				        )
+				in
+				    #"Tipo de columna cambiado"
+
+	annotation PBI_ResultType = Table
+

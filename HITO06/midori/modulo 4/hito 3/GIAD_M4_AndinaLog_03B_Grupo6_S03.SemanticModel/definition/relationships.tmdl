@@ -1,0 +1,67 @@
+relationship c41e937e-b9cc-4834-9a18-47ddc415c819
+	joinOnDateBehavior: datePartOnly
+	fromColumn: andinalog_iot_telemetry_silver.timestamp
+	toColumn: LocalDateTable_580e827c-ae17-4b84-9c54-9f7539ac19b7.Date
+
+relationship AutoDetected_5a795d6a-efaf-4faa-9585-ab295c7d7150
+	fromColumn: andinalog_iot_telemetry_silver.producto_id
+	toColumn: andinalog_productos_silver.producto_id
+
+relationship 68d80e25-4241-4d8b-a9c3-42c4e4677729
+	joinOnDateBehavior: datePartOnly
+	fromColumn: andinalog_flota_silver.fecha_ultimo_mantenimiento
+	toColumn: LocalDateTable_881446cb-0a19-41e6-9ab1-c8a079f8cead.Date
+
+relationship 09c40d6c-5e7d-48f3-8a26-583500f9e55e
+	joinOnDateBehavior: datePartOnly
+	fromColumn: andinalog_inventory_tracking_silver.fecha_ingreso
+	toColumn: LocalDateTable_cd46d707-919c-47a0-8e18-2be84983d109.Date
+
+relationship 74a50e30-fbcc-4b34-b8b5-db76cc742aa8
+	joinOnDateBehavior: datePartOnly
+	fromColumn: andinalog_inventory_tracking_silver.fecha_salida
+	toColumn: LocalDateTable_968cfc51-313e-4135-b99d-7fd6e1cffac6.Date
+
+relationship 92e1bc9b-8efe-4a03-855a-635b4402a23b
+	joinOnDateBehavior: datePartOnly
+	fromColumn: andinalog_inventory_tracking_silver.fecha_vencimiento
+	toColumn: LocalDateTable_01c95fcf-82b9-412e-920d-3e1c2528d04e.Date
+
+relationship AutoDetected_22d5aa9c-2f87-42ac-950d-197caee823ea
+	fromColumn: andinalog_inventory_tracking_silver.producto_id
+	toColumn: andinalog_productos_silver.producto_id
+
+relationship b69643c8-5c8c-4c12-8a4f-409232b42aab
+	joinOnDateBehavior: datePartOnly
+	fromColumn: andinalog_warehouse_costs_silver.periodo_mes
+	toColumn: LocalDateTable_a160649e-d7fe-40b2-9037-5ff57bd22af8.Date
+
+relationship 3b8319ae-b1f7-1de6-283e-448ebbb6bdca
+	fromColumn: andinalog_iot_telemetry_silver.desviacion_termica_flag
+	toColumn: andinalog_flota_silver.camion_id
+
+relationship AutoDetected_ee64e961-1a6e-4586-b509-b1d344fdee1a
+	fromColumn: andinalog_inventory_tracking_silver.centro_distribucion
+	toColumn: dim_centro.centro_distribucion
+
+relationship AutoDetected_c2dcc322-1005-4c08-b04b-909c2b2c81c5
+	fromColumn: andinalog_warehouse_costs_silver.centro_distribucion
+	toColumn: dim_centro.centro_distribucion
+
+relationship 32086ac3-a5e3-dc7b-5427-118070b4a5f4
+	fromColumn: andinalog_flota_silver.centro_distribucion_base
+	toColumn: dim_centro.centro_distribucion
+
+relationship 72770299-3c23-481e-ac35-83dc421f38f8
+	joinOnDateBehavior: datePartOnly
+	fromColumn: dim_fecha.Date
+	toColumn: LocalDateTable_9b3ce2cb-1142-4168-8037-1ae81d56586c.Date
+
+relationship f1fa71ef-7d5d-cb36-8a71-64a81f7202bc
+	fromColumn: andinalog_iot_telemetry_silver.fecha
+	toColumn: dim_fecha.Date
+
+relationship b2e5982d-affc-57cb-c11f-820d1aded601
+	fromColumn: andinalog_inventory_tracking_silver.fecha
+	toColumn: dim_fecha.Date
+

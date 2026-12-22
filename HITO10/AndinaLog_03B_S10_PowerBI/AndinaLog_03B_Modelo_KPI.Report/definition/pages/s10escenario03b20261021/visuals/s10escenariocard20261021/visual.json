@@ -1,0 +1,83 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "s10escenariocard20261021",
+  "position": {
+    "x": 980,
+    "y": 300,
+    "z": 3000,
+    "height": 250,
+    "width": 800,
+    "tabOrder": 2000
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_iot_telemetry_silver"
+                    }
+                  },
+                  "Property": "Prob Desviacion Escenario"
+                }
+              },
+              "queryRef": "andinalog_iot_telemetry_silver.Prob Desviacion Escenario",
+              "nativeQueryRef": "Probabilidad escenario",
+              "displayName": "Probabilidad escenario"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_iot_telemetry_silver"
+                    }
+                  },
+                  "Property": "Cobertura Escenario"
+                }
+              },
+              "queryRef": "andinalog_iot_telemetry_silver.Cobertura Escenario",
+              "nativeQueryRef": "Cobertura escenario",
+              "displayName": "Cobertura escenario"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Umbral Variacion"
+                    }
+                  },
+                  "Property": "Umbral Variacion °C"
+                }
+              },
+              "queryRef": "Umbral Variacion.Umbral Variacion °C",
+              "nativeQueryRef": "Umbral seleccionado",
+              "displayName": "Umbral seleccionado"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "general": [
+        {
+          "properties": {
+            "altText": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Resultados simulados de probabilidad y cobertura para el umbral seleccionado.'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

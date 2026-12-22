@@ -1,0 +1,114 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "s09lookupline20261021",
+  "position": {
+    "x": 45,
+    "y": 190,
+    "z": 2000,
+    "height": 720,
+    "width": 870,
+    "tabOrder": 1000
+  },
+  "visual": {
+    "visualType": "lineChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_iot_telemetry_silver"
+                    }
+                  },
+                  "Property": "minutos_desde_despacho"
+                }
+              },
+              "queryRef": "andinalog_iot_telemetry_silver.minutos_desde_despacho",
+              "nativeQueryRef": "Minutos desde despacho",
+              "active": true
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_iot_telemetry_silver"
+                    }
+                  },
+                  "Property": "Temp anterior LOOKUPVALUE S09"
+                }
+              },
+              "queryRef": "andinalog_iot_telemetry_silver.Temp anterior LOOKUPVALUE S09",
+              "nativeQueryRef": "Temperatura anterior LOOKUPVALUE"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "andinalog_iot_telemetry_silver"
+                  }
+                },
+                "Property": "minutos_desde_despacho"
+              }
+            },
+            "direction": "Ascending"
+          }
+        ]
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Temperatura anterior por LOOKUPVALUE · viaje seleccionado'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "general": [
+        {
+          "properties": {
+            "altText": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Serie de temperatura anterior calculada con LOOKUPVALUE para el viaje seleccionado.'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Visual a medir con el Analizador de rendimiento'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

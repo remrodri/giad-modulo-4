@@ -1,0 +1,42 @@
+table comprobacion_costos_centro_mes
+	lineageTag: 1f8655d6-2096-4dcf-9478-02943ca2756c
+
+	column centro_distribucion
+		dataType: string
+		lineageTag: 3c0c0733-7368-472d-bc07-e83c4776ada4
+		summarizeBy: none
+		sourceColumn: centro_distribucion
+
+		annotation SummarizationSetBy = Automatic
+
+	column periodo_mes
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: ff02c120-2432-4f6b-b881-44b4c569f67b
+		summarizeBy: none
+		sourceColumn: periodo_mes
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column cantidad_registros
+		dataType: int64
+		formatString: 0
+		lineageTag: 1d9ed4eb-63b4-4a15-b4fb-f38c65698957
+		summarizeBy: sum
+		sourceColumn: cantidad_registros
+
+		annotation SummarizationSetBy = Automatic
+
+	partition comprobacion_costos_centro_mes = m
+		mode: import
+		source =
+				let
+				  Source = andinalog_warehouse_costs_silver,
+				  #"Grouped rows" = Table.Group(Source, {"centro_distribucion", "periodo_mes"}, {{"cantidad_registros", each Table.RowCount(_), Int64.Type}})
+				in
+				  #"Grouped rows"
+
+	annotation PBI_ResultType = Table
+

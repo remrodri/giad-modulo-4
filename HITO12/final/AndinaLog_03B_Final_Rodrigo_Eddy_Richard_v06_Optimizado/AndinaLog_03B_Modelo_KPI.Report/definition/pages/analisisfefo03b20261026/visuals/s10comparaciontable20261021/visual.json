@@ -1,0 +1,212 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "fefoEvidenceTable20261026",
+  "position": {
+    "x": 470.06423982869376,
+    "y": 708.52248394004278,
+    "z": 3000,
+    "height": 160.3426124197002,
+    "width": 1011.391862955032,
+    "tabOrder": 5000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_inventory_tracking_silver"
+                    }
+                  },
+                  "Property": "Lotes Refrigerados con Salida"
+                }
+              },
+              "queryRef": "andinalog_inventory_tracking_silver.Lotes Refrigerados con Salida",
+              "nativeQueryRef": "Refrigerados con salida",
+              "displayName": "Refrigerados con salida"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_inventory_tracking_silver"
+                    }
+                  },
+                  "Property": "Lotes Refrigerados Vencidos"
+                }
+              },
+              "queryRef": "andinalog_inventory_tracking_silver.Lotes Refrigerados Vencidos",
+              "nativeQueryRef": "Refrigerados vencidos",
+              "displayName": "Refrigerados vencidos"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_inventory_tracking_silver"
+                    }
+                  },
+                  "Property": "Lotes Salvables Escenario"
+                }
+              },
+              "queryRef": "andinalog_inventory_tracking_silver.Lotes Salvables Escenario",
+              "nativeQueryRef": "otes potencialmente salvables",
+              "displayName": "otes potencialmente salvables"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_inventory_tracking_silver"
+                    }
+                  },
+                  "Property": "Casos Incumplimiento FEFO"
+                }
+              },
+              "queryRef": "andinalog_inventory_tracking_silver.Casos Incumplimiento FEFO",
+              "nativeQueryRef": "Incumplimientos FEFO",
+              "displayName": "Incumplimientos FEFO"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_inventory_tracking_silver"
+                    }
+                  },
+                  "Property": "Costo Despachado Vencido BOB"
+                }
+              },
+              "queryRef": "andinalog_inventory_tracking_silver.Costo Despachado Vencido BOB",
+              "nativeQueryRef": "Valor despachado vencido (Bs)",
+              "displayName": "Valor despachado vencido (Bs)"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Dias Maximo Refrigerados"
+                    }
+                  },
+                  "Property": "Valor Dias Maximo Refrigerados"
+                }
+              },
+              "queryRef": "Dias Maximo Refrigerados.Valor Dias Maximo Refrigerados",
+              "nativeQueryRef": "Días máximos",
+              "displayName": "Días máximos"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "andinalog_inventory_tracking_silver"
+                  }
+                },
+                "Property": "Lotes Refrigerados con Salida"
+              }
+            },
+            "direction": "Descending"
+          }
+        ]
+      }
+    },
+    "visualContainerObjects": {
+      "general": [
+        {
+          "properties": {
+            "altText": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Evidencia cuantitativa del problema de vencimiento y del escenario FEFO.'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Resumen de indicadores y escenario seleccionado'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "dropShadow": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "shadowBlur": {
+              "expr": {
+                "Literal": {
+                  "Value": "10D"
+                }
+              }
+            },
+            "shadowDistance": {
+              "expr": {
+                "Literal": {
+                  "Value": "10D"
+                }
+              }
+            },
+            "angle": {
+              "expr": {
+                "Literal": {
+                  "Value": "45D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "16D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

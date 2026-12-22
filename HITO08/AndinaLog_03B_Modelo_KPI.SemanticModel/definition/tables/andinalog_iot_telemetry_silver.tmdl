@@ -1,0 +1,185 @@
+table andinalog_iot_telemetry_silver
+	lineageTag: b4776758-0645-4749-8f20-c8d795b47e81
+
+	column timestamp
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: e0222783-e266-43e8-90bf-f75f8f66da49
+		summarizeBy: none
+		sourceColumn: timestamp
+
+		annotation SummarizationSetBy = Automatic
+
+	column viaje_id
+		dataType: string
+		lineageTag: a9c83ad1-7afb-41ea-91aa-939c34866051
+		summarizeBy: none
+		sourceColumn: viaje_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column order_id
+		dataType: string
+		lineageTag: a9b56528-3f95-45ee-8126-1afbbf4fbcac
+		summarizeBy: none
+		sourceColumn: order_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column camion_id
+		dataType: string
+		lineageTag: f84b5b85-5cf6-46f5-8a17-a12111a3692e
+		summarizeBy: none
+		sourceColumn: camion_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column producto_id
+		dataType: string
+		lineageTag: f8739a59-5bb2-4e23-b976-cb3a9f941259
+		summarizeBy: none
+		sourceColumn: producto_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column temperatura_cabina_c
+		dataType: double
+		lineageTag: 2953a1ce-82af-4f6c-82be-f7529dc0f1d0
+		summarizeBy: sum
+		sourceColumn: temperatura_cabina_c
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column temp_unit
+		dataType: string
+		lineageTag: 502d506f-2969-4857-a2d6-3bbb8ec31203
+		summarizeBy: none
+		sourceColumn: temp_unit
+
+		annotation SummarizationSetBy = Automatic
+
+	column humedad_cabina_pct
+		dataType: double
+		lineageTag: 3f01f9b8-bff5-4365-b97c-e391e41b94e1
+		summarizeBy: sum
+		sourceColumn: humedad_cabina_pct
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column desviacion_termica_flag
+		dataType: int64
+		formatString: 0
+		lineageTag: 3c729e03-6fc6-4854-8620-477d7f024ce7
+		summarizeBy: sum
+		sourceColumn: desviacion_termica_flag
+
+		annotation SummarizationSetBy = Automatic
+
+	column desviacion_proximos_60min_flag
+		dataType: int64
+		formatString: 0
+		lineageTag: 747f1b2a-6fa9-4404-bf1c-604298f59777
+		summarizeBy: sum
+		sourceColumn: desviacion_proximos_60min_flag
+
+		annotation SummarizationSetBy = Automatic
+
+	column temperatura_ambiente_c
+		dataType: double
+		lineageTag: 01932713-bfb3-463b-a755-8e21fc1f02c2
+		summarizeBy: sum
+		sourceColumn: temperatura_ambiente_c
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column puerta_abierta_flag
+		dataType: int64
+		formatString: 0
+		lineageTag: 394d9a22-cb6b-4b16-983c-c162aa96df37
+		summarizeBy: sum
+		sourceColumn: puerta_abierta_flag
+
+		annotation SummarizationSetBy = Automatic
+
+	column setpoint_c
+		dataType: int64
+		formatString: 0
+		lineageTag: 2e57926e-0a25-4479-b491-1bda83b84c4e
+		summarizeBy: sum
+		sourceColumn: setpoint_c
+
+		annotation SummarizationSetBy = Automatic
+
+	column minutos_desde_despacho
+		dataType: int64
+		formatString: 0
+		lineageTag: 95ffb615-4066-4797-8f17-6c1c45516f29
+		summarizeBy: sum
+		sourceColumn: minutos_desde_despacho
+
+		annotation SummarizationSetBy = Automatic
+
+	column particion_modelo
+		dataType: string
+		lineageTag: 9c63c36b-0d61-4639-a3dd-5f8a8d021c69
+		summarizeBy: none
+		sourceColumn: particion_modelo
+
+		annotation SummarizationSetBy = Automatic
+
+	column lectura_iot_invalida_flag
+		dataType: int64
+		formatString: 0
+		lineageTag: 69f20435-5dcb-42ea-920c-901ced4c8001
+		summarizeBy: sum
+		sourceColumn: lectura_iot_invalida_flag
+
+		annotation SummarizationSetBy = Automatic
+
+	column fecha_lectura
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 4070c685-f944-4170-9970-fe8c222c4af3
+		summarizeBy: none
+		sourceColumn: fecha_lectura
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	partition andinalog_iot_telemetry_silver = m
+		mode: import
+		source =
+				let
+				    Origen = Csv.Document(
+				        File.Contents(RutaSilver & "andinalog_iot_telemetry_silver.csv"),
+				        [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]
+				    ),
+				    Encabezados = Table.PromoteHeaders(
+				        Origen,
+				        [PromoteAllScalars=true]
+				    ),
+				  #"Changed column type with locale" = Table.TransformColumnTypes(Encabezados, {{"timestamp", type datetime}, {"viaje_id", type text}, {"order_id", type text}, {"camion_id", type text}, {"producto_id", type text}, {"temperatura_cabina_c", type number}, {"temp_unit", type text}, {"humedad_cabina_pct", type number}, {"desviacion_termica_flag", Int64.Type}, {"desviacion_proximos_60min_flag", Int64.Type}, {"temperatura_ambiente_c", type number}, {"puerta_abierta_flag", Int64.Type}, {"setpoint_c", Int64.Type}, {"minutos_desde_despacho", Int64.Type}, {"particion_modelo", type text}}, "en-US"),
+				  Marcar_lectura_IoT_invalida = Table.AddColumn(
+				      #"Changed column type with locale",
+				      "lectura_iot_invalida_flag",
+				      each if [viaje_id] = null or [viaje_id] = "" or [producto_id] = null or [producto_id] = "" or [timestamp] = null or not List.Contains({0, 1}, [desviacion_termica_flag]) or not List.Contains({0, 1}, [desviacion_proximos_60min_flag]) then 1 else 0,
+				      Int64.Type
+				  ),
+				  Agregar_fecha_lectura = Table.AddColumn(
+				      Marcar_lectura_IoT_invalida,
+				      "fecha_lectura",
+				      each Date.From([timestamp]),
+				      type date
+				  )
+				in
+				    Agregar_fecha_lectura
+
+	annotation PBI_ResultType = Table
+

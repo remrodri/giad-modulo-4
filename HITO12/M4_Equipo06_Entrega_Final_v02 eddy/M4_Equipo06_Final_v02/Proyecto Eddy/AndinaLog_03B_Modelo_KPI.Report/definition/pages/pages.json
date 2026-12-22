@@ -1,0 +1,15 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/pagesMetadata/1.1.0/schema.json",
+  "pageOrder": [
+    "s12rotaciongrupo06v02",
+    "s12reglasgrupo06v02",
+    "s12fefogrupo06v02",
+    "c58f9f8765c12c8458d5",
+    "a703b2026c21d7e90123",
+    "s08control03b20261021",
+    "s09rendimiento03b20261021",
+    "s10escenario03b20261021",
+    "s11rls03b20261021"
+  ],
+  "activePageName": "s10escenario03b20261021"
+}

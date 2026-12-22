@@ -1,0 +1,263 @@
+cultureInfo en-US
+
+	linguisticMetadata =
+			{
+			  "Version": "2.0.0",
+			  "Language": "en-US",
+			  "Entities": {
+			    "andinalog_iot_telemetry_silver.viajes_con_desviacion": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "andinalog_iot_telemetry_silver",
+			          "ConceptualProperty": "% Viajes con Desviacion"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Viajes desviados": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "andinalog_iot_telemetry_silver.meta_viajes_con_desviacion": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "andinalog_iot_telemetry_silver",
+			          "ConceptualProperty": "Meta Viajes con Desviacion"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Meta": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "andinalog_iot_telemetry_silver.brecha_viajes_con_desviacion": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "andinalog_iot_telemetry_silver",
+			          "ConceptualProperty": "Brecha Viajes con Desviacion"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Brecha": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "andinalog_iot_telemetry_silver.estado_viajes_con_desviacion": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "andinalog_iot_telemetry_silver",
+			          "ConceptualProperty": "Estado Viajes con Desviacion"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Estado": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "andinalog_inventory_tracking_silver.lotes_salidos_vencidos": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "andinalog_inventory_tracking_silver",
+			          "ConceptualProperty": "% Lotes Salidos Vencidos"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "% lotes vencidos": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "andinalog_inventory_tracking_silver.meta__lotes_salidos_vencidos": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "andinalog_inventory_tracking_silver",
+			          "ConceptualProperty": "Meta % Lotes Salidos Vencidos"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Meta": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "andinalog_inventory_tracking_silver.brecha__lotes_salidos_vencidos": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "andinalog_inventory_tracking_silver",
+			          "ConceptualProperty": "Brecha % Lotes Salidos Vencidos"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Brecha": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "andinalog_inventory_tracking_silver.estado__lotes_salidos_vencidos": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "andinalog_inventory_tracking_silver",
+			          "ConceptualProperty": "Estado % Lotes Salidos Vencidos"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Estado": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "andinalog_inventory_tracking_silver.merma_": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "andinalog_inventory_tracking_silver",
+			          "ConceptualProperty": "Merma %"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Merma": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "andinalog_inventory_tracking_silver.meta_merma_": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "andinalog_inventory_tracking_silver",
+			          "ConceptualProperty": "Meta Merma %"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Meta": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "andinalog_inventory_tracking_silver.brecha_merma_": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "andinalog_inventory_tracking_silver",
+			          "ConceptualProperty": "Brecha Merma %"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Brecha": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "andinalog_inventory_tracking_silver.estado_merma_": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "andinalog_inventory_tracking_silver",
+			          "ConceptualProperty": "Estado Merma %"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Estado": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    }
+			  }
+			}
+		contentType: json
+

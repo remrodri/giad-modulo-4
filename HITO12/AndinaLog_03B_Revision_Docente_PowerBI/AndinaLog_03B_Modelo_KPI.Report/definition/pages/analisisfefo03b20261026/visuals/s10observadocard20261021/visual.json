@@ -1,0 +1,114 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "fefoBaseCard20261026",
+  "position": {
+    "x": 70,
+    "y": 300,
+    "z": 1000,
+    "height": 250,
+    "width": 800,
+    "tabOrder": 3000
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_inventory_tracking_silver"
+                    }
+                  },
+                  "Property": "Lotes Refrigerados con Salida"
+                }
+              },
+              "queryRef": "andinalog_inventory_tracking_silver.Lotes Refrigerados con Salida",
+              "nativeQueryRef": "Refrigerados con salida",
+              "displayName": "Refrigerados con salida"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_inventory_tracking_silver"
+                    }
+                  },
+                  "Property": "Lotes Refrigerados Vencidos"
+                }
+              },
+              "queryRef": "andinalog_inventory_tracking_silver.Lotes Refrigerados Vencidos",
+              "nativeQueryRef": "Refrigerados vencidos",
+              "displayName": "Refrigerados vencidos"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_inventory_tracking_silver"
+                    }
+                  },
+                  "Property": "% Refrigerados Vencidos"
+                }
+              },
+              "queryRef": "andinalog_inventory_tracking_silver.% Refrigerados Vencidos",
+              "nativeQueryRef": "% refrigerados vencidos",
+              "displayName": "% refrigerados vencidos"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "general": [
+        {
+          "properties": {
+            "altText": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Diagnóstico base de lotes refrigerados con salida y vencimiento.'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#F8D7DA'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

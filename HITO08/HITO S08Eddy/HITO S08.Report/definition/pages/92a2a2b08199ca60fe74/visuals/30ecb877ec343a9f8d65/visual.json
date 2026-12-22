@@ -1,0 +1,179 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "30ecb877ec343a9f8d65",
+  "position": {
+    "x": 10.291629675538953,
+    "y": 0,
+    "z": 0,
+    "height": 234.64915660228814,
+    "width": 1372.9033987168964,
+    "tabOrder": 0
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_iot"
+                    }
+                  },
+                  "Property": "S07 Viajes con Desviacion %"
+                }
+              },
+              "queryRef": "fact_iot.S07 Viajes con Desviacion %",
+              "nativeQueryRef": "S07 Viajes con Desviacion %"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_inventario"
+                    }
+                  },
+                  "Property": "S07 Merma %"
+                }
+              },
+              "queryRef": "fact_inventario.S07 Merma %",
+              "nativeQueryRef": "S07 Merma %"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_inventario"
+                    }
+                  },
+                  "Property": "S07 Lotes Salidos Vencidos %"
+                }
+              },
+              "queryRef": "fact_inventario.S07 Lotes Salidos Vencidos %",
+              "nativeQueryRef": "S07 Lotes Salidos Vencidos %"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "fact_iot"
+                  }
+                },
+                "Property": "S07 Viajes con Desviacion %"
+              }
+            },
+            "direction": "Descending"
+          }
+        ]
+      }
+    },
+    "objects": {
+      "values": [
+        {
+          "properties": {
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "30D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "columnHeaders": [
+        {
+          "properties": {
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "30D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Grupo 06 · S07 · KPI globales Silver v10'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "35cce3276dcd48efe4ed",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "fact_iot"
+              }
+            },
+            "Property": "S07 Viajes con Desviacion %"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "2b628a3038b349437384",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "fact_inventario"
+              }
+            },
+            "Property": "S07 Merma %"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "f2ebd77d37e11d3e4977",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "fact_inventario"
+              }
+            },
+            "Property": "S07 Lotes Salidos Vencidos %"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}

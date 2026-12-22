@@ -1,0 +1,12 @@
+relationship AutoDetected_332d0fe7-e076-43f6-9083-e15b58604e66
+	fromColumn: fact_produccion_turno.id_activo
+	toColumn: dim_activo.id_activo
+
+relationship AutoDetected_438f2c40-8a5b-4146-b246-ad3b15a5e963
+	fromColumn: fact_produccion_turno.turno
+	toColumn: dim_turno.turno
+
+relationship 6097cafe-cfda-e85f-fc41-c1335bd876cf
+	fromColumn: fact_produccion_turno.fecha
+	toColumn: dim_fecha.fecha
+

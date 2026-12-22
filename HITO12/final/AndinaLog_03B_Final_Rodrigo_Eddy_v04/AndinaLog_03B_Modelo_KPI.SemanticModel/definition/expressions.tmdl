@@ -1,0 +1,51 @@
+/// Ruta de los archivos Silver
+expression RutaSilver =
+		let
+		    Source = "C:\GIAD\GIAD-M3_datos_sinteticos_v10_silver\" meta [IsParameterQuery = true, IsParameterQueryRequired = false, Type = type text]
+		in
+		    Source
+	lineageTag: d36bd03c-b6b5-4e71-a3c4-3392dfbc451d
+
+	annotation PBI_ResultType = Text
+
+/// Registros sin correspondencia en los catalogos. Consulta de control con carga deshabilitada.
+expression Excepciones_sin_correspondencia =
+		let
+		    IoT_producto = Table.NestedJoin(
+		        Table.TransformColumnTypes(andinalog_iot_telemetry_silver, {{"producto_id", type text}}),
+		        {"producto_id"},
+		        Table.TransformColumnTypes(andinalog_productos_silver, {{"producto_id", type text}}),
+		        {"producto_id"},
+		        "catalogo",
+		        JoinKind.LeftAnti
+		    ),
+		    IoT_producto_resumen = Table.Group(IoT_producto, {"producto_id"}, {{"filas", each Table.RowCount(_), Int64.Type}}),
+		    IoT_producto_salida = Table.AddColumn(Table.RenameColumns(IoT_producto_resumen, {{"producto_id", "clave"}}), "origen", each "IoT-producto", type text),
+		    IoT_camion = Table.NestedJoin(
+		        Table.TransformColumnTypes(andinalog_iot_telemetry_silver, {{"camion_id", type text}}),
+		        {"camion_id"},
+		        Table.TransformColumnTypes(andinalog_flota_silver, {{"camion_id", type text}}),
+		        {"camion_id"},
+		        "catalogo",
+		        JoinKind.LeftAnti
+		    ),
+		    IoT_camion_resumen = Table.Group(IoT_camion, {"camion_id"}, {{"filas", each Table.RowCount(_), Int64.Type}}),
+		    IoT_camion_salida = Table.AddColumn(Table.RenameColumns(IoT_camion_resumen, {{"camion_id", "clave"}}), "origen", each "IoT-camion", type text),
+		    Inventario_producto = Table.NestedJoin(
+		        Table.TransformColumnTypes(andinalog_inventory_tracking_silver, {{"producto_id", type text}}),
+		        {"producto_id"},
+		        Table.TransformColumnTypes(andinalog_productos_silver, {{"producto_id", type text}}),
+		        {"producto_id"},
+		        "catalogo",
+		        JoinKind.LeftAnti
+		    ),
+		    Inventario_producto_resumen = Table.Group(Inventario_producto, {"producto_id"}, {{"filas", each Table.RowCount(_), Int64.Type}}),
+		    Inventario_producto_salida = Table.AddColumn(Table.RenameColumns(Inventario_producto_resumen, {{"producto_id", "clave"}}), "origen", each "Inventario-producto", type text),
+		    Combinadas = Table.Combine({IoT_producto_salida, IoT_camion_salida, Inventario_producto_salida}),
+		    Columnas = Table.SelectColumns(Combinadas, {"origen", "clave", "filas"})
+		in
+		    Columnas
+	lineageTag: 1baf3395-e127-462b-8fdc-16a4552dde05
+
+	annotation PBI_ResultType = Table
+

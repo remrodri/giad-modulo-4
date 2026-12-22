@@ -1,0 +1,74 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "8a9efc5bf4199acaecfb",
+  "position": {
+    "x": 0,
+    "y": 880.5747312699184,
+    "z": 6,
+    "height": 126.11246151353103,
+    "width": 342.93739534381245,
+    "tabOrder": 6
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_iot_telemetry_silver"
+                    }
+                  },
+                  "Property": "Prob. Desviación 60 min"
+                }
+              },
+              "queryRef": "andinalog_iot_telemetry_silver.Prob. Desviación 60 min",
+              "nativeQueryRef": "Prob. Desviación 60 min"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "andinalog_iot_telemetry_silver"
+                  }
+                },
+                "Property": "Prob. Desviación 60 min"
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": true
+      }
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "e8e3e5a80a687ece235a",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "andinalog_iot_telemetry_silver"
+              }
+            },
+            "Property": "Prob. Desviación 60 min"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}

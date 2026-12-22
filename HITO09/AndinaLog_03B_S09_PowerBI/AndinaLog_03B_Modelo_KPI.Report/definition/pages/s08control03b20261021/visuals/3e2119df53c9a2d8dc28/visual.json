@@ -1,0 +1,139 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "3e2119df53c9a2d8dc28",
+  "position": {
+    "x": 1008.75,
+    "y": 370,
+    "z": 11000,
+    "height": 510,
+    "width": 766.25,
+    "tabOrder": 11
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_inventory_tracking_silver"
+                    }
+                  },
+                  "Property": "movimiento_id"
+                }
+              },
+              "queryRef": "andinalog_inventory_tracking_silver.movimiento_id",
+              "nativeQueryRef": "movimiento_id"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_inventory_tracking_silver"
+                    }
+                  },
+                  "Property": "fecha_salida"
+                }
+              },
+              "queryRef": "andinalog_inventory_tracking_silver.fecha_salida",
+              "nativeQueryRef": "fecha_salida"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_inventory_tracking_silver"
+                    }
+                  },
+                  "Property": "centro_distribucion"
+                }
+              },
+              "queryRef": "andinalog_inventory_tracking_silver.centro_distribucion",
+              "nativeQueryRef": "centro_distribucion"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_inventory_tracking_silver"
+                    }
+                  },
+                  "Property": "lote_id"
+                }
+              },
+              "queryRef": "andinalog_inventory_tracking_silver.lote_id",
+              "nativeQueryRef": "lote_id"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_inventory_tracking_silver"
+                    }
+                  },
+                  "Property": "producto_id"
+                }
+              },
+              "queryRef": "andinalog_inventory_tracking_silver.producto_id",
+              "nativeQueryRef": "producto_id"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_inventory_tracking_silver"
+                    }
+                  },
+                  "Property": "cantidad_merma"
+                }
+              },
+              "queryRef": "andinalog_inventory_tracking_silver.cantidad_merma",
+              "nativeQueryRef": "cantidad_merma"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "andinalog_inventory_tracking_silver"
+                  }
+                },
+                "Property": "fecha_salida"
+              }
+            },
+            "direction": "Descending"
+          }
+        ]
+      }
+    },
+    "visualContainerObjects": {
+      "general": [
+        {
+          "properties": {
+            "altText": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Tabla de detalle de movimientos de inventario con identificador, fecha de salida, centro, lote, producto y cantidad de merma. Responde a filtros y selecciones de la página.'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

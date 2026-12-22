@@ -1,0 +1,172 @@
+table andinalog_iot_telemetry_silver
+	lineageTag: 725a7969-07cb-470d-be2a-bb21f0103915
+
+	column timestamp
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: eb21bf14-dd8e-41ae-ae3c-dfe22b32035a
+		summarizeBy: none
+		sourceColumn: timestamp
+
+		annotation SummarizationSetBy = Automatic
+
+	column viaje_id
+		dataType: string
+		lineageTag: 84b752c7-8b7b-4d40-89a9-1d2bcf140275
+		summarizeBy: none
+		sourceColumn: viaje_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column order_id
+		dataType: string
+		lineageTag: 0187ca0d-0084-46e7-a446-c4b58edec8d7
+		summarizeBy: none
+		sourceColumn: order_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column camion_id
+		dataType: string
+		lineageTag: e2929ba3-9f14-469d-852c-7fe5159a6e83
+		summarizeBy: none
+		sourceColumn: camion_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column producto_id
+		dataType: string
+		lineageTag: eabd73ca-5b12-4ed1-9506-66eec70bb32b
+		summarizeBy: none
+		sourceColumn: producto_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column temperatura_cabina_c
+		dataType: double
+		lineageTag: ee34ec1e-c3f0-487c-aa37-a2c945d84dd6
+		summarizeBy: sum
+		sourceColumn: temperatura_cabina_c
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column temp_unit
+		dataType: string
+		lineageTag: 9afb82a5-9fcb-482f-9bf0-78249356964a
+		summarizeBy: none
+		sourceColumn: temp_unit
+
+		annotation SummarizationSetBy = Automatic
+
+	column humedad_cabina_pct
+		dataType: double
+		lineageTag: 62a4c0da-bdb6-4323-b857-37da47612176
+		summarizeBy: sum
+		sourceColumn: humedad_cabina_pct
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column desviacion_termica_flag
+		dataType: int64
+		formatString: 0
+		lineageTag: 70eaab1e-f5d7-4300-84c2-b8fe5cb1228a
+		summarizeBy: sum
+		sourceColumn: desviacion_termica_flag
+
+		annotation SummarizationSetBy = Automatic
+
+	column desviacion_proximos_60min_flag
+		dataType: int64
+		formatString: 0
+		lineageTag: e5763b05-eca7-4c51-9ae9-35f08448b2ba
+		summarizeBy: sum
+		sourceColumn: desviacion_proximos_60min_flag
+
+		annotation SummarizationSetBy = Automatic
+
+	column temperatura_ambiente_c
+		dataType: double
+		lineageTag: 26962605-1144-470a-9aca-ecfa7ec43ebe
+		summarizeBy: sum
+		sourceColumn: temperatura_ambiente_c
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column puerta_abierta_flag
+		dataType: int64
+		formatString: 0
+		lineageTag: c3ee8f1e-516f-4b11-9027-6f6d97be92a7
+		summarizeBy: sum
+		sourceColumn: puerta_abierta_flag
+
+		annotation SummarizationSetBy = Automatic
+
+	column setpoint_c
+		dataType: double
+		lineageTag: 3fa1f564-e083-4aab-98e7-8a793fb350ae
+		summarizeBy: sum
+		sourceColumn: setpoint_c
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column minutos_desde_despacho
+		dataType: int64
+		formatString: 0
+		lineageTag: 44dc513b-c1bc-438e-8489-d34bdb9dd6bd
+		summarizeBy: sum
+		sourceColumn: minutos_desde_despacho
+
+		annotation SummarizationSetBy = Automatic
+
+	column particion_modelo
+		dataType: string
+		lineageTag: f3b54f8f-5145-4454-b26c-9e19bb0bca15
+		summarizeBy: none
+		sourceColumn: particion_modelo
+
+		annotation SummarizationSetBy = Automatic
+
+	column control_telemetria
+		dataType: string
+		lineageTag: 86ce6689-9a17-4ab5-8480-2f2d505c2b7e
+		summarizeBy: none
+		sourceColumn: control_telemetria
+
+		annotation SummarizationSetBy = Automatic
+
+	partition andinalog_iot_telemetry_silver = m
+		mode: import
+		source =
+				let
+				    Origen = Csv.Document(File.Contents(RutaSilver & "andinalog_iot_telemetry_silver.csv"),[Delimiter=",", Columns=15, Encoding=1252, QuoteStyle=QuoteStyle.None]),
+				    #"Encabezados promovidos" = Table.PromoteHeaders(Origen, [PromoteAllScalars=true]),
+				    #"Tipo cambiado" = Table.TransformColumnTypes(#"Encabezados promovidos",{{"timestamp", type datetime}, {"viaje_id", type text}, {"order_id", type text}, {"temperatura_cabina_c", type number}, {"humedad_cabina_pct", type number}, {"temperatura_ambiente_c", type number}, {"setpoint_c", type number}, {"desviacion_termica_flag", Int64.Type}, {"desviacion_proximos_60min_flag", Int64.Type}, {"puerta_abierta_flag", Int64.Type}, {"minutos_desde_despacho", Int64.Type}, {"particion_modelo", type text}}),
+				    S04_02_ValidarTelemetria = Table.AddColumn(#"Tipo cambiado", "control_telemetria", each if [humedad_cabina_pct] = null
+				    or [desviacion_termica_flag] = null
+				    or [desviacion_proximos_60min_flag] = null
+				    or [puerta_abierta_flag] = null
+				then "REVISAR: vacío"
+				else if [humedad_cabina_pct] < 0
+				    or [humedad_cabina_pct] > 100
+				then "REVISAR: humedad"
+				else if not List.Contains({0, 1}, [desviacion_termica_flag])
+				    or not List.Contains({0, 1}, [desviacion_proximos_60min_flag])
+				    or not List.Contains({0, 1}, [puerta_abierta_flag])
+				then "REVISAR: indicador"
+				else "OK"),
+				    #"Tipo cambiado1" = Table.TransformColumnTypes(S04_02_ValidarTelemetria,{{"control_telemetria", type text}})
+				in
+				    #"Tipo cambiado1"
+
+	annotation PBI_NavigationStepName = Navegación
+
+	annotation PBI_ResultType = Table
+

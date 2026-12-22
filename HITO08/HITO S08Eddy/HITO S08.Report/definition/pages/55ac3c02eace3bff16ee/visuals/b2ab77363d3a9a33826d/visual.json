@@ -1,0 +1,210 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "b2ab77363d3a9a33826d",
+  "position": {
+    "x": 1272,
+    "y": 432,
+    "z": 15,
+    "height": 288,
+    "width": 624,
+    "tabOrder": 15
+  },
+  "visual": {
+    "visualType": "clusteredBarChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_producto"
+                    }
+                  },
+                  "Property": "categoria_logistica"
+                }
+              },
+              "queryRef": "dim_producto.categoria_logistica",
+              "nativeQueryRef": "categoria_logistica",
+              "active": true
+            }
+          ]
+        },
+        "Tooltips": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_inventario"
+                    }
+                  },
+                  "Property": "S07 Lotes Salidos Vencidos"
+                }
+              },
+              "queryRef": "fact_inventario.S07 Lotes Salidos Vencidos",
+              "nativeQueryRef": "S07 Lotes Salidos Vencidos"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_inventario"
+                    }
+                  },
+                  "Property": "S07 Lotes con Salida"
+                }
+              },
+              "queryRef": "fact_inventario.S07 Lotes con Salida",
+              "nativeQueryRef": "S07 Lotes con Salida"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_inventario"
+                    }
+                  },
+                  "Property": "S07 Lotes Salidos Vencidos %"
+                }
+              },
+              "queryRef": "fact_inventario.S07 Lotes Salidos Vencidos %",
+              "nativeQueryRef": "S07 Lotes Salidos Vencidos %"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "fact_inventario"
+                  }
+                },
+                "Property": "S07 Lotes Salidos Vencidos %"
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": true
+      }
+    },
+    "objects": {
+      "valueAxis": [
+        {
+          "properties": {
+            "start": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "labels": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Lotes salidos vencidos (%) por categoría · ingreso seleccionado'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "a74d6cb75d08b3a52efd",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "dim_producto"
+              }
+            },
+            "Property": "categoria_logistica"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "f5a82cda92168194b2d9",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "fact_inventario"
+              }
+            },
+            "Property": "S07 Lotes Salidos Vencidos %"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "0f1f3183ed4ddfd2ad4d",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "fact_inventario"
+              }
+            },
+            "Property": "S07 Lotes Salidos Vencidos"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "16573e84054281ed589c",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "fact_inventario"
+              }
+            },
+            "Property": "S07 Lotes con Salida"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}

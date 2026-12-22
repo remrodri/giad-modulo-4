@@ -1,0 +1,204 @@
+table fact_produccion_turno
+	lineageTag: 14941931-edca-4b8f-b4d0-92354dfe8bc4
+
+	measure 'Filas fact_produccion' =
+			
+			COUNTROWS(fact_produccion_turno)
+		formatString: 0
+		lineageTag: eaef337d-d2d2-44bc-93e5-abb9dbaf298a
+
+	measure 'Filas dim_activo' =
+			
+			COUNTROWS(dim_activo)
+		formatString: 0
+		lineageTag: 6db432eb-b961-42fb-aebc-6c3758f0968e
+
+	measure 'Filas dim_turno' =
+			
+			COUNTROWS(dim_turno)
+		formatString: 0
+		lineageTag: 2d878ff5-598e-499d-b7a6-3120d6c6fc7e
+
+	measure 'Filas dim_fecha' =
+			
+			COUNTROWS(dim_fecha)
+		formatString: 0
+		lineageTag: daf5c6c8-2e80-4530-8610-6957162408a6
+
+	measure 'Claves distintas activo' =
+			
+			DISTINCTCOUNT(dim_activo[id_activo])
+		formatString: 0
+		lineageTag: 4bbaba24-1a54-45ce-8fac-96a4cb3525f7
+
+	measure 'Vacíos activo' =
+			
+			COALESCE(
+			    COUNTBLANK(dim_activo[id_activo]),
+			    0
+			)
+		formatString: 0
+		lineageTag: 8ab98971-821c-4874-8c22-83fb83718f13
+
+	measure 'Claves distintas turno' =
+			
+			DISTINCTCOUNT(dim_turno[turno])
+		formatString: 0
+		lineageTag: e2df86ba-4c3f-4ecc-999a-eb7674d64270
+
+	measure 'Vacíos turno' =
+			
+			COALESCE(
+			    COUNTBLANK(dim_turno[turno]),
+			    0
+			)
+		formatString: 0
+		lineageTag: 3875e750-0a55-4e59-b427-e5aa82232d9d
+
+	measure 'Claves distintas fecha' =
+			
+			DISTINCTCOUNT(dim_fecha[fecha])
+		formatString: 0
+		lineageTag: d91e3e42-acac-4efc-8232-e2097e12d3f7
+
+	measure 'Vacíos fecha' =
+			
+			COALESCE(
+			    COUNTBLANK(dim_fecha[fecha]),
+			    0
+			)
+		formatString: 0
+		lineageTag: 13c64d62-3841-488c-b031-0967a5fd30af
+
+	measure 'Granos distintos' =
+			
+			COUNTROWS(
+			    SUMMARIZE(
+			        fact_produccion_turno,
+			        fact_produccion_turno[fecha],
+			        fact_produccion_turno[id_activo],
+			        fact_produccion_turno[turno]
+			    )
+			)
+		formatString: 0
+		lineageTag: 1210f60b-cb18-421d-8107-b4cae115b5f6
+
+	column archivo_origen
+		dataType: string
+		lineageTag: 4578174a-60c7-4c76-9aa4-35f2dbe52a7c
+		summarizeBy: none
+		sourceColumn: archivo_origen
+
+		annotation SummarizationSetBy = Automatic
+
+	column fecha
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 1903ae44-ae6c-4bd6-8f2d-8183e6566938
+		summarizeBy: none
+		sourceColumn: fecha
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column turno
+		dataType: string
+		lineageTag: 5675d471-55e2-420c-b9f5-230a748e1b56
+		summarizeBy: none
+		sourceColumn: turno
+
+		annotation SummarizationSetBy = Automatic
+
+	column id_activo
+		dataType: string
+		lineageTag: e2de95db-abaf-4c87-9fdc-70e60ad3bdd6
+		summarizeBy: none
+		sourceColumn: id_activo
+
+		annotation SummarizationSetBy = Automatic
+
+	column minutos_planificados
+		dataType: int64
+		formatString: 0
+		lineageTag: d252fb4e-33f8-4803-adb3-39367e5d8332
+		summarizeBy: sum
+		sourceColumn: minutos_planificados
+
+		annotation SummarizationSetBy = Automatic
+
+	column minutos_parada
+		dataType: int64
+		formatString: 0
+		lineageTag: e96617d9-fd6e-480f-a342-acd64b1ed2e1
+		summarizeBy: sum
+		sourceColumn: minutos_parada
+
+		annotation SummarizationSetBy = Automatic
+
+	column ciclo_ideal_min_unidad
+		dataType: double
+		lineageTag: 50a74956-ed4d-415d-97f3-98f9f9add2c7
+		summarizeBy: sum
+		sourceColumn: ciclo_ideal_min_unidad
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column unidades_totales
+		dataType: int64
+		formatString: 0
+		lineageTag: 9de25676-8b8b-410d-8635-f64bc950d2ec
+		summarizeBy: sum
+		sourceColumn: unidades_totales
+
+		annotation SummarizationSetBy = Automatic
+
+	column unidades_buenas
+		dataType: int64
+		formatString: 0
+		lineageTag: 2b2b50a7-4a9f-4988-a756-f18e0bc3079d
+		summarizeBy: sum
+		sourceColumn: unidades_buenas
+
+		annotation SummarizationSetBy = Automatic
+
+	column unidades_rechazadas
+		dataType: int64
+		formatString: 0
+		lineageTag: 3da6d3c2-e64f-4d8e-8c0b-f03fa5930aa7
+		summarizeBy: sum
+		sourceColumn: unidades_rechazadas
+
+		annotation SummarizationSetBy = Automatic
+
+	column toneladas_buenas
+		dataType: double
+		lineageTag: c3fe7d8b-8caf-4d5c-8abd-c67ab4d000a0
+		summarizeBy: sum
+		sourceColumn: toneladas_buenas
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column calidad_fila
+		dataType: string
+		lineageTag: 07d658e1-cc83-4a28-b659-a304a41f2d8a
+		summarizeBy: none
+		sourceColumn: calidad_fila
+
+		annotation SummarizationSetBy = Automatic
+
+	partition fact_produccion_turno = m
+		mode: import
+		source =
+				let
+				  Source = produccion,
+				  #"Removed columns" = Table.RemoveColumns(Source, {"nombre_activo", "area", "etapa", "horario_turno", "supervisor", "peso_unidad_t"})
+				in
+				  #"Removed columns"
+
+	annotation PBI_ResultType = Table
+

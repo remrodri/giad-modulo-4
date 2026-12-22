@@ -1,0 +1,26 @@
+table 'Dias Maximo Almacen'
+	lineageTag: f22b562a-a1ce-4d80-ae3e-1137fc45760f
+
+	measure 'Valor de Dias Maximo Almacen' = SELECTEDVALUE('Dias Maximo Almacen'[Dias Maximo Almacen], 30)
+		formatString: 0
+		lineageTag: 9325c7f8-12fe-41db-b4d6-8ca6b7ebeb5b
+
+	column 'Dias Maximo Almacen'
+		formatString: 0
+		lineageTag: 5318b2ff-d58a-4606-9a1d-3a6369626370
+		summarizeBy: none
+		sourceColumn: [Value]
+
+		extendedProperty ParameterMetadata =
+				{
+				  "version": 0
+				}
+
+		annotation SummarizationSetBy = User
+
+	partition 'Dias Maximo Almacen' = calculated
+		mode: import
+		source = GENERATESERIES(20, 70, 5)
+
+	annotation PBI_Id = 2d7bf40496234d6eaae088c9c091dad1
+

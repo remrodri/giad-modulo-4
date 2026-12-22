@@ -1,0 +1,122 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "665a86f93bd94f2ea912",
+  "position": {
+    "x": 990,
+    "y": 210,
+    "z": 1,
+    "height": 400,
+    "width": 920,
+    "tabOrder": 1
+  },
+  "visual": {
+    "visualType": "pivotTable",
+    "query": {
+      "queryState": {
+        "Rows": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_productos_silver"
+                    }
+                  },
+                  "Property": "categoria_logistica"
+                }
+              },
+              "queryRef": "andinalog_productos_silver.categoria_logistica",
+              "nativeQueryRef": "categoria_logistica",
+              "active": true
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_productos_silver"
+                    }
+                  },
+                  "Property": "producto_id"
+                }
+              },
+              "queryRef": "andinalog_productos_silver.producto_id",
+              "nativeQueryRef": "producto_id",
+              "active": true
+            }
+          ]
+        },
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_inventory_tracking_silver"
+                    }
+                  },
+                  "Property": "Movimientos"
+                }
+              },
+              "queryRef": "andinalog_inventory_tracking_silver.Movimientos",
+              "nativeQueryRef": "Movimientos"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_iot_telemetry_silver"
+                    }
+                  },
+                  "Property": "N Viajes"
+                }
+              },
+              "queryRef": "andinalog_iot_telemetry_silver.N Viajes",
+              "nativeQueryRef": "N Viajes"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_iot_telemetry_silver"
+                    }
+                  },
+                  "Property": "Lecturas"
+                }
+              },
+              "queryRef": "andinalog_iot_telemetry_silver.Lecturas",
+              "nativeQueryRef": "Lecturas"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Prueba de filtro por producto'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

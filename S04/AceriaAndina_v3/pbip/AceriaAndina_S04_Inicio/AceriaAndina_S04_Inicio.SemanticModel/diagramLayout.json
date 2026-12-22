@@ -1,0 +1,100 @@
+{
+  "version": "1.1.0",
+  "diagrams": [
+    {
+      "ordinal": 0,
+      "scrollPosition": {
+        "x": 0,
+        "y": 0
+      },
+      "nodes": [
+        {
+          "location": {
+            "x": 0,
+            "y": 26
+          },
+          "nodeIndex": "catalogo_activos",
+          "nodeLineageTag": "0f25fd5c-18a7-59a6-897c-4fde3ded986b",
+          "size": {
+            "height": 248,
+            "width": 234
+          },
+          "zIndex": 5
+        },
+        {
+          "location": {
+            "x": 140.49032139000292,
+            "y": 437.25605201483489
+          },
+          "nodeIndex": "fact_ordenes_silver",
+          "nodeLineageTag": "3799b17f-b264-5f75-b461-348673c2a499",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 1
+        },
+        {
+          "location": {
+            "x": 535.48608843992258,
+            "y": 467.52762484663117
+          },
+          "nodeIndex": "produccion",
+          "nodeLineageTag": "ad63a3be-5198-59d3-b38e-e0d6dd3b6de8",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 2
+        },
+        {
+          "location": {
+            "x": 1302.7100843845221,
+            "y": 482.102826580459
+          },
+          "nodeIndex": "telemetria",
+          "nodeLineageTag": "0724c1c2-eca5-5407-897b-5f2cef5e4e7e",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 4
+        },
+        {
+          "location": {
+            "x": 829.920763589616,
+            "y": 259.5360907467919
+          },
+          "nodeIndex": "catalogo_tecnicos",
+          "nodeLineageTag": "a7ab6410-f7aa-4a7c-a3db-a1544f2fdfc6",
+          "size": {
+            "height": 272,
+            "width": 234
+          },
+          "zIndex": 3
+        },
+        {
+          "location": {
+            "x": 1346.0028219667204,
+            "y": 7.518144510157839
+          },
+          "nodeIndex": "dim_activos_planta",
+          "nodeLineageTag": "0979b4d2-dfad-46e2-a9db-32069b792654",
+          "size": {
+            "height": 128,
+            "width": 234
+          },
+          "zIndex": 0
+        }
+      ],
+      "name": "All tables",
+      "zoomValue": 89.192590520569482,
+      "pinKeyFieldsToTop": false,
+      "showExtraHeaderInfo": false,
+      "hideKeyFieldsWhenCollapsed": false,
+      "tablesLocked": false
+    }
+  ],
+  "selectedDiagram": "All tables",
+  "defaultDiagram": "All tables"
+}

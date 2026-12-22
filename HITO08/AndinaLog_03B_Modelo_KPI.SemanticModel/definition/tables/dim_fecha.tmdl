@@ -1,0 +1,62 @@
+table dim_fecha
+	lineageTag: a54be56e-358f-4f87-8227-bfb2f05ea797
+	dataCategory: Time
+
+	column Date
+		isKey
+		formatString: Long Date
+		lineageTag: e92bb68d-1460-4bea-a2ef-e29143813c68
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Date]
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Año = YEAR ( dim_fecha[Date] )
+		formatString: 0
+		lineageTag: 287a0b79-4c3c-4746-b026-5dbb7cf2d039
+		summarizeBy: sum
+
+		annotation SummarizationSetBy = Automatic
+
+	column MesNumero = MONTH ( dim_fecha[Date] )
+		formatString: 0
+		lineageTag: 51b1da58-ab30-463a-9f51-303d5a28bc02
+		summarizeBy: sum
+
+		annotation SummarizationSetBy = Automatic
+
+	column Mes = FORMAT ( dim_fecha[Date], "MMMM" )
+		lineageTag: 0bbfa703-ad15-4145-907c-010d431124e3
+		summarizeBy: none
+		sortByColumn: MesNumero
+
+		annotation SummarizationSetBy = Automatic
+
+	column Trimestre = "T" & QUARTER ( dim_fecha[Date] )
+		lineageTag: b03ea6dc-cb7c-4517-8f63-803752486bd3
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column Dia = DAY ( dim_fecha[Date] )
+		formatString: 0
+		lineageTag: 6d1cc917-2e23-4490-a417-c42254c82a12
+		summarizeBy: sum
+
+		annotation SummarizationSetBy = Automatic
+
+	column AñoMes = FORMAT ( dim_fecha[Date], "YYYY-MM" )
+		lineageTag: 0d702a24-1874-43ce-b289-ce9d209a510e
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_fecha = calculated
+		mode: import
+		source =
+				
+				CALENDAR ( DATE ( 2023, 1, 1 ), DATE ( 2026, 12, 31 ) )
+

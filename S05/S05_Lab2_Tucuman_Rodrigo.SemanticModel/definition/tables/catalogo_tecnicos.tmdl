@@ -1,0 +1,87 @@
+table catalogo_tecnicos
+	lineageTag: e8b06e2a-fb95-4da6-80a0-960e314b37f6
+
+	column id_activo_erp
+		dataType: string
+		lineageTag: 4ed8c336-ae39-46ad-bfaf-ae9917a36747
+		summarizeBy: none
+		sourceColumn: id_activo_erp
+
+		annotation SummarizationSetBy = Automatic
+
+	column id_activo_planta
+		dataType: string
+		lineageTag: 53814c79-9220-4cc4-a3c2-b243ecc022cf
+		summarizeBy: none
+		sourceColumn: id_activo_planta
+
+		annotation SummarizationSetBy = Automatic
+
+	column nombre_activo
+		dataType: string
+		lineageTag: 3af0f8b1-cc9d-4776-9df5-3252a799c8f0
+		summarizeBy: none
+		sourceColumn: nombre_activo
+
+		annotation SummarizationSetBy = Automatic
+
+	column area
+		dataType: string
+		lineageTag: 129d21ad-9bbc-470a-9f20-3e5d293b1038
+		summarizeBy: none
+		sourceColumn: area
+
+		annotation SummarizationSetBy = Automatic
+
+	column criticidad
+		dataType: string
+		lineageTag: ab09f196-6e9b-4daf-b548-158973cf236c
+		summarizeBy: none
+		sourceColumn: criticidad
+
+		annotation SummarizationSetBy = Automatic
+
+	column responsable
+		dataType: string
+		lineageTag: 2206df65-55f4-45c1-9f9d-dcb7c88404b3
+		summarizeBy: none
+		sourceColumn: responsable
+
+		annotation SummarizationSetBy = Automatic
+
+	column fecha_instalacion
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 25c93dc7-7904-438f-b1ec-9709c5cd240b
+		summarizeBy: none
+		sourceColumn: fecha_instalacion
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column tecnico_codigo
+		dataType: string
+		lineageTag: 41cc8d4d-e876-418b-b6f0-0a9399f3fa71
+		summarizeBy: none
+		sourceColumn: tecnico_codigo
+
+		annotation SummarizationSetBy = Automatic
+
+	partition catalogo_tecnicos = m
+		mode: import
+		source =
+				let
+				  Source = Excel.Workbook(File.Contents(RutaCrudo & "catalogo_activos_S04Lab1_con_tecnico_asignado.xlsx"), null, true),
+				  #"Navigation 1" = Source{[Item = "Maestro_Activos", Kind = "Sheet"]}[Data],
+				  #"Changed column type" = Table.TransformColumnTypes(#"Navigation 1", {{"Column1", type text}, {"Column2", type text}, {"Column3", type text}, {"Column4", type text}, {"Column5", type text}, {"Column6", type text}, {"Column7", type text}, {"Column8", type text}}, "en-US"),
+				  #"Promoted headers" = Table.PromoteHeaders(#"Changed column type", [PromoteAllScalars = true]),
+				  #"Merged queries" = Table.NestedJoin(#"Promoted headers", {"tecnico_asignado"}, mapa_tecnicos_aux, {"tecnico_asignado"}, "mapa_tecnicos_aux", JoinKind.LeftOuter),
+				  #"Expanded mapa_tecnicos_aux" = Table.ExpandTableColumn(#"Merged queries", "mapa_tecnicos_aux", {"tecnico_codigo"}, {"tecnico_codigo"}),
+				  #"Removed columns" = Table.RemoveColumns(#"Expanded mapa_tecnicos_aux", {"tecnico_asignado"}),
+				  #"Changed column type with locale" = Table.TransformColumnTypes(#"Removed columns", {{"fecha_instalacion", type date}}, "es-BO")
+				in
+				  #"Changed column type with locale"
+
+	annotation PBI_ResultType = Table
+

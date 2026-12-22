@@ -1,0 +1,50 @@
+table fact_costos_scrap
+	lineageTag: feaf4899-53ad-5531-89ed-7f85266e126e
+
+	column tasa_scrap_pct
+		dataType: int64
+		formatString: 0
+		lineageTag: 360a853c-3317-56ac-aee7-59324b7676f7
+		summarizeBy: none
+		sourceColumn: tasa_scrap_pct
+
+		annotation SummarizationSetBy = Automatic
+
+	column costo_anual_usd
+		dataType: int64
+		formatString: 0
+		lineageTag: fd2b21c0-19ce-57e4-9582-384f1368fe2a
+		summarizeBy: none
+		sourceColumn: costo_anual_usd
+
+		annotation SummarizationSetBy = Automatic
+
+	column produccion_anual_unidades
+		dataType: int64
+		formatString: 0
+		lineageTag: c0a49121-28fa-5121-b281-fd089623f63f
+		summarizeBy: none
+		sourceColumn: produccion_anual_unidades
+
+		annotation SummarizationSetBy = Automatic
+
+	column costo_unitario_usd
+		dataType: double
+		lineageTag: 700c2e72-1ff9-5d94-a085-c0698daf2d12
+		summarizeBy: none
+		sourceColumn: costo_unitario_usd
+
+		annotation SummarizationSetBy = Automatic
+
+	partition fact_costos_scrap = m
+		mode: import
+		source =
+				let
+				    Origen = Csv.Document(File.Contents(RutaDatos & "fact_costos_scrap.csv"), [Delimiter = ",", Columns = 4, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Encabezados = Table.PromoteHeaders(Origen, [PromoteAllScalars = true]),
+				    Tipos = Table.TransformColumnTypes(Encabezados, {{"tasa_scrap_pct", Int64.Type}, {"costo_anual_usd", Int64.Type}, {"produccion_anual_unidades", Int64.Type}, {"costo_unitario_usd", type number}}, "en-US")
+				in
+				    Tipos
+
+	annotation PBI_ResultType = Table
+

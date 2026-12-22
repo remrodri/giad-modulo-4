@@ -1,0 +1,221 @@
+table andinalog_wms_orders_silver
+	lineageTag: 36f75a78-a72c-417e-b52a-fe58500be3bc
+
+	measure 'OTIF (%)' =
+			
+			DIVIDE(
+			    SUM(andinalog_wms_orders_silver[otif]),
+			    COUNTROWS(andinalog_wms_orders_silver),
+			    0
+			)
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: 1f109567-d0e0-4b87-ab07-ac761022f38e
+
+	measure 'On Time (%)' =
+			
+			DIVIDE(
+			    SUM(andinalog_wms_orders_silver[otif_on_time]),
+			    COUNTROWS(andinalog_wms_orders_silver),
+			    0
+			)
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: 502f6b8b-3d56-4af1-8b80-989187f391c3
+
+	measure 'In Full (%)' =
+			
+			DIVIDE(
+			    SUM(andinalog_wms_orders_silver[otif_in_full]),
+			    COUNTROWS(andinalog_wms_orders_silver),
+			    0
+			)
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: 5904a9d3-4a1c-4ca1-9c93-52b4c6f28f9f
+
+	measure 'Total Órdenes' =
+			
+			DISTINCTCOUNT(
+			    andinalog_wms_orders_silver[order_id]
+			)
+		formatString: 0
+		lineageTag: 4214200e-a052-4c11-a3a6-fe03224efea8
+
+	measure 'Órdenes Incumplidas' =
+			
+			CALCULATE(
+			    DISTINCTCOUNT(andinalog_wms_orders_silver[order_id]),
+			    andinalog_wms_orders_silver[otif] = 0
+			)
+		formatString: 0
+		lineageTag: 9caaff8b-7c63-47f6-8277-550f1d617492
+
+	column order_id
+		dataType: string
+		lineageTag: 41bc1bfa-63a5-4d97-b3b1-728ee78aa026
+		summarizeBy: none
+		sourceColumn: order_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column cliente_id
+		dataType: string
+		lineageTag: e18f3d18-6bb4-4e5b-aa49-d82ac9607283
+		summarizeBy: none
+		sourceColumn: cliente_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column producto_id
+		dataType: string
+		lineageTag: e9a7e8d0-fff4-434e-9c33-f308a4a9400a
+		summarizeBy: none
+		sourceColumn: producto_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column lote_id
+		dataType: string
+		lineageTag: fede9016-5aa6-4cd5-ad22-225d7e9e3946
+		summarizeBy: none
+		sourceColumn: lote_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column fecha_despacho
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 2a71048e-0bb7-4922-9cd6-d4096c8faa22
+		summarizeBy: none
+		sourceColumn: fecha_despacho
+
+		annotation SummarizationSetBy = Automatic
+
+	column centro_distribucion
+		dataType: string
+		lineageTag: f5ecbef8-0c02-4024-b472-df37efb28f21
+		summarizeBy: none
+		sourceColumn: centro_distribucion
+
+		annotation SummarizationSetBy = Automatic
+
+	column camion_id
+		dataType: string
+		lineageTag: 04884460-063f-491d-9d11-d6b6b9ecbfae
+		summarizeBy: none
+		sourceColumn: camion_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column chofer_id
+		dataType: string
+		lineageTag: 8feb1a4a-822e-4d58-9568-40227f2a8791
+		summarizeBy: none
+		sourceColumn: chofer_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column cantidad_solicitada
+		dataType: int64
+		formatString: 0
+		lineageTag: 8a915cba-12d8-41b9-a1f0-ed6e7526cd00
+		summarizeBy: sum
+		sourceColumn: cantidad_solicitada
+
+		annotation SummarizationSetBy = Automatic
+
+	column cantidad_entregada
+		dataType: int64
+		formatString: 0
+		lineageTag: 6498078c-febb-41d0-acfd-2abb97f5433e
+		summarizeBy: sum
+		sourceColumn: cantidad_entregada
+
+		annotation SummarizationSetBy = Automatic
+
+	column tiempo_entrega_prometido_hrs
+		dataType: int64
+		formatString: 0
+		lineageTag: 2d39a475-b3d7-44d3-be2e-927b1b8ebbe0
+		summarizeBy: sum
+		sourceColumn: tiempo_entrega_prometido_hrs
+
+		annotation SummarizationSetBy = Automatic
+
+	column tiempo_entrega_real_hrs
+		dataType: double
+		lineageTag: 159ce27d-06ec-4f52-87c9-787238da55d9
+		summarizeBy: sum
+		sourceColumn: tiempo_entrega_real_hrs
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column otif_on_time
+		dataType: int64
+		formatString: 0
+		lineageTag: 3bb0f266-433e-4f92-9149-4a48dce16c36
+		summarizeBy: sum
+		sourceColumn: otif_on_time
+
+		annotation SummarizationSetBy = Automatic
+
+	column otif_in_full
+		dataType: int64
+		formatString: 0
+		lineageTag: 3af67cb3-59e2-4cbc-948e-5e6ae54a51d2
+		summarizeBy: sum
+		sourceColumn: otif_in_full
+
+		annotation SummarizationSetBy = Automatic
+
+	column otif
+		dataType: int64
+		formatString: 0
+		lineageTag: 06339007-f3f9-4301-9a96-a00e1261552b
+		summarizeBy: sum
+		sourceColumn: otif
+
+		annotation SummarizationSetBy = Automatic
+
+	column particion_modelo
+		dataType: string
+		lineageTag: a21bb263-d809-44a0-8007-01c6a76c4b24
+		summarizeBy: none
+		sourceColumn: particion_modelo
+
+		annotation SummarizationSetBy = Automatic
+
+	column FechaDespacho =
+			DATE(
+			    YEAR(andinalog_wms_orders_silver[fecha_despacho]),
+			    MONTH(andinalog_wms_orders_silver[fecha_despacho]),
+			    DAY(andinalog_wms_orders_silver[fecha_despacho])
+			)
+		formatString: Long Date
+		lineageTag: e827a47c-a423-463b-bacf-87b204e45366
+		summarizeBy: none
+
+		changedProperty = DataType
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	partition andinalog_wms_orders_silver = m
+		mode: import
+		source =
+				let
+				    Origen = Csv.Document(
+				        File.Contents(RutaSilver & "andinalog_wms_orders_silver.csv"),
+				        [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]
+				    ),
+				    Encabezados = Table.PromoteHeaders(
+				        Origen,
+				        [PromoteAllScalars=true]
+				    ),
+				  #"Changed column type with locale" = Table.TransformColumnTypes(Encabezados, {{"fecha_despacho", type datetime}, {"order_id", type text}, {"cliente_id", type text}, {"producto_id", type text}, {"lote_id", type text}, {"centro_distribucion", type text}, {"camion_id", type text}, {"chofer_id", type text}, {"cantidad_solicitada", Int64.Type}, {"cantidad_entregada", Int64.Type}, {"tiempo_entrega_prometido_hrs", Int64.Type}, {"tiempo_entrega_real_hrs", type number}, {"otif_on_time", Int64.Type}, {"otif_in_full", Int64.Type}, {"otif", Int64.Type}, {"particion_modelo", type text}}, "en-US")
+				in
+				    #"Changed column type with locale"
+
+	annotation PBI_ResultType = Table
+

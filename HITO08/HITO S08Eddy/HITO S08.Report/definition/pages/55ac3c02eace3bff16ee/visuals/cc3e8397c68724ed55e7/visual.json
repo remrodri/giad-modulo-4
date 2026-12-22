@@ -1,0 +1,235 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "cc3e8397c68724ed55e7",
+  "position": {
+    "x": 912,
+    "y": 720,
+    "z": 14,
+    "height": 360,
+    "width": 792,
+    "tabOrder": 14
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_inventario"
+                    }
+                  },
+                  "Property": "lote_id"
+                }
+              },
+              "queryRef": "fact_inventario.lote_id",
+              "nativeQueryRef": "lote_id"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_inventario"
+                    }
+                  },
+                  "Property": "producto_id"
+                }
+              },
+              "queryRef": "fact_inventario.producto_id",
+              "nativeQueryRef": "producto_id"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_inventario"
+                    }
+                  },
+                  "Property": "fecha_salida"
+                }
+              },
+              "queryRef": "fact_inventario.fecha_salida",
+              "nativeQueryRef": "fecha_salida"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_inventario"
+                    }
+                  },
+                  "Property": "fecha_vencimiento"
+                }
+              },
+              "queryRef": "fact_inventario.fecha_vencimiento",
+              "nativeQueryRef": "fecha_vencimiento"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_inventario"
+                    }
+                  },
+                  "Property": "cantidad_ingreso"
+                }
+              },
+              "queryRef": "Sum(fact_inventario.cantidad_ingreso)",
+              "nativeQueryRef": "cantidad_ingreso"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_inventario"
+                    }
+                  },
+                  "Property": "cantidad_merma"
+                }
+              },
+              "queryRef": "Sum(fact_inventario.cantidad_merma)",
+              "nativeQueryRef": "cantidad_merma"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "fact_inventario"
+                  }
+                },
+                "Property": "fecha_vencimiento"
+              }
+            },
+            "direction": "Ascending"
+          }
+        ]
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Evidencia de lotes · ingreso del periodo seleccionado'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "fedd03ad859d0f88239b",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "fact_inventario"
+              }
+            },
+            "Property": "lote_id"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "8ec47644d86ebde2e7de",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "fact_inventario"
+              }
+            },
+            "Property": "producto_id"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "78a6afe60eae1edcc833",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "fact_inventario"
+              }
+            },
+            "Property": "fecha_salida"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "6c01a42aad3bedeece5d",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "fact_inventario"
+              }
+            },
+            "Property": "fecha_vencimiento"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "dff8614c338ad3e99754",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "fact_inventario"
+              }
+            },
+            "Property": "cantidad_merma"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "97a65e18632aeec0d978",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "fact_inventario"
+              }
+            },
+            "Property": "cantidad_ingreso"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}

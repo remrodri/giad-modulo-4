@@ -1,0 +1,77 @@
+table andinalog_productos_silver
+	lineageTag: 1dc5e3ce-d4e5-455b-9a88-c37c46ad82e3
+
+	column producto_id
+		dataType: string
+		lineageTag: e56d293d-9309-4202-8a01-b455e9ff5c1f
+		summarizeBy: none
+		sourceColumn: producto_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column nombre_producto
+		dataType: string
+		lineageTag: bc86bf9f-83c3-4a60-8f1c-394f683606c2
+		summarizeBy: none
+		sourceColumn: nombre_producto
+
+		annotation SummarizationSetBy = Automatic
+
+	column categoria_logistica
+		dataType: string
+		lineageTag: 944613bd-db1d-4924-a15c-c7a9d20bc106
+		summarizeBy: none
+		sourceColumn: categoria_logistica
+
+		annotation SummarizationSetBy = Automatic
+
+	column temperatura_conservacion_requerida_c
+		dataType: int64
+		formatString: 0
+		lineageTag: 0330cdff-9f60-49e3-9484-318cdc0e7b39
+		summarizeBy: sum
+		sourceColumn: temperatura_conservacion_requerida_c
+
+		annotation SummarizationSetBy = Automatic
+
+	column tolerancia_temperatura_c
+		dataType: int64
+		formatString: 0
+		lineageTag: b04a23f5-99e6-42bb-8367-bb78e977cdba
+		summarizeBy: sum
+		sourceColumn: tolerancia_temperatura_c
+
+		annotation SummarizationSetBy = Automatic
+
+	column costo_unitario_bob
+		dataType: double
+		lineageTag: 7f04fc78-6450-425a-b22c-319a5214101d
+		summarizeBy: sum
+		sourceColumn: costo_unitario_bob
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column precio_unitario_bob
+		dataType: double
+		lineageTag: 7ffa21b1-78c6-4fec-90e0-4aecf2eb0075
+		summarizeBy: sum
+		sourceColumn: precio_unitario_bob
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition andinalog_productos_silver = m
+		mode: import
+		source =
+				let
+				  Source = Csv.Document(File.Contents("C:\GIAD\GIAD-M3_datos_sinteticos_v10_silver\andinalog_productos_silver.csv"), [Delimiter = ",", Columns = 7, Encoding = 65001, QuoteStyle = QuoteStyle.None]),
+				  #"Promoted headers" = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				  #"Changed column type" = Table.TransformColumnTypes(#"Promoted headers", {{"producto_id", type text}, {"nombre_producto", type text}, {"categoria_logistica", type text}, {"temperatura_conservacion_requerida_c", Int64.Type}, {"tolerancia_temperatura_c", Int64.Type}, {"costo_unitario_bob", type number}, {"precio_unitario_bob", type number}})
+				in
+				  #"Changed column type"
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,56 @@
+/// Ruta absoluta local a la carpeta de tablas Silver sintéticas v10
+expression RutaSilver = "C:\GIAD\GIAD-M3_datos_sinteticos_v10_silver\" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: 8bc13d61-3c8d-49b9-8e04-c3555d0ab92d
+
+	annotation PBI_NavigationStepName = Navegación
+
+	annotation PBI_ResultType = Text
+
+expression Excepciones_sin_correspondencia =
+		let
+		    // 1. IoT vs Productos
+		    IoT_Sin_Producto = Table.NestedJoin(
+		        andinalog_iot_telemetry_silver, {"producto_id"},
+		        andinalog_productos_silver, {"producto_id"},
+		        "Prod",
+		        JoinKind.LeftAnti
+		    ),
+		    Count_IoT_Prod = Table.RowCount(IoT_Sin_Producto),
+		
+		    // 2. IoT vs Flota
+		    IoT_Sin_Camion = Table.NestedJoin(
+		        andinalog_iot_telemetry_silver, {"camion_id"},
+		        andinalog_flota_silver, {"camion_id"},
+		        "Flota",
+		        JoinKind.LeftAnti
+		    ),
+		    Count_IoT_Camion = Table.RowCount(IoT_Sin_Camion),
+		
+		    // 3. Inventario vs Productos
+		    Inv_Sin_Producto = Table.NestedJoin(
+		        andinalog_inventory_tracking_silver, {"producto_id"},
+		        andinalog_productos_silver, {"producto_id"},
+		        "Prod",
+		        JoinKind.LeftAnti
+		    ),
+		    Count_Inv_Prod = Table.RowCount(Inv_Sin_Producto),
+		
+		    // Tabla consolidada de excepciones
+		    Tabla_Excepciones = #table(
+		        {"origen", "clave", "conteo_huerfanos"},
+		        {
+		            {"IoT - Producto", "producto_id", Count_IoT_Prod},
+		            {"IoT - Camión", "camion_id", Count_IoT_Camion},
+		            {"Inventario - Producto", "producto_id", Count_Inv_Prod}
+		        }
+		    ),
+		    // Filtrar solo las que tengan huérfanos (> 0)
+		    Excepciones_Filtradas = Table.SelectRows(Tabla_Excepciones, each [conteo_huerfanos] > 0)
+		in
+		    Excepciones_Filtradas
+	lineageTag: 87147574-d2ee-4b2f-b2a4-3b8ef2c5f26b
+
+	annotation PBI_NavigationStepName = Navegación
+
+	annotation PBI_ResultType = Table
+

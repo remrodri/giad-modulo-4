@@ -1,0 +1,178 @@
+{
+  "version": "1.1.0",
+  "diagrams": [
+    {
+      "ordinal": 0,
+      "scrollPosition": {
+        "x": 3.0168499032886982,
+        "y": 0
+      },
+      "nodes": [
+        {
+          "location": {
+            "x": 0,
+            "y": 0.21451560812630532
+          },
+          "nodeIndex": "andinalog_flota_silver",
+          "nodeLineageTag": "1ba85a2b-42b5-4d01-ac96-a9406cc40e7e",
+          "size": {
+            "height": 224,
+            "width": 234
+          },
+          "zIndex": 5
+        },
+        {
+          "location": {
+            "x": 5.6058468207030074,
+            "y": 460.01371328655347
+          },
+          "nodeIndex": "andinalog_inventory_tracking_silver",
+          "nodeLineageTag": "b303e8b5-d46d-41d3-a4d3-93d7a8c0cd42",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 3
+        },
+        {
+          "location": {
+            "x": 435.702015031409,
+            "y": 0
+          },
+          "nodeIndex": "andinalog_iot_telemetry_silver",
+          "nodeLineageTag": "b4776758-0645-4749-8f20-c8d795b47e81",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 4
+        },
+        {
+          "location": {
+            "x": 408.01693180032169,
+            "y": 509.55826993350615
+          },
+          "nodeIndex": "andinalog_productos_silver",
+          "nodeLineageTag": "582621df-d377-433b-b4d0-15da74dfdbaa",
+          "size": {
+            "height": 248,
+            "width": 234
+          },
+          "zIndex": 6
+        },
+        {
+          "location": {
+            "x": 922.97782081328569,
+            "y": 579.64456126069115
+          },
+          "nodeIndex": "andinalog_warehouse_costs_silver",
+          "nodeLineageTag": "b4a7b79a-34c3-4fc4-b267-8b9ae5d5e004",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 9
+        },
+        {
+          "location": {
+            "x": 1074.2469511177228,
+            "y": 348.3550421922609
+          },
+          "nodeIndex": "dim_centro",
+          "nodeLineageTag": "d75630bd-a40d-4fd9-b75b-594e40d497ce",
+          "size": {
+            "height": 104,
+            "width": 234
+          },
+          "zIndex": 8
+        },
+        {
+          "location": {
+            "x": 930.71753584837029,
+            "y": 0
+          },
+          "nodeIndex": "dim_fecha",
+          "nodeLineageTag": "a54be56e-358f-4f87-8227-bfb2f05ea797",
+          "size": {
+            "height": 248,
+            "width": 234
+          },
+          "zIndex": 7
+        },
+        {
+          "location": {
+            "x": 1376.5682820318284,
+            "y": 0
+          },
+          "nodeIndex": "KPI tendencia S09",
+          "nodeLineageTag": "88717c34-d350-4e1a-9dd2-92a84c4d68af",
+          "size": {
+            "height": 152,
+            "width": 234
+          },
+          "zIndex": 1
+        },
+        {
+          "location": {
+            "x": 1375.8829862895718,
+            "y": 182.67162494325083
+          },
+          "nodeIndex": "Umbral Variacion",
+          "nodeLineageTag": "59e789f0-b089-4d3e-9261-13da3e198e2b",
+          "size": {
+            "height": 160.62134487118863,
+            "width": 234
+          },
+          "zIndex": 2
+        },
+        {
+          "location": {
+            "x": 1376.6070236945541,
+            "y": 370.19560651990116
+          },
+          "nodeIndex": "usuarios_rls",
+          "nodeLineageTag": "d08b7a25-6052-4854-8e86-ab54d5bf150f",
+          "size": {
+            "height": 152,
+            "width": 234
+          },
+          "zIndex": 10
+        },
+        {
+          "location": {
+            "x": 1374.5123948050586,
+            "y": 578.01024099222991
+          },
+          "nodeIndex": "Dias Maximo Refrigerados",
+          "nodeLineageTag": "b649f6bd-7007-45b3-9f71-ea3326426362",
+          "size": {
+            "height": 145,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 2494.2469511177228,
+            "y": 325.82228063034557
+          },
+          "nodeIndex": "Reglas de alerta termica",
+          "nodeLineageTag": "0b55dabc-9ac7-4c93-a7c6-a3e4b328a301",
+          "size": {
+            "height": 128,
+            "width": 234
+          },
+          "zIndex": 0
+        }
+      ],
+      "name": "All tables",
+      "zoomValue": 79.553182037699912,
+      "pinKeyFieldsToTop": false,
+      "showExtraHeaderInfo": false,
+      "hideKeyFieldsWhenCollapsed": false,
+      "tablesLocked": false
+    }
+  ],
+  "selectedDiagram": "All tables",
+  "defaultDiagram": "All tables"
+}

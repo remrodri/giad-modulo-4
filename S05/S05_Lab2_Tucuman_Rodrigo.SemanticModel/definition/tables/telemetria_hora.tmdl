@@ -1,0 +1,70 @@
+table telemetria_hora
+	lineageTag: f37daa05-de5a-451f-ba3b-f5bf87d30425
+
+	column id_activo
+		dataType: string
+		lineageTag: f3f00aef-7e87-4314-a9fa-06a686c79d31
+		summarizeBy: none
+		sourceColumn: id_activo
+
+		annotation SummarizationSetBy = Automatic
+
+	column inicio_hora
+		dataType: string
+		lineageTag: b1b049c0-1c35-4936-8287-bf71c74b3a9e
+		summarizeBy: none
+		sourceColumn: inicio_hora
+
+		annotation SummarizationSetBy = Automatic
+
+	column temp_max
+		dataType: double
+		lineageTag: c71b6dc8-33d0-445f-afff-43515b39c6bf
+		summarizeBy: sum
+		sourceColumn: temp_max
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column temp_prom
+		dataType: double
+		lineageTag: 9b7f8025-520b-4bb7-beb0-5d61ef1f0795
+		summarizeBy: sum
+		sourceColumn: temp_prom
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column lecturas_validas
+		dataType: double
+		lineageTag: 7329afa5-cf20-4e9c-8fd5-98304a075716
+		summarizeBy: sum
+		sourceColumn: lecturas_validas
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition telemetria_hora = m
+		mode: import
+		source =
+				let
+				  Source = telemetria,
+				  #"Added custom" = Table.AddColumn(Source, "inicio_hora", each DateTime.From(
+				    Date.From([fecha_hora])
+				) + #duration(
+				    0,
+				    Time.Hour(Time.From([fecha_hora])),
+				    0,
+				    0
+				)),
+				  #"Added custom 1" = Table.AddColumn(#"Added custom", "lectura_valida", each if [temperatura_c] = null then 0 else 1),
+				  #"Changed column type" = Table.TransformColumnTypes(#"Added custom 1", {{"lectura_valida", Int64.Type}}),
+				  #"Grouped rows" = Table.Group(#"Changed column type", {"id_activo", "inicio_hora"}, {{"temp_max", each List.Max([temperatura_c]), type nullable number}, {"temp_prom", each List.Average([temperatura_c]), type nullable number}, {"lecturas_validas", each List.Sum([lectura_valida]), type nullable number}})
+				in
+				  #"Grouped rows"
+
+	annotation PBI_ResultType = Table
+

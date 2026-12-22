@@ -1,0 +1,77 @@
+table dim_producto
+	lineageTag: 10327a15-c263-4318-87ee-29a519166f68
+
+	column producto_id
+		dataType: string
+		lineageTag: 47f5546e-a996-4489-a21b-62f70aa5c4e3
+		summarizeBy: none
+		sourceColumn: producto_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column nombre_producto
+		dataType: string
+		lineageTag: 16c2dd2c-2c8c-41c4-b0b8-de4361e2e8c2
+		summarizeBy: none
+		sourceColumn: nombre_producto
+
+		annotation SummarizationSetBy = Automatic
+
+	column categoria_logistica
+		dataType: string
+		lineageTag: 7f6ea4f1-d749-48d7-8ccc-2f3f5d7064c6
+		summarizeBy: none
+		sourceColumn: categoria_logistica
+
+		annotation SummarizationSetBy = Automatic
+
+	column temperatura_conservacion_requerida_c
+		dataType: int64
+		formatString: 0
+		lineageTag: f1b2fcd6-2f87-4169-8c0a-c07515bbb931
+		summarizeBy: sum
+		sourceColumn: temperatura_conservacion_requerida_c
+
+		annotation SummarizationSetBy = Automatic
+
+	column tolerancia_temperatura_c
+		dataType: int64
+		formatString: 0
+		lineageTag: 26fcacb0-0f15-47a6-bce9-bd8254523e0d
+		summarizeBy: sum
+		sourceColumn: tolerancia_temperatura_c
+
+		annotation SummarizationSetBy = Automatic
+
+	column costo_unitario_bob
+		dataType: double
+		lineageTag: 2daa47f9-ca62-425e-ab7e-a0e62817ed14
+		summarizeBy: sum
+		sourceColumn: costo_unitario_bob
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column precio_unitario_bob
+		dataType: double
+		lineageTag: 456f80fe-502c-4e7a-ba92-23b433bee996
+		summarizeBy: sum
+		sourceColumn: precio_unitario_bob
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition dim_producto = m
+		mode: import
+		source =
+				let
+				    Origen = andinalog_productos_silver
+				in
+				    Origen
+
+	annotation PBI_NavigationStepName = Navegación
+
+	annotation PBI_ResultType = Table
+

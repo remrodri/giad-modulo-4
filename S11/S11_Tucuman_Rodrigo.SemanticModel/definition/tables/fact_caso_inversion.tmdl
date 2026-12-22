@@ -1,0 +1,109 @@
+table fact_caso_inversion
+	lineageTag: e24699ef-f42d-5b62-bab1-100c392476ab
+
+	column caso_id
+		dataType: string
+		lineageTag: e74cf291-c903-590f-9454-72156c00c455
+		summarizeBy: none
+		sourceColumn: caso_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column descripcion
+		dataType: string
+		lineageTag: c0b2f5b2-e519-5089-8e20-d0903f7bda66
+		summarizeBy: none
+		sourceColumn: descripcion
+
+		annotation SummarizationSetBy = Automatic
+
+	column id_activo
+		dataType: string
+		lineageTag: 585c6099-8c21-5fbe-b769-12b8900361c9
+		summarizeBy: none
+		sourceColumn: id_activo
+
+		annotation SummarizationSetBy = Automatic
+
+	column inversion_usd
+		dataType: int64
+		formatString: 0
+		lineageTag: fc039d57-7bec-5d13-9950-77bec48dfb39
+		summarizeBy: none
+		sourceColumn: inversion_usd
+
+		annotation SummarizationSetBy = Automatic
+
+	column escenario_base_pct
+		dataType: int64
+		formatString: 0
+		lineageTag: 35d1c12c-9091-577f-9769-9ef92c99f4e4
+		summarizeBy: none
+		sourceColumn: escenario_base_pct
+
+		annotation SummarizationSetBy = Automatic
+
+	column escenario_mejorado_pct
+		dataType: int64
+		formatString: 0
+		lineageTag: 2fbd06f0-d215-5d3b-9838-f2ce525d7d1d
+		summarizeBy: none
+		sourceColumn: escenario_mejorado_pct
+
+		annotation SummarizationSetBy = Automatic
+
+	column scrap_evitado_usd
+		dataType: int64
+		formatString: 0
+		lineageTag: 9fc9550e-b4d6-55f6-89e3-98ea43db9e1f
+		summarizeBy: none
+		sourceColumn: scrap_evitado_usd
+
+		annotation SummarizationSetBy = Automatic
+
+	column paradas_evitadas_usd
+		dataType: int64
+		formatString: 0
+		lineageTag: c810fcbc-a7f0-5ef6-bfc6-841b9c8f12a4
+		summarizeBy: none
+		sourceColumn: paradas_evitadas_usd
+
+		annotation SummarizationSetBy = Automatic
+
+	column beneficio_anual_usd
+		dataType: int64
+		formatString: 0
+		lineageTag: dac8e131-b684-5317-a9f1-fcaae360ade5
+		summarizeBy: none
+		sourceColumn: beneficio_anual_usd
+
+		annotation SummarizationSetBy = Automatic
+
+	column roi_simple_pct
+		dataType: double
+		lineageTag: bcd44053-d79f-5288-9306-c7e7e20d72a0
+		summarizeBy: none
+		sourceColumn: roi_simple_pct
+
+		annotation SummarizationSetBy = Automatic
+
+	column payback_meses
+		dataType: double
+		lineageTag: 8eb34e31-f92a-5d49-a0d2-34d075a0d821
+		summarizeBy: none
+		sourceColumn: payback_meses
+
+		annotation SummarizationSetBy = Automatic
+
+	partition fact_caso_inversion = m
+		mode: import
+		source =
+				let
+				    Origen = Csv.Document(File.Contents(RutaDatos & "fact_caso_inversion.csv"), [Delimiter = ",", Columns = 11, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Encabezados = Table.PromoteHeaders(Origen, [PromoteAllScalars = true]),
+				    Tipos = Table.TransformColumnTypes(Encabezados, {{"caso_id", type text}, {"descripcion", type text}, {"id_activo", type text}, {"inversion_usd", Int64.Type}, {"escenario_base_pct", Int64.Type}, {"escenario_mejorado_pct", Int64.Type}, {"scrap_evitado_usd", Int64.Type}, {"paradas_evitadas_usd", Int64.Type}, {"beneficio_anual_usd", Int64.Type}, {"roi_simple_pct", type number}, {"payback_meses", type number}}, "en-US")
+				in
+				    Tipos
+
+	annotation PBI_ResultType = Table
+

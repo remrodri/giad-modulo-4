@@ -1,0 +1,45 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "s10decisionrecomendacion20261021",
+  "position": {
+    "x": 70,
+    "y": 555,
+    "z": 5000,
+    "height": 80,
+    "width": 1710,
+    "tabOrder": 1000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Decisión: PILOTO con la regla combinada. ",
+                    "textStyle": {
+                      "fontWeight": "bold",
+                      "fontSize": "14pt",
+                      "color": "#16324f"
+                    }
+                  },
+                  {
+                    "value": "La variación >0,5 °C/30 min es débil (36,7% de precisión; 18,5% de cobertura). La desviación actual logra 90% y 81%; combinarlas alcanza 69% y 91%. Validar alertas atendidas y falsos positivos. Su valor es calidad y cumplimiento, no reducción de merma.",
+                    "textStyle": {
+                      "fontSize": "12pt",
+                      "color": "#333333"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

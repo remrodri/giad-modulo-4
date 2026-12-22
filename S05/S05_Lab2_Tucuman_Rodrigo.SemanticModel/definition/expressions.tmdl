@@ -1,0 +1,57 @@
+expression RutaCrudo = "C:\GIAD\AceriaAndina_v3\crudo\" meta [IsParameterQuery = true, Type = "Text", IsParameterQueryRequired = true]
+	lineageTag: bcc76008-d610-5ab0-a66d-b0a1a4667e60
+
+	annotation PBI_ResultType = Text
+
+expression exc_ordenes_sin_activo =
+		let
+		  Source = fact_ordenes_silver,
+		  #"Merged queries" = Table.NestedJoin(Source, {"id_activo"}, catalogo_activos, {"id_activo_erp"}, "catalogo_activos", JoinKind.LeftAnti),
+		  #"Removed columns" = Table.RemoveColumns(#"Merged queries", {"catalogo_activos"})
+		in
+		  #"Removed columns"
+	lineageTag: 14e8a445-71f7-477a-b3e8-499afb4e5d3e
+
+	annotation PBI_ResultType = Table
+
+expression mapa_tecnicos_aux =
+		let
+		  Source = Excel.Workbook(File.Contents("C:\GIAD\Custodia\mapa_tecnicos_custodia.xlsx"), null, true),
+		  #"Navigation 1" = Source{[Item = "Sheet1", Kind = "Sheet"]}[Data],
+		  #"Changed column type" = Table.TransformColumnTypes(#"Navigation 1", {{"Column1", type text}, {"Column2", type text}}, "en-US"),
+		  #"Promoted headers" = Table.PromoteHeaders(#"Changed column type", [PromoteAllScalars = true])
+		in
+		  #"Promoted headers"
+	lineageTag: a1d53b08-c477-4239-a4d3-1d4d23161dc9
+
+	annotation PBI_ResultType = Table
+
+expression produccion =
+		let
+		    Origen = Folder.Files(RutaCrudo & "produccion"),
+		    SoloCsv = Table.SelectRows(Origen, each [Extension] = ".csv"),
+		    Leidas = Table.AddColumn(SoloCsv, "Datos", each Table.RenameColumns(Table.PromoteHeaders(Csv.Document([Content], [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]), [PromoteAllScalars = true]), {{"minutos_paro", "minutos_parada"}}, MissingField.Ignore)),
+		    Seleccion = Table.SelectColumns(Leidas, {"Name", "Datos"}),
+		    Archivo = Table.RenameColumns(Seleccion, {{"Name", "archivo_origen"}}),
+		    Anexada = Table.ExpandTableColumn(Archivo, "Datos", {"fecha", "turno", "horario_turno", "id_activo", "nombre_activo", "area", "etapa", "supervisor", "minutos_planificados", "minutos_parada", "ciclo_ideal_min_unidad", "unidades_totales", "unidades_buenas", "unidades_rechazadas", "peso_unidad_t", "toneladas_buenas"}),
+		    TiposFecha = Table.TransformColumnTypes(Anexada, {{"fecha", type date}}, "es-BO"),
+		    Tipos = Table.TransformColumnTypes(TiposFecha, {{"turno", type text}, {"horario_turno", type text}, {"id_activo", type text}, {"nombre_activo", type text}, {"area", type text}, {"etapa", type text}, {"supervisor", type text}, {"minutos_planificados", Int64.Type}, {"minutos_parada", Int64.Type}, {"ciclo_ideal_min_unidad", type number}, {"unidades_totales", Int64.Type}, {"unidades_buenas", Int64.Type}, {"unidades_rechazadas", Int64.Type}, {"peso_unidad_t", type number}, {"toneladas_buenas", type number}}, "en-US"),
+		    CodigoNormalizado = Table.TransformColumns(Tipos, {{"id_activo", each Text.Replace(Text.Upper(Text.Trim(_)), " ", "-"), type text}}),
+		    SinDuplicados = Table.Distinct(CodigoNormalizado),
+		    Calidad = Table.AddColumn(SinDuplicados, "calidad_fila", each if [unidades_totales] = null then "Revisar: unidades vacías" else if [minutos_parada] > 480 then "Revisar: parada mayor a 480" else "OK", type text)
+		in
+		    Calidad
+	lineageTag: c0073201-6824-43e6-b71b-8716cb37067f
+
+	annotation PBI_ResultType = Table
+
+expression verificacion_total_produccion =
+		let
+		  Source = produccion_dia_activo,
+		  #"Calculated sum" = List.Sum(Source[toneladas_buenas_total])
+		in
+		  #"Calculated sum"
+	lineageTag: 7588cd1c-2146-46be-ae7e-8d5d8ef59a32
+
+	annotation PBI_ResultType = Number
+

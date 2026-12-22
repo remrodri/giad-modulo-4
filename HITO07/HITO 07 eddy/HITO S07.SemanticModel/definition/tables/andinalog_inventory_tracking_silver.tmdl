@@ -1,0 +1,195 @@
+table andinalog_inventory_tracking_silver
+	lineageTag: 4acbc8ce-d456-41ba-9226-831fe02ce875
+
+	column movimiento_id
+		dataType: string
+		lineageTag: b3737af3-3daf-4e16-addf-f416998c32ae
+		summarizeBy: none
+		sourceColumn: movimiento_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column lote_id
+		dataType: string
+		lineageTag: 72bd4076-6354-44c0-bb05-f6a70273217e
+		summarizeBy: none
+		sourceColumn: lote_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column producto_id
+		dataType: string
+		lineageTag: 6888552a-201c-46d4-8a1a-36a6bf21416c
+		summarizeBy: none
+		sourceColumn: producto_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column centro_distribucion
+		dataType: string
+		lineageTag: 5b15a93a-1209-4b0a-92d0-53dc11fe49df
+		summarizeBy: none
+		sourceColumn: centro_distribucion
+
+		annotation SummarizationSetBy = Automatic
+
+	column fecha_ingreso
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 87689b4e-e1e1-424f-983b-b5364252c2fd
+		summarizeBy: none
+		sourceColumn: fecha_ingreso
+
+		annotation SummarizationSetBy = Automatic
+
+	column fecha_salida
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: aeb8e4ca-f2db-44e1-9a7e-9843ffb6cb79
+		summarizeBy: none
+		sourceColumn: fecha_salida
+
+		annotation SummarizationSetBy = Automatic
+
+	column fecha_vencimiento
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 8479f137-0c56-4035-96d2-bf0c98ee0dcc
+		summarizeBy: none
+		sourceColumn: fecha_vencimiento
+
+		annotation SummarizationSetBy = Automatic
+
+	column cantidad_ingreso
+		dataType: int64
+		formatString: 0
+		lineageTag: 669c3681-4814-4f0a-96b1-0dacf8e64c80
+		summarizeBy: sum
+		sourceColumn: cantidad_ingreso
+
+		annotation SummarizationSetBy = Automatic
+
+	column cantidad_salida
+		dataType: int64
+		formatString: 0
+		lineageTag: fb592f44-db9e-43f9-9f25-733a8a0285f5
+		summarizeBy: sum
+		sourceColumn: cantidad_salida
+
+		annotation SummarizationSetBy = Automatic
+
+	column cantidad_merma
+		dataType: int64
+		formatString: 0
+		lineageTag: 62b98607-b13b-479f-a073-ae896c641a7d
+		summarizeBy: sum
+		sourceColumn: cantidad_merma
+
+		annotation SummarizationSetBy = Automatic
+
+	column dias_en_almacen
+		dataType: int64
+		formatString: 0
+		lineageTag: 1ad83cbf-ffc7-493b-93a0-8093b4d5b083
+		summarizeBy: sum
+		sourceColumn: dias_en_almacen
+
+		annotation SummarizationSetBy = Automatic
+
+	column costo_unitario_bob
+		dataType: double
+		lineageTag: 1ea0af64-2518-4598-9e31-792d7ec4a62c
+		summarizeBy: sum
+		sourceColumn: costo_unitario_bob
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column fecha_ingreso_dia
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 84bd04a0-7b29-4d80-8e4a-d7e1679b8bc5
+		summarizeBy: none
+		sourceColumn: fecha_ingreso_dia
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column fecha_salida_dia
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 81ff0f8c-8ae8-4ea8-bdd4-5f1306913531
+		summarizeBy: none
+		sourceColumn: fecha_salida_dia
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column fecha_vencimiento_dia
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 59042012-e273-4099-9148-c5e426c7b899
+		summarizeBy: none
+		sourceColumn: fecha_vencimiento_dia
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column dias_calendario_almacen
+		dataType: int64
+		formatString: 0
+		lineageTag: 27f2ee4c-86dd-46e4-bec5-b03b6c1d2987
+		summarizeBy: sum
+		sourceColumn: dias_calendario_almacen
+
+		annotation SummarizationSetBy = Automatic
+
+	column control_balance_inventario
+		dataType: string
+		lineageTag: be185ab1-034e-48cf-bf74-cf6f5f767f40
+		summarizeBy: none
+		sourceColumn: control_balance_inventario
+
+		annotation SummarizationSetBy = Automatic
+
+	partition andinalog_inventory_tracking_silver = m
+		mode: import
+		source =
+				let
+				    Origen = Csv.Document(File.Contents(RutaSilver & "andinalog_inventory_tracking_silver.csv"),[Delimiter=",", Columns=12, Encoding=1252, QuoteStyle=QuoteStyle.None]),
+				    #"Usar la primera fila como encabezado" = Table.PromoteHeaders(Origen, [PromoteAllScalars=true]),
+				    #"Cambiar tipo" = Table.TransformColumnTypes(#"Usar la primera fila como encabezado",{{"movimiento_id", type text}, {"lote_id", type text}, {"producto_id", type text}, {"centro_distribucion", type text}, {"fecha_ingreso", type datetime}, {"fecha_salida", type datetime}, {"fecha_vencimiento", type datetime}, {"cantidad_ingreso", Int64.Type}, {"cantidad_salida", Int64.Type}, {"cantidad_merma", Int64.Type}, {"dias_en_almacen", Int64.Type}, {"costo_unitario_bob", type number}}),
+				    #"Tipo cambiado con configuración regional" = Table.TransformColumnTypes(#"Cambiar tipo", {{"fecha_ingreso", type datetime}}, "en-US"),
+				    #"Tipo cambiado con configuración regional1" = Table.TransformColumnTypes(#"Tipo cambiado con configuración regional", {{"fecha_ingreso", type datetime}, {"fecha_salida", type datetime}, {"fecha_vencimiento", type datetime}}, "en-US"),
+				    #"4. S04_01_FechaIngresoCalendario" = Table.AddColumn(#"Tipo cambiado con configuración regional1", "fecha_ingreso_dia", each Date.From([fecha_ingreso])),
+				    #"Tipo cambiado" = Table.TransformColumnTypes(#"4. S04_01_FechaIngresoCalendario",{{"fecha_ingreso_dia", type date}}),
+				    S04_01_FechaSalidaCalendario = Table.AddColumn(#"Tipo cambiado", "fecha_salida_dia", each Date.From([fecha_salida])),
+				    #"Tipo cambiado1" = Table.TransformColumnTypes(S04_01_FechaSalidaCalendario,{{"fecha_salida_dia", type date}}),
+				    #"- S04_01_FechaVencimientoCalendario" = Table.AddColumn(#"Tipo cambiado1", "fecha_vencimiento_dia", each Date.From([fecha_vencimiento])),
+				    #"Tipo cambiado2" = Table.TransformColumnTypes(#"- S04_01_FechaVencimientoCalendario",{{"fecha_vencimiento_dia", type date}}),
+				    S04_01_DiasCalendarioAlmacen = Table.AddColumn(#"Tipo cambiado2", "dias_calendario_almacen", each Duration.Days([fecha_salida_dia] - [fecha_ingreso_dia])),
+				    #"Tipo cambiado3" = Table.TransformColumnTypes(S04_01_DiasCalendarioAlmacen,{{"dias_calendario_almacen", Int64.Type}}),
+				    S04_03_ValidarBalanceInventario = Table.AddColumn(#"Tipo cambiado3", "control_balance_inventario", each if [cantidad_ingreso] = null
+				    or [cantidad_salida] = null
+				    or [cantidad_merma] = null
+				then "REVISAR: vacío"
+				else if [cantidad_ingreso] < 0
+				    or [cantidad_salida] < 0
+				    or [cantidad_merma] < 0
+				then "REVISAR: cantidad negativa"
+				else if [cantidad_ingreso]
+				    <> [cantidad_salida] + [cantidad_merma]
+				then "REVISAR: descuadre"
+				else "OK"),
+				    #"Tipo cambiado4" = Table.TransformColumnTypes(S04_03_ValidarBalanceInventario,{{"control_balance_inventario", type text}})
+				in
+				    #"Tipo cambiado4"
+
+	annotation PBI_NavigationStepName = Navegación
+
+	annotation PBI_ResultType = Table
+

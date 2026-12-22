@@ -1,0 +1,74 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "05ccdc8eb67fdb384bdd",
+  "position": {
+    "x": 11.062496623993951,
+    "y": 0,
+    "z": 0,
+    "height": 119.47496353913466,
+    "width": 309.74990547183063,
+    "tabOrder": 0
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_iot_telemetry_silver"
+                    }
+                  },
+                  "Property": "N Viajes"
+                }
+              },
+              "queryRef": "andinalog_iot_telemetry_silver.N Viajes",
+              "nativeQueryRef": "N Viajes"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "andinalog_iot_telemetry_silver"
+                  }
+                },
+                "Property": "N Viajes"
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": true
+      }
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "302c6c22af73e5d227e5",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "andinalog_iot_telemetry_silver"
+              }
+            },
+            "Property": "N Viajes"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}

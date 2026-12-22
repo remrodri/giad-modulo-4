@@ -1,0 +1,57 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "449982c7b4324f28b3da",
+  "position": {
+    "x": 35,
+    "y": 860,
+    "z": 2000,
+    "height": 100,
+    "width": 1840,
+    "tabOrder": 2000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Los datos no muestran que las desviaciones de temperatura aumenten la merma. La merma fue de 7,57 % en los lotes relacionados con viajes con desviación y de 7,59 % en los demás. Por ello, las alertas térmicas deben justificarse por protección de la calidad y cumplimiento, no por una reducción económica de la merma.",
+                    "textStyle": {
+                      "fontSize": "14pt"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Conclusión sobre la merma'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "dfa92ef9b6288931d703",
+  "position": {
+    "x": 4.666666666666667,
+    "y": 10,
+    "z": 0,
+    "height": 280,
+    "width": 390,
+    "tabOrder": 0
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_eventos_parada"
+                    }
+                  },
+                  "Property": "evento_id"
+                }
+              },
+              "queryRef": "fact_eventos_parada.evento_id",
+              "nativeQueryRef": "evento_id"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_eventos_parada"
+                    }
+                  },
+                  "Property": "fecha"
+                }
+              },
+              "queryRef": "fact_eventos_parada.fecha",
+              "nativeQueryRef": "fecha"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_eventos_parada"
+                    }
+                  },
+                  "Property": "turno"
+                }
+              },
+              "queryRef": "fact_eventos_parada.turno",
+              "nativeQueryRef": "turno"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_eventos_parada"
+                    }
+                  },
+                  "Property": "senal"
+                }
+              },
+              "queryRef": "fact_eventos_parada.senal",
+              "nativeQueryRef": "senal"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_eventos_parada"
+                    }
+                  },
+                  "Property": "duracion_min"
+                }
+              },
+              "queryRef": "fact_eventos_parada.duracion_min",
+              "nativeQueryRef": "duracion_min"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "e0abaabec8ae53866504",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "fact_eventos_parada"
+              }
+            },
+            "Property": "evento_id"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "5be89330d6b9aab3f98b",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "fact_eventos_parada"
+              }
+            },
+            "Property": "fecha"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "e589209265ee371a4c25",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "fact_eventos_parada"
+              }
+            },
+            "Property": "turno"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "4a6dc4eee1096f3a4f46",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "fact_eventos_parada"
+              }
+            },
+            "Property": "senal"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "90664be74fea2dab3e80",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "fact_eventos_parada"
+              }
+            },
+            "Property": "duracion_min"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}

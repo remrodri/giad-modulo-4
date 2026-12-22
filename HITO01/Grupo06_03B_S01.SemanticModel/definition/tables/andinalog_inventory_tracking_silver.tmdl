@@ -1,0 +1,120 @@
+table andinalog_inventory_tracking_silver
+	lineageTag: 8aac8834-d4db-4b16-9ae7-70964c560be3
+
+	column movimiento_id
+		dataType: string
+		lineageTag: 7ec45549-ef0e-46a3-be5d-f1a6c10ba5b1
+		summarizeBy: none
+		sourceColumn: movimiento_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column lote_id
+		dataType: string
+		lineageTag: e6152720-a81d-42aa-868a-eb5e86af48e6
+		summarizeBy: none
+		sourceColumn: lote_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column producto_id
+		dataType: string
+		lineageTag: c48d8f4e-e30f-46e6-8609-3dd2e6be7246
+		summarizeBy: none
+		sourceColumn: producto_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column centro_distribucion
+		dataType: string
+		lineageTag: c113a48d-d6b4-4f15-bfca-f2c7a25c5e3d
+		summarizeBy: none
+		sourceColumn: centro_distribucion
+
+		annotation SummarizationSetBy = Automatic
+
+	column fecha_ingreso
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 874b53ad-2975-487f-9a56-e8943739fd49
+		summarizeBy: none
+		sourceColumn: fecha_ingreso
+
+		annotation SummarizationSetBy = Automatic
+
+	column fecha_salida
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 18413a74-ac18-42a6-9f77-4cb25325ab2e
+		summarizeBy: none
+		sourceColumn: fecha_salida
+
+		annotation SummarizationSetBy = Automatic
+
+	column fecha_vencimiento
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 7f469852-6d64-4332-abee-492849ece45d
+		summarizeBy: none
+		sourceColumn: fecha_vencimiento
+
+		annotation SummarizationSetBy = Automatic
+
+	column cantidad_ingreso
+		dataType: int64
+		formatString: 0
+		lineageTag: 180689c8-bbab-4dc4-b395-3cee9420cc96
+		summarizeBy: sum
+		sourceColumn: cantidad_ingreso
+
+		annotation SummarizationSetBy = Automatic
+
+	column cantidad_salida
+		dataType: int64
+		formatString: 0
+		lineageTag: f895aaa0-444f-4f42-9686-fd44754a0701
+		summarizeBy: sum
+		sourceColumn: cantidad_salida
+
+		annotation SummarizationSetBy = Automatic
+
+	column cantidad_merma
+		dataType: int64
+		formatString: 0
+		lineageTag: aa656bf3-d9b9-41f3-88e8-beaa55a2d6ad
+		summarizeBy: sum
+		sourceColumn: cantidad_merma
+
+		annotation SummarizationSetBy = Automatic
+
+	column dias_en_almacen
+		dataType: int64
+		formatString: 0
+		lineageTag: cb03af92-c3e1-4cd0-8112-b3b7ac5f0bd1
+		summarizeBy: sum
+		sourceColumn: dias_en_almacen
+
+		annotation SummarizationSetBy = Automatic
+
+	column costo_unitario_bob
+		dataType: double
+		lineageTag: 61427d9d-922c-4332-b812-e171ecd4cbbc
+		summarizeBy: sum
+		sourceColumn: costo_unitario_bob
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition andinalog_inventory_tracking_silver = m
+		mode: import
+		source =
+				let
+				  Source = Csv.Document(File.Contents("C:\GIAD\GIAD-M3_datos_sinteticos_v10_silver\andinalog_inventory_tracking_silver.csv"), [Delimiter = ",", Columns = 12, QuoteStyle = QuoteStyle.None]),
+				  #"Promoted headers" = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				  #"Changed column type" = Table.TransformColumnTypes(#"Promoted headers", {{"movimiento_id", type text}, {"lote_id", type text}, {"producto_id", type text}, {"centro_distribucion", type text}, {"fecha_ingreso", type datetime}, {"fecha_salida", type datetime}, {"fecha_vencimiento", type datetime}, {"cantidad_ingreso", Int64.Type}, {"cantidad_salida", Int64.Type}, {"cantidad_merma", Int64.Type}, {"dias_en_almacen", Int64.Type}, {"costo_unitario_bob", type number}})
+				in
+				  #"Changed column type"
+
+	annotation PBI_ResultType = Table
+

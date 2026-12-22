@@ -1,0 +1,108 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "3bd0dba34f564eaa9100",
+  "position": {
+    "x": 30,
+    "y": 670,
+    "z": 2,
+    "height": 400,
+    "width": 920,
+    "tabOrder": 2
+  },
+  "visual": {
+    "visualType": "pivotTable",
+    "query": {
+      "queryState": {
+        "Rows": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_flota_silver"
+                    }
+                  },
+                  "Property": "tipo_camion"
+                }
+              },
+              "queryRef": "andinalog_flota_silver.tipo_camion",
+              "nativeQueryRef": "tipo_camion",
+              "active": true
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_flota_silver"
+                    }
+                  },
+                  "Property": "camion_id"
+                }
+              },
+              "queryRef": "andinalog_flota_silver.camion_id",
+              "nativeQueryRef": "camion_id",
+              "active": true
+            }
+          ]
+        },
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_iot_telemetry_silver"
+                    }
+                  },
+                  "Property": "N Viajes"
+                }
+              },
+              "queryRef": "andinalog_iot_telemetry_silver.N Viajes",
+              "nativeQueryRef": "N Viajes"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_iot_telemetry_silver"
+                    }
+                  },
+                  "Property": "Lecturas"
+                }
+              },
+              "queryRef": "andinalog_iot_telemetry_silver.Lecturas",
+              "nativeQueryRef": "Lecturas"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Prueba de filtro por camion'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

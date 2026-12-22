@@ -1,0 +1,99 @@
+table fact_ordenes_silver
+	lineageTag: 74cd4fc7-d8d4-4885-b36e-707b28462a14
+
+	column id_orden
+		dataType: string
+		lineageTag: 7042a8e2-791f-4ce7-a52a-f7569d197c7e
+		summarizeBy: none
+		sourceColumn: id_orden
+
+		annotation SummarizationSetBy = Automatic
+
+	column id_activo
+		dataType: string
+		lineageTag: 2667bfb1-7eab-4f24-9e9a-0137b83dae07
+		summarizeBy: none
+		sourceColumn: id_activo
+
+		annotation SummarizationSetBy = Automatic
+
+	column fecha_apertura
+		dataType: string
+		lineageTag: 9aa5c913-fbc6-408a-af0a-0b623abe60f0
+		summarizeBy: none
+		sourceColumn: fecha_apertura
+
+		annotation SummarizationSetBy = Automatic
+
+	column fecha_cierre
+		dataType: string
+		lineageTag: 5a920741-ee0d-4c54-85b9-95871395365a
+		summarizeBy: none
+		sourceColumn: fecha_cierre
+
+		annotation SummarizationSetBy = Automatic
+
+	column tipo_orden
+		dataType: string
+		lineageTag: fe67fc0d-0fdd-446f-939c-89bd941e53a6
+		summarizeBy: none
+		sourceColumn: tipo_orden
+
+		annotation SummarizationSetBy = Automatic
+
+	column estado
+		dataType: string
+		lineageTag: 55dc6dfa-15d4-459f-903d-23b8312d0f90
+		summarizeBy: none
+		sourceColumn: estado
+
+		annotation SummarizationSetBy = Automatic
+
+	column horas_parada
+		dataType: double
+		lineageTag: 6990aa6f-96c5-41f6-98d4-ecfedc8a2439
+		summarizeBy: sum
+		sourceColumn: horas_parada
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column tarifa_hora_bs
+		dataType: int64
+		formatString: 0
+		lineageTag: b49f378c-7e4b-4a78-93c9-03e2b3c14bfe
+		summarizeBy: sum
+		sourceColumn: tarifa_hora_bs
+
+		annotation SummarizationSetBy = Automatic
+
+	column costo_bs
+		dataType: int64
+		formatString: 0
+		lineageTag: 6ce76062-6f48-4ea7-95cf-2227ead8b6a6
+		summarizeBy: sum
+		sourceColumn: costo_bs
+
+		annotation SummarizationSetBy = Automatic
+
+	column responsable
+		dataType: string
+		lineageTag: 2a9fc93f-8b49-4213-84fe-b02ccf362e52
+		summarizeBy: none
+		sourceColumn: responsable
+
+		annotation SummarizationSetBy = Automatic
+
+	partition fact_ordenes_silver = m
+		mode: import
+		source =
+				let
+				  Source = Csv.Document(File.Contents(RutaCrudo & "fact_ordenes_silver.csv"), [Delimiter = ",", Columns = 10, QuoteStyle = QuoteStyle.None]),
+				  #"Promoted headers" = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				  #"Changed column type" = Table.TransformColumnTypes(#"Promoted headers", {{"id_orden", type text}, {"id_activo", type text}, {"fecha_apertura", type text}, {"fecha_cierre", type text}, {"tipo_orden", type text}, {"estado", type text}, {"horas_parada", type number}, {"tarifa_hora_bs", Int64.Type}, {"costo_bs", Int64.Type}, {"responsable", type text}})
+				in
+				  #"Changed column type"
+
+	annotation PBI_ResultType = Table
+

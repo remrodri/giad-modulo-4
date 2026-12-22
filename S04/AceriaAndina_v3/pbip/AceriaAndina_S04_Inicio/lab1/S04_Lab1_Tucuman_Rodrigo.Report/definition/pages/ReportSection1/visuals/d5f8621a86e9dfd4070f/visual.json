@@ -1,0 +1,115 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "d5f8621a86e9dfd4070f",
+  "position": {
+    "x": 68.196721311475414,
+    "y": 117.50819672131148,
+    "z": 0,
+    "height": 144.35331230283913,
+    "width": 317.98107255520506,
+    "tabOrder": 0
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "catalogo_activos"
+                    }
+                  },
+                  "Property": "nombre_activo"
+                }
+              },
+              "queryRef": "catalogo_activos.nombre_activo",
+              "nativeQueryRef": "nombre_activo"
+            },
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "produccion"
+                        }
+                      },
+                      "Property": "minutos_parada"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "Sum(produccion.minutos_parada)",
+              "nativeQueryRef": "minutos_parada"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Aggregation": {
+                "Expression": {
+                  "Column": {
+                    "Expression": {
+                      "SourceRef": {
+                        "Entity": "produccion"
+                      }
+                    },
+                    "Property": "minutos_parada"
+                  }
+                },
+                "Function": 0
+              }
+            },
+            "direction": "Ascending"
+          }
+        ]
+      }
+    }
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "af8f72568d9813fd507e",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "catalogo_activos"
+              }
+            },
+            "Property": "nombre_activo"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "dc714a5838088e4bfa54",
+        "field": {
+          "Aggregation": {
+            "Expression": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "produccion"
+                  }
+                },
+                "Property": "minutos_parada"
+              }
+            },
+            "Function": 0
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}

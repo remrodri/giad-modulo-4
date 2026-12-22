@@ -1,0 +1,373 @@
+fecha,turno,horario_turno,id_activo,nombre_activo,area,etapa,supervisor,minutos_planificados,minutos_parada,ciclo_ideal_min_unidad,unidades_totales,unidades_buenas,unidades_rechazadas,peso_unidad_t,toneladas_buenas
+01/01/2026,A,06:00-14:00,COMP-03,Colada Continua 01,Colada,Colada,Hernán Villca Rojas,480,77,3.55,105,99,6,0.6,59.4
+01/01/2026,B,14:00-22:00,COMP-03,Colada Continua 01,Colada,Colada,Mónica Aguilar Soria,480,22,3.55,117,113,4,0.6,67.8
+01/01/2026,C,22:00-06:00,COMP-03,Colada Continua 01,Colada,Colada,Julio Mamani Terrazas,480,50,3.55,107,102,5,0.6,61.2
+01/01/2026,A,06:00-14:00,COMP-04,Línea de Laminación 1,Laminación,Laminación,Wilson Ticona Paz,480,77,0.8,460,435,25,0.14,60.9
+01/01/2026,B,14:00-22:00,COMP-04,Línea de Laminación 1,Laminación,Laminación,Sandra Loayza Vega,480,41,0.8,494,470,24,0.14,65.8
+01/01/2026,C,22:00-06:00,COMP-04,Línea de Laminación 1,Laminación,Laminación,Marco Antezana Ríos,480,73,0.8,464,444,20,0.14,62.16
+01/01/2026,A,06:00-14:00,COMP-05,Colada Continua 02,Colada,Colada,Carla Fernández Ugarte,480,79,3.55,99,94,5,0.6,56.4
+01/01/2026,B,14:00-22:00,COMP-05,Colada Continua 02,Colada,Colada,Óscar Condori Lima,480,38,3.55,111,107,4,0.6,64.2
+01/01/2026,C,22:00-06:00,COMP-05,Colada Continua 02,Colada,Colada,Paola Gutiérrez Arce,480,56,3.55,111,106,5,0.6,63.6
+01/01/2026,A,06:00-14:00,COMP-07,Línea de Laminación 2,Laminación,Laminación,Elena Quiroga Salinas,480,17,0.9,475,460,15,0.14,64.4
+01/01/2026,B,14:00-22:00,COMP-07,Línea de Laminación 2,Laminación,Laminación,Rubén Chambi Tórrez,480,46,0.9,424,413,11,0.14,57.82
+01/01/2026,C,22:00-06:00,COMP-07,Línea de Laminación 2,Laminación,Laminación,Gabriela Rocha Medina,480,43,0.9,431,418,13,0.14,58.52
+02/01/2026,A,06:00-14:00,COMP-03,Colada Continua 01,Colada,Colada,Hernán Villca Rojas,480,48,3.55,109,104,5,0.6,62.4
+02/01/2026,B,14:00-22:00,COMP-03,Colada Continua 01,Colada,Colada,Mónica Aguilar Soria,480,40,3.55,113,109,4,0.6,65.4
+02/01/2026,C,22:00-06:00,COMP-03,Colada Continua 01,Colada,Colada,Julio Mamani Terrazas,480,88,3.55,102,97,5,0.6,58.2
+02/01/2026,A,06:00-14:00,COMP-04,Línea de Laminación 1,Laminación,Laminación,Wilson Ticona Paz,480,48,0.8,496,475,21,0.14,66.5
+02/01/2026,B,14:00-22:00,COMP-04,Línea de Laminación 1,Laminación,Laminación,Sandra Loayza Vega,480,82,0.8,456,438,18,0.14,61.32
+02/01/2026,C,22:00-06:00,COMP-04,Línea de Laminación 1,Laminación,Laminación,Marco Antezana Ríos,480,28,0.8,522,492,30,0.14,68.88
+02/01/2026,A,06:00-14:00,COMP-05,Colada Continua 02,Colada,Colada,Carla Fernández Ugarte,480,21,3.55,116,111,5,0.6,66.6
+02/01/2026,B,14:00-22:00,COMP-05,Colada Continua 02,Colada,Colada,Óscar Condori Lima,480,33,3.55,114,108,6,0.6,64.8
+02/01/2026,C,22:00-06:00,COMP-05,Colada Continua 02,Colada,Colada,Paola Gutiérrez Arce,480,160,3.55,82,79,3,0.6,47.4
+02/01/2026,A,06:00-14:00,COMP-07,Línea de Laminación 2,Laminación,Laminación,Elena Quiroga Salinas,480,36,0.9,444,435,9,0.14,60.9
+02/01/2026,B,14:00-22:00,COMP-07,Línea de Laminación 2,Laminación,Laminación,Rubén Chambi Tórrez,480,68,0.9,425,415,10,0.14,58.1
+02/01/2026,C,22:00-06:00,COMP-07,Línea de Laminación 2,Laminación,Laminación,Gabriela Rocha Medina,480,38,0.9,443,426,17,0.14,59.64
+03/01/2026,A,06:00-14:00,COMP-03,Colada Continua 01,Colada,Colada,Hernán Villca Rojas,480,29,3.55,116,111,5,0.6,66.6
+03/01/2026,B,14:00-22:00,COMP-03,Colada Continua 01,Colada,Colada,Mónica Aguilar Soria,480,18,3.55,117,114,3,0.6,68.4
+03/01/2026,C,22:00-06:00,COMP-03,Colada Continua 01,Colada,Colada,Julio Mamani Terrazas,480,59,3.55,108,105,3,0.6,63.0
+03/01/2026,A,06:00-14:00,COMP-04,Línea de Laminación 1,Laminación,Laminación,Wilson Ticona Paz,480,23,0.8,518,496,22,0.14,69.44
+03/01/2026,B,14:00-22:00,COMP-04,Línea de Laminación 1,Laminación,Laminación,Sandra Loayza Vega,480,62,0.8,474,459,15,0.14,64.26
+03/01/2026,C,22:00-06:00,COMP-04,Línea de Laminación 1,Laminación,Laminación,Marco Antezana Ríos,480,56,0.8,469,443,26,0.14,62.02
+03/01/2026,A,06:00-14:00,COMP-05,Colada Continua 02,Colada,Colada,Carla Fernández Ugarte,480,55,3.55,110,108,2,0.6,64.8
+03/01/2026,B,14:00-22:00,COMP-05,Colada Continua 02,Colada,Colada,Óscar Condori Lima,480,39,3.55,111,107,4,0.6,64.2
+03/01/2026,C,22:00-06:00,COMP-05,Colada Continua 02,Colada,Colada,Paola Gutiérrez Arce,480,58,3.55,105,102,3,0.6,61.2
+03/01/2026,A,06:00-14:00,COMP-07,Línea de Laminación 2,Laminación,Laminación,Elena Quiroga Salinas,480,45,0.9,439,427,12,0.14,59.78
+03/01/2026,B,14:00-22:00,COMP-07,Línea de Laminación 2,Laminación,Laminación,Rubén Chambi Tórrez,480,58,0.9,415,397,18,0.14,55.58
+03/01/2026,C,22:00-06:00,COMP-07,Línea de Laminación 2,Laminación,Laminación,Gabriela Rocha Medina,480,37,0.9,442,430,12,0.14,60.2
+04/01/2026,A,06:00-14:00,COMP-03,Colada Continua 01,Colada,Colada,Hernán Villca Rojas,480,33,3.55,115,111,4,0.6,66.6
+04/01/2026,B,14:00-22:00,COMP-03,Colada Continua 01,Colada,Colada,Mónica Aguilar Soria,480,49,3.55,110,104,6,0.6,62.4
+04/01/2026,C,22:00-06:00,COMP-03,Colada Continua 01,Colada,Colada,Julio Mamani Terrazas,480,75,3.55,100,97,3,0.6,58.2
+04/01/2026,A,06:00-14:00,COMP-04,Línea de Laminación 1,Laminación,Laminación,Wilson Ticona Paz,480,35,0.8,500,482,18,0.14,67.48
+04/01/2026,B,14:00-22:00,COMP-04,Línea de Laminación 1,Laminación,Laminación,Sandra Loayza Vega,480,40,0.8,492,470,22,0.14,65.8
+04/01/2026,C,22:00-06:00,COMP-04,Línea de Laminación 1,Laminación,Laminación,Marco Antezana Ríos,480,55,0.8,469,449,20,0.14,62.86
+04/01/2026,A,06:00-14:00,COMP-05,Colada Continua 02,Colada,Colada,Carla Fernández Ugarte,480,54,3.55,113,109,4,0.6,65.4
+04/01/2026,B,14:00-22:00,COMP-05,Colada Continua 02,Colada,Colada,Óscar Condori Lima,480,32,3.55,112,109,3,0.6,65.4
+04/01/2026,C,22:00-06:00,COMP-05,Colada Continua 02,Colada,Colada,Paola Gutiérrez Arce,480,66,3.55,100,96,4,0.6,57.6
+04/01/2026,A,06:00-14:00,COMP-07,Línea de Laminación 2,Laminación,Laminación,Elena Quiroga Salinas,480,34,0.9,444,435,9,0.14,60.9
+04/01/2026,B,14:00-22:00,COMP-07,Línea de Laminación 2,Laminación,Laminación,Rubén Chambi Tórrez,480,63,0.9,423,415,8,0.14,58.1
+04/01/2026,C,22:00-06:00,COMP-07,Línea de Laminación 2,Laminación,Laminación,Gabriela Rocha Medina,480,23,0.9,458,448,10,0.14,62.72
+05/01/2026,A,06:00-14:00,COMP-03,Colada Continua 01,Colada,Colada,Hernán Villca Rojas,480,23,3.55,117,114,3,0.6,68.4
+05/01/2026,B,14:00-22:00,COMP-03,Colada Continua 01,Colada,Colada,Mónica Aguilar Soria,480,17,3.55,114,109,5,0.6,65.4
+05/01/2026,C,22:00-06:00,COMP-03,Colada Continua 01,Colada,Colada,Julio Mamani Terrazas,480,137,3.55,87,84,3,0.6,50.4
+05/01/2026,A,06:00-14:00,COMP-04,Línea de Laminación 1,Laminación,Laminación,Wilson Ticona Paz,480,25,0.8,501,483,18,0.14,67.62
+05/01/2026,B,14:00-22:00,COMP-04,Línea de Laminación 1,Laminación,Laminación,Sandra Loayza Vega,480,67,0.8,469,448,21,0.14,62.72
+05/01/2026,C,22:00-06:00,COMP-04,Línea de Laminación 1,Laminación,Laminación,Marco Antezana Ríos,480,28,0.8,493,468,25,0.14,65.52
+05/01/2026,A,06:00-14:00,COMP-05,Colada Continua 02,Colada,Colada,Carla Fernández Ugarte,480,38,3.55,113,108,5,0.6,64.8
+05/01/2026,B,14:00-22:00,COMP-05,Colada Continua 02,Colada,Colada,Óscar Condori Lima,480,43,3.55,112,109,3,0.6,65.4
+05/01/2026,C,22:00-06:00,COMP-05,Colada Continua 02,Colada,Colada,Paola Gutiérrez Arce,480,68,3.55,104,100,4,0.6,60.0
+05/01/2026,A,06:00-14:00,COMP-07,Línea de Laminación 2,Laminación,Laminación,Elena Quiroga Salinas,480,37,0.9,445,438,7,0.14,61.32
+05/01/2026,B,14:00-22:00,COMP-07,Línea de Laminación 2,Laminación,Laminación,Rubén Chambi Tórrez,480,23,0.9,466,455,11,0.14,63.7
+05/01/2026,C,22:00-06:00,COMP-07,Línea de Laminación 2,Laminación,Laminación,Gabriela Rocha Medina,480,68,0.9,412,401,11,0.14,56.14
+06/01/2026,A,06:00-14:00,COMP-03,Colada Continua 01,Colada,Colada,Hernán Villca Rojas,480,40,3.55,113,110,3,0.6,66.0
+06/01/2026,B,14:00-22:00,COMP-03,Colada Continua 01,Colada,Colada,Mónica Aguilar Soria,480,21,3.55,116,111,5,0.6,66.6
+06/01/2026,C,22:00-06:00,COMP-03,Colada Continua 01,Colada,Colada,Julio Mamani Terrazas,480,50,3.55,110,106,4,0.6,63.6
+06/01/2026,A,06:00-14:00,COMP-04,Línea de Laminación 1,Laminación,Laminación,Wilson Ticona Paz,480,51,0.8,491,469,22,0.14,65.66
+06/01/2026,B,14:00-22:00,COMP-04,Línea de Laminación 1,Laminación,Laminación,Sandra Loayza Vega,480,106,0.8,422,404,18,0.14,56.56
+06/01/2026,C,22:00-06:00,COMP-04,Línea de Laminación 1,Laminación,Laminación,Marco Antezana Ríos,480,42,0.8,480,465,15,0.14,65.1
+06/01/2026,A,06:00-14:00,COMP-05,Colada Continua 02,Colada,Colada,Carla Fernández Ugarte,480,47,3.55,106,103,3,0.6,61.8
+06/01/2026,B,14:00-22:00,COMP-05,Colada Continua 02,Colada,Colada,Óscar Condori Lima,480,28,3.55,115,111,4,0.6,66.6
+06/01/2026,C,22:00-06:00,COMP-05,Colada Continua 02,Colada,Colada,Paola Gutiérrez Arce,480,73,3.55,101,98,3,0.6,58.8
+06/01/2026,A,06:00-14:00,COMP-07,Línea de Laminación 2,Laminación,Laminación,Elena Quiroga Salinas,480,16,0.9,466,450,16,0.14,63.0
+06/01/2026,B,14:00-22:00,COMP-07,Línea de Laminación 2,Laminación,Laminación,Rubén Chambi Tórrez,480,48,0.9,417,400,17,0.14,56.0
+06/01/2026,C,22:00-06:00,COMP-07,Línea de Laminación 2,Laminación,Laminación,Gabriela Rocha Medina,480,63,0.9,409,395,14,0.14,55.3
+07/01/2026,A,06:00-14:00,COMP-03,Colada Continua 01,Colada,Colada,Hernán Villca Rojas,480,32,3.55,111,107,4,0.6,64.2
+07/01/2026,B,14:00-22:00,COMP-03,Colada Continua 01,Colada,Colada,Mónica Aguilar Soria,480,52,3.55,113,107,6,0.6,64.2
+07/01/2026,C,22:00-06:00,COMP-03,Colada Continua 01,Colada,Colada,Julio Mamani Terrazas,480,35,3.55,113,107,6,0.6,64.2
+07/01/2026,A,06:00-14:00,COMP-04,Línea de Laminación 1,Laminación,Laminación,Wilson Ticona Paz,480,32,0.8,510,493,17,0.14,69.02
+07/01/2026,B,14:00-22:00,COMP-04,Línea de Laminación 1,Laminación,Laminación,Sandra Loayza Vega,480,27,0.8,489,467,22,0.14,65.38
+07/01/2026,C,22:00-06:00,COMP-04,Línea de Laminación 1,Laminación,Laminación,Marco Antezana Ríos,480,46,0.8,477,460,17,0.14,64.4
+07/01/2026,A,06:00-14:00,COMP-05,Colada Continua 02,Colada,Colada,Carla Fernández Ugarte,480,55,3.55,103,99,4,0.6,59.4
+07/01/2026,B,14:00-22:00,COMP-05,Colada Continua 02,Colada,Colada,Óscar Condori Lima,480,29,3.55,111,107,4,0.6,64.2
+07/01/2026,C,22:00-06:00,COMP-05,Colada Continua 02,Colada,Colada,Paola Gutiérrez Arce,480,128,3.55,84,81,3,0.6,48.6
+07/01/2026,A,06:00-14:00,COMP-07,Línea de Laminación 2,Laminación,Laminación,Elena Quiroga Salinas,480,41,0.9,442,426,16,0.14,59.64
+07/01/2026,B,14:00-22:00,COMP-07,Línea de Laminación 2,Laminación,Laminación,Rubén Chambi Tórrez,480,19,0.9,449,427,22,0.14,59.78
+07/01/2026,C,22:00-06:00,COMP-07,Línea de Laminación 2,Laminación,Laminación,Gabriela Rocha Medina,480,34,0.9,443,431,12,0.14,60.34
+08/01/2026,A,06:00-14:00,COMP-03,Colada Continua 01,Colada,Colada,Hernán Villca Rojas,480,39,3.55,111,106,5,0.6,63.6
+08/01/2026,B,14:00-22:00,COMP-03,Colada Continua 01,Colada,Colada,Mónica Aguilar Soria,480,69,3.55,103,99,4,0.6,59.4
+08/01/2026,C,22:00-06:00,COMP-03,Colada Continua 01,Colada,Colada,Julio Mamani Terrazas,480,39,3.55,109,105,4,0.6,63.0
+08/01/2026,A,06:00-14:00,COMP-04,Línea de Laminación 1,Laminación,Laminación,Wilson Ticona Paz,480,76,0.8,446,429,17,0.14,60.06
+08/01/2026,B,14:00-22:00,COMP-04,Línea de Laminación 1,Laminación,Laminación,Sandra Loayza Vega,480,52,0.8,465,445,20,0.14,62.3
+08/01/2026,C,22:00-06:00,COMP-04,Línea de Laminación 1,Laminación,Laminación,Marco Antezana Ríos,480,95,0.8,425,407,18,0.14,56.98
+08/01/2026,A,06:00-14:00,COMP-05,Colada Continua 02,Colada,Colada,Carla Fernández Ugarte,480,46,3.55,109,105,4,0.6,63.0
+08/01/2026,B,14:00-22:00,COMP-05,Colada Continua 02,Colada,Colada,Óscar Condori Lima,480,90,3.55,99,94,5,0.6,56.4
+08/01/2026,C,22:00-06:00,COMP-05,Colada Continua 02,Colada,Colada,Paola Gutiérrez Arce,480,36,3.55,111,106,5,0.6,63.6
+08/01/2026,A,06:00-14:00,COMP-07,Línea de Laminación 2,Laminación,Laminación,Elena Quiroga Salinas,480,20,0.9,470,460,10,0.14,64.4
+08/01/2026,B,14:00-22:00,COMP-07,Línea de Laminación 2,Laminación,Laminación,Rubén Chambi Tórrez,480,36,0.9,438,429,9,0.14,60.06
+08/01/2026,C,22:00-06:00,COMP-07,Línea de Laminación 2,Laminación,Laminación,Gabriela Rocha Medina,480,37,0.9,430,415,15,0.14,58.1
+09/01/2026,A,06:00-14:00,COMP-03,Colada Continua 01,Colada,Colada,Hernán Villca Rojas,480,11,3.55,121,118,3,0.6,70.8
+09/01/2026,B,14:00-22:00,COMP-03,Colada Continua 01,Colada,Colada,Mónica Aguilar Soria,480,18,3.55,120,116,4,0.6,69.6
+09/01/2026,C,22:00-06:00,COMP-03,Colada Continua 01,Colada,Colada,Julio Mamani Terrazas,480,28,3.55,114,109,5,0.6,65.4
+09/01/2026,A,06:00-14:00,COMP-04,Línea de Laminación 1,Laminación,Laminación,Wilson Ticona Paz,480,10,0.8,544,528,16,0.14,73.92
+09/01/2026,B,14:00-22:00,COMP-04,Línea de Laminación 1,Laminación,Laminación,Sandra Loayza Vega,480,56,0.8,467,453,14,0.14,63.42
+09/01/2026,C,22:00-06:00,COMP-04,Línea de Laminación 1,Laminación,Laminación,Marco Antezana Ríos,480,25,0.8,511,489,22,0.14,68.46
+09/01/2026,A,06:00-14:00,COMP-05,Colada Continua 02,Colada,Colada,Carla Fernández Ugarte,480,30,3.55,113,107,6,0.6,64.2
+09/01/2026,B,14:00-22:00,COMP-05,Colada Continua 02,Colada,Colada,Óscar Condori Lima,480,40,3.55,112,108,4,0.6,64.8
+09/01/2026,C,22:00-06:00,COMP-05,Colada Continua 02,Colada,Colada,Paola Gutiérrez Arce,480,115,3.55,90,88,2,0.6,52.8
+09/01/2026,A,06:00-14:00,COMP-07,Línea de Laminación 2,Laminación,Laminación,Elena Quiroga Salinas,480,36,0.9,456,443,13,0.14,62.02
+09/01/2026,B,14:00-22:00,COMP-07,Línea de Laminación 2,Laminación,Laminación,Rubén Chambi Tórrez,480,26,0.9,,429,11,0.14,60.06
+09/01/2026,C,22:00-06:00,COMP-07,Línea de Laminación 2,Laminación,Laminación,Gabriela Rocha Medina,480,47,0.9,408,388,20,0.14,54.32
+10/01/2026,A,06:00-14:00,COMP-03,Colada Continua 01,Colada,Colada,Hernán Villca Rojas,480,14,3.55,117,113,4,0.6,67.8
+10/01/2026,B,14:00-22:00,COMP-03,Colada Continua 01,Colada,Colada,Mónica Aguilar Soria,480,28,3.55,115,112,3,0.6,67.2
+10/01/2026,C,22:00-06:00,COMP-03,Colada Continua 01,Colada,Colada,Julio Mamani Terrazas,480,67,3.55,107,102,5,0.6,61.2
+10/01/2026,A,06:00-14:00,COMP-04,Línea de Laminación 1,Laminación,Laminación,Wilson Ticona Paz,480,19,0.8,518,494,24,0.14,69.16
+10/01/2026,B,14:00-22:00,COMP-04,Línea de Laminación 1,Laminación,Laminación,Sandra Loayza Vega,480,24,0.8,497,485,12,0.14,67.9
+10/01/2026,C,22:00-06:00,COMP-04,Línea de Laminación 1,Laminación,Laminación,Marco Antezana Ríos,480,58,0.8,478,461,17,0.14,64.54
+10/01/2026,A,06:00-14:00,COMP-05,Colada Continua 02,Colada,Colada,Carla Fernández Ugarte,480,69,3.55,106,102,4,0.6,61.2
+10/01/2026,B,14:00-22:00,COMP-05,Colada Continua 02,Colada,Colada,Óscar Condori Lima,480,36,3.55,110,105,5,0.6,63.0
+10/01/2026,C,22:00-06:00,COMP-05,Colada Continua 02,Colada,Colada,Paola Gutiérrez Arce,480,69,3.55,103,99,4,0.6,59.4
+10/01/2026,A,06:00-14:00,COMP-07,Línea de Laminación 2,Laminación,Laminación,Elena Quiroga Salinas,480,71,0.9,404,388,16,0.14,54.32
+10/01/2026,B,14:00-22:00,COMP-07,Línea de Laminación 2,Laminación,Laminación,Rubén Chambi Tórrez,480,12,0.9,479,463,16,0.14,64.82
+10/01/2026,C,22:00-06:00,COMP-07,Línea de Laminación 2,Laminación,Laminación,Gabriela Rocha Medina,480,112,0.9,382,376,6,0.14,52.64
+11/01/2026,A,06:00-14:00,COMP-03,Colada Continua 01,Colada,Colada,Hernán Villca Rojas,480,102,3.55,97,93,4,0.6,55.8
+11/01/2026,B,14:00-22:00,COMP-03,Colada Continua 01,Colada,Colada,Mónica Aguilar Soria,480,40,3.55,114,109,5,0.6,65.4
+11/01/2026,C,22:00-06:00,COMP-03,Colada Continua 01,Colada,Colada,Julio Mamani Terrazas,480,22,3.55,114,109,5,0.6,65.4
+11/01/2026,A,06:00-14:00,COMP-04,Línea de Laminación 1,Laminación,Laminación,Wilson Ticona Paz,480,16,0.8,518,503,15,0.14,70.42
+11/01/2026,B,14:00-22:00,COMP-04,Línea de Laminación 1,Laminación,Laminación,Sandra Loayza Vega,480,45,0.8,475,453,22,0.14,63.42
+11/01/2026,C,22:00-06:00,COMP-04,Línea de Laminación 1,Laminación,Laminación,Marco Antezana Ríos,480,33,0.8,508,483,25,0.14,67.62
+11/01/2026,A,06:00-14:00,COMP-05,Colada Continua 02,Colada,Colada,Carla Fernández Ugarte,480,38,3.55,114,110,4,0.6,66.0
+11/01/2026,B,14:00-22:00,COMP-05,Colada Continua 02,Colada,Colada,Óscar Condori Lima,480,79,3.55,101,97,4,0.6,58.2
+11/01/2026,C,22:00-06:00,COMP-05,Colada Continua 02,Colada,Colada,Paola Gutiérrez Arce,480,26,3.55,115,112,3,0.6,67.2
+11/01/2026,A,06:00-14:00,COMP-07,Línea de Laminación 2,Laminación,Laminación,Elena Quiroga Salinas,480,47,0.9,419,405,14,0.14,56.7
+11/01/2026,B,14:00-22:00,COMP-07,Línea de Laminación 2,Laminación,Laminación,Rubén Chambi Tórrez,480,43,0.9,416,403,13,0.14,56.42
+11/01/2026,C,22:00-06:00,COMP-07,Línea de Laminación 2,Laminación,Laminación,Gabriela Rocha Medina,480,63,0.9,402,387,15,0.14,54.18
+12/01/2026,A,06:00-14:00,COMP-03,Colada Continua 01,Colada,Colada,Hernán Villca Rojas,480,32,3.55,115,111,4,0.6,66.6
+12/01/2026,B,14:00-22:00,COMP-03,Colada Continua 01,Colada,Colada,Mónica Aguilar Soria,480,21,3.55,115,110,5,0.6,66.0
+12/01/2026,C,22:00-06:00,COMP-03,Colada Continua 01,Colada,Colada,Julio Mamani Terrazas,480,110,3.55,93,88,5,0.6,52.8
+12/01/2026,A,06:00-14:00,COMP-04,Línea de Laminación 1,Laminación,Laminación,Wilson Ticona Paz,480,72,0.8,478,453,25,0.14,63.42
+12/01/2026,B,14:00-22:00,COMP-04,Línea de Laminación 1,Laminación,Laminación,Sandra Loayza Vega,480,21,0.8,513,494,19,0.14,69.16
+12/01/2026,C,22:00-06:00,COMP-04,Línea de Laminación 1,Laminación,Laminación,Marco Antezana Ríos,480,47,0.8,479,461,18,0.14,64.54
+12/01/2026,A,06:00-14:00,COMP-05,Colada Continua 02,Colada,Colada,Carla Fernández Ugarte,480,44,3.55,111,107,4,0.6,64.2
+12/01/2026,B,14:00-22:00,COMP-05,Colada Continua 02,Colada,Colada,Óscar Condori Lima,480,85,3.55,101,98,3,0.6,58.8
+12/01/2026,C,22:00-06:00,COMP-05,Colada Continua 02,Colada,Colada,Paola Gutiérrez Arce,480,7,3.55,115,110,5,0.6,66.0
+12/01/2026,A,06:00-14:00,COMP-07,Línea de Laminación 2,Laminación,Laminación,Elena Quiroga Salinas,480,45,0.9,429,414,15,0.14,57.96
+12/01/2026,B,14:00-22:00,COMP-07,Línea de Laminación 2,Laminación,Laminación,Rubén Chambi Tórrez,480,27,0.9,453,432,21,0.14,60.48
+12/01/2026,C,22:00-06:00,COMP-07,Línea de Laminación 2,Laminación,Laminación,Gabriela Rocha Medina,480,13,0.9,458,443,15,0.14,62.02
+13/01/2026,A,06:00-14:00,COMP-03,Colada Continua 01,Colada,Colada,Hernán Villca Rojas,480,47,3.55,114,110,4,0.6,66.0
+13/01/2026,B,14:00-22:00,COMP-03,Colada Continua 01,Colada,Colada,Mónica Aguilar Soria,480,42,3.55,108,103,5,0.6,61.8
+13/01/2026,C,22:00-06:00,COMP-03,Colada Continua 01,Colada,Colada,Julio Mamani Terrazas,480,54,3.55,104,100,4,0.6,60.0
+13/01/2026,A,06:00-14:00,COMP-04,Línea de Laminación 1,Laminación,Laminación,Wilson Ticona Paz,480,51,0.8,507,490,17,0.14,68.6
+13/01/2026,B,14:00-22:00,COMP-04,Línea de Laminación 1,Laminación,Laminación,Sandra Loayza Vega,480,31,0.8,510,492,18,0.14,68.88
+13/01/2026,C,22:00-06:00,COMP-04,Línea de Laminación 1,Laminación,Laminación,Marco Antezana Ríos,480,101,0.8,435,424,11,0.14,59.36
+13/01/2026,A,06:00-14:00,COMP-05,Colada Continua 02,Colada,Colada,Carla Fernández Ugarte,480,50,3.55,111,107,4,0.6,64.2
+13/01/2026,B,14:00-22:00,COMP-05,Colada Continua 02,Colada,Colada,Óscar Condori Lima,480,44,3.55,109,105,4,0.6,63.0
+13/01/2026,C,22:00-06:00,COMP-05,Colada Continua 02,Colada,Colada,Paola Gutiérrez Arce,480,84,3.55,100,97,3,0.6,58.2
+13/01/2026,A,06:00-14:00,COMP-07,Línea de Laminación 2,Laminación,Laminación,Elena Quiroga Salinas,480,43,0.9,431,417,14,0.14,58.38
+13/01/2026,B,14:00-22:00,COMP-07,Línea de Laminación 2,Laminación,Laminación,Rubén Chambi Tórrez,480,51,0.9,429,417,12,0.14,58.38
+13/01/2026,C,22:00-06:00,COMP-07,Línea de Laminación 2,Laminación,Laminación,Gabriela Rocha Medina,480,71,0.9,391,381,10,0.14,53.34
+14/01/2026,A,06:00-14:00,COMP-03,Colada Continua 01,Colada,Colada,Hernán Villca Rojas,480,84,3.55,104,99,5,0.6,59.4
+14/01/2026,B,14:00-22:00,COMP-03,Colada Continua 01,Colada,Colada,Mónica Aguilar Soria,480,39,3.55,116,113,3,0.6,67.8
+14/01/2026,C,22:00-06:00,COMP-03,Colada Continua 01,Colada,Colada,Julio Mamani Terrazas,480,48,3.55,113,108,5,0.6,64.8
+14/01/2026,A,06:00-14:00,COMP-04,Línea de Laminación 1,Laminación,Laminación,Wilson Ticona Paz,480,51,0.8,482,459,23,0.14,64.26
+14/01/2026,B,14:00-22:00,COMP-04,Línea de Laminación 1,Laminación,Laminación,Sandra Loayza Vega,480,90,0.8,447,426,21,0.14,59.64
+14/01/2026,C,22:00-06:00,COMP-04,Línea de Laminación 1,Laminación,Laminación,Marco Antezana Ríos,480,61,0.8,467,446,21,0.14,62.44
+14/01/2026,A,06:00-14:00,COMP-05,Colada Continua 02,Colada,Colada,Carla Fernández Ugarte,480,44,3.55,108,104,4,0.6,62.4
+14/01/2026,B,14:00-22:00,COMP-05,Colada Continua 02,Colada,Colada,Óscar Condori Lima,480,119,3.55,93,90,3,0.6,54.0
+14/01/2026,C,22:00-06:00,COMP-05,Colada Continua 02,Colada,Colada,Paola Gutiérrez Arce,480,52,3.55,111,107,4,0.6,64.2
+14/01/2026,A,06:00-14:00,COMP-07,Línea de Laminación 2,Laminación,Laminación,Elena Quiroga Salinas,480,20,0.9,435,417,18,0.14,58.38
+14/01/2026,B,14:00-22:00,COMP-07,Línea de Laminación 2,Laminación,Laminación,Rubén Chambi Tórrez,480,54,0.9,411,400,11,0.14,56.0
+14/01/2026,C,22:00-06:00,COMP-07,Línea de Laminación 2,Laminación,Laminación,Gabriela Rocha Medina,480,27,0.9,441,426,15,0.14,59.64
+15/01/2026,A,06:00-14:00,COMP-03,Colada Continua 01,Colada,Colada,Hernán Villca Rojas,480,34,3.55,112,108,4,0.6,64.8
+15/01/2026,B,14:00-22:00,COMP-03,Colada Continua 01,Colada,Colada,Mónica Aguilar Soria,480,59,3.55,104,99,5,0.6,59.4
+15/01/2026,C,22:00-06:00,COMP-03,Colada Continua 01,Colada,Colada,Julio Mamani Terrazas,480,73,3.55,102,99,3,0.6,59.4
+15/01/2026,A,06:00-14:00,COMP-04,Línea de Laminación 1,Laminación,Laminación,Wilson Ticona Paz,480,16,0.8,507,481,26,0.14,67.34
+15/01/2026,B,14:00-22:00,COMP-04,Línea de Laminación 1,Laminación,Laminación,Sandra Loayza Vega,480,56,0.8,480,461,19,0.14,64.54
+15/01/2026,C,22:00-06:00,COMP-04,Línea de Laminación 1,Laminación,Laminación,Marco Antezana Ríos,480,37,0.8,484,468,16,0.14,65.52
+15/01/2026,A,06:00-14:00,COMP-05,Colada Continua 02,Colada,Colada,Carla Fernández Ugarte,480,26,3.55,111,107,4,0.6,64.2
+15/01/2026,B,14:00-22:00,COMP-05,Colada Continua 02,Colada,Colada,Óscar Condori Lima,480,51,3.55,106,102,4,0.6,61.2
+15/01/2026,C,22:00-06:00,COMP-05,Colada Continua 02,Colada,Colada,Paola Gutiérrez Arce,480,27,3.55,116,111,5,0.6,66.6
+15/01/2026,A,06:00-14:00,COMP-07,Línea de Laminación 2,Laminación,Laminación,Elena Quiroga Salinas,480,22,0.9,449,437,12,0.14,61.18
+15/01/2026,B,14:00-22:00,COMP-07,Línea de Laminación 2,Laminación,Laminación,Rubén Chambi Tórrez,480,48,0.9,428,408,20,0.14,57.12
+15/01/2026,C,22:00-06:00,COMP-07,Línea de Laminación 2,Laminación,Laminación,Gabriela Rocha Medina,480,38,0.9,429,417,12,0.14,58.38
+16/01/2026,A,06:00-14:00,COMP-03,Colada Continua 01,Colada,Colada,Hernán Villca Rojas,480,51,3.55,108,104,4,0.6,62.4
+16/01/2026,B,14:00-22:00,COMP-03,Colada Continua 01,Colada,Colada,Mónica Aguilar Soria,480,15,3.55,122,116,6,0.6,69.6
+16/01/2026,C,22:00-06:00,COMP-03,Colada Continua 01,Colada,Colada,Julio Mamani Terrazas,480,42,3.55,115,110,5,0.6,66.0
+16/01/2026,A,06:00-14:00,COMP-04,Línea de Laminación 1,Laminación,Laminación,Wilson Ticona Paz,480,38,0.8,495,473,22,0.14,66.22
+16/01/2026,B,14:00-22:00,COMP-04,Línea de Laminación 1,Laminación,Laminación,Sandra Loayza Vega,480,45,0.8,483,464,19,0.14,64.96
+16/01/2026,C,22:00-06:00,COMP-04,Línea de Laminación 1,Laminación,Laminación,Marco Antezana Ríos,480,55,0.8,457,435,22,0.14,60.9
+16/01/2026,A,06:00-14:00,COMP-05,Colada Continua 02,Colada,Colada,Carla Fernández Ugarte,480,31,3.55,114,110,4,0.6,66.0
+16/01/2026,B,14:00-22:00,COMP-05,Colada Continua 02,Colada,Colada,Óscar Condori Lima,480,27,3.55,115,111,4,0.6,66.6
+16/01/2026,C,22:00-06:00,COMP-05,Colada Continua 02,Colada,Colada,Paola Gutiérrez Arce,480,48,3.55,107,104,3,0.6,62.4
+16/01/2026,A,06:00-14:00,COMP-07,Línea de Laminación 2,Laminación,Laminación,Elena Quiroga Salinas,480,14,0.9,453,437,16,0.14,61.18
+16/01/2026,B,14:00-22:00,COMP-07,Línea de Laminación 2,Laminación,Laminación,Rubén Chambi Tórrez,480,18,0.9,445,433,12,0.14,60.62
+16/01/2026,C,22:00-06:00,COMP-07,Línea de Laminación 2,Laminación,Laminación,Gabriela Rocha Medina,480,58,0.9,410,390,20,0.14,54.6
+17/01/2026,A,06:00-14:00,COMP-03,Colada Continua 01,Colada,Colada,Hernán Villca Rojas,480,28,3.55,116,112,4,0.6,67.2
+17/01/2026,B,14:00-22:00,COMP-03,Colada Continua 01,Colada,Colada,Mónica Aguilar Soria,480,47,3.55,109,104,5,0.6,62.4
+17/01/2026,C,22:00-06:00,COMP-03,Colada Continua 01,Colada,Colada,Julio Mamani Terrazas,480,83,3.55,100,97,3,0.6,58.2
+17/01/2026,A,06:00-14:00,COMP-04,Línea de Laminación 1,Laminación,Laminación,Wilson Ticona Paz,480,24,0.8,502,483,19,0.14,67.62
+17/01/2026,B,14:00-22:00,COMP-04,Línea de Laminación 1,Laminación,Laminación,Sandra Loayza Vega,480,18,0.8,515,494,21,0.14,69.16
+17/01/2026,C,22:00-06:00,COMP-04,Línea de Laminación 1,Laminación,Laminación,Marco Antezana Ríos,480,36,0.8,498,474,24,0.14,66.36
+17/01/2026,A,06:00-14:00,COMP-05,Colada Continua 02,Colada,Colada,Carla Fernández Ugarte,480,55,3.55,106,103,3,0.6,61.8
+17/01/2026,B,14:00-22:00,COMP-05,Colada Continua 02,Colada,Colada,Óscar Condori Lima,480,51,3.55,110,107,3,0.6,64.2
+17/01/2026,C,22:00-06:00,COMP-05,Colada Continua 02,Colada,Colada,Paola Gutiérrez Arce,480,75,3.55,102,99,3,0.6,59.4
+17/01/2026,A,06:00-14:00,COMP-07,Línea de Laminación 2,Laminación,Laminación,Elena Quiroga Salinas,480,32,0.9,432,415,17,0.14,58.1
+17/01/2026,B,14:00-22:00,COMP-07,Línea de Laminación 2,Laminación,Laminación,Rubén Chambi Tórrez,480,55,0.9,421,411,10,0.14,57.54
+17/01/2026,C,22:00-06:00,COMP-07,Línea de Laminación 2,Laminación,Laminación,Gabriela Rocha Medina,480,29,0.9,435,420,15,0.14,58.8
+18/01/2026,A,06:00-14:00,COMP-03,Colada Continua 01,Colada,Colada,Hernán Villca Rojas,480,68,3.55,103,98,5,0.6,58.8
+18/01/2026,B,14:00-22:00,COMP-03,Colada Continua 01,Colada,Colada,Mónica Aguilar Soria,480,77,3.55,102,97,5,0.6,58.2
+18/01/2026,C,22:00-06:00,COMP-03,Colada Continua 01,Colada,Colada,Julio Mamani Terrazas,480,44,3.55,111,106,5,0.6,63.6
+18/01/2026,A,06:00-14:00,COMP-04,Línea de Laminación 1,Laminación,Laminación,Wilson Ticona Paz,480,53,0.8,473,452,21,0.14,63.28
+18/01/2026,B,14:00-22:00,COMP-04,Línea de Laminación 1,Laminación,Laminación,Sandra Loayza Vega,480,29,0.8,504,483,21,0.14,67.62
+18/01/2026,C,22:00-06:00,COMP-04,Línea de Laminación 1,Laminación,Laminación,Marco Antezana Ríos,480,76,0.8,441,426,15,0.14,59.64
+18/01/2026,A,06:00-14:00,COMP-05,Colada Continua 02,Colada,Colada,Carla Fernández Ugarte,480,15,3.55,118,113,5,0.6,67.8
+18/01/2026,B,14:00-22:00,COMP-05,Colada Continua 02,Colada,Colada,Óscar Condori Lima,480,63,3.55,104,101,3,0.6,60.6
+18/01/2026,C,22:00-06:00,COMP-05,Colada Continua 02,Colada,Colada,Paola Gutiérrez Arce,480,54,3.55,111,106,5,0.6,63.6
+18/01/2026,A,06:00-14:00,COMP-07,Línea de Laminación 2,Laminación,Laminación,Elena Quiroga Salinas,480,43,0.9,438,429,9,0.14,60.06
+18/01/2026,B,14:00-22:00,COMP-07,Línea de Laminación 2,Laminación,Laminación,Rubén Chambi Tórrez,480,35,0.9,447,439,8,0.14,61.46
+18/01/2026,C,22:00-06:00,COMP-07,Línea de Laminación 2,Laminación,Laminación,Gabriela Rocha Medina,480,27,0.9,452,438,14,0.14,61.32
+19/01/2026,A,06:00-14:00,COMP-03,Colada Continua 01,Colada,Colada,Hernán Villca Rojas,480,12,3.55,117,111,6,0.6,66.6
+19/01/2026,B,14:00-22:00,COMP-03,Colada Continua 01,Colada,Colada,Mónica Aguilar Soria,480,13,3.55,117,113,4,0.6,67.8
+19/01/2026,C,22:00-06:00,COMP-03,Colada Continua 01,Colada,Colada,Julio Mamani Terrazas,480,67,3.55,105,101,4,0.6,60.6
+19/01/2026,A,06:00-14:00,COMP-04,Línea de Laminación 1,Laminación,Laminación,Wilson Ticona Paz,480,24,0.8,516,503,13,0.14,70.42
+19/01/2026,B,14:00-22:00,COMP-04,Línea de Laminación 1,Laminación,Laminación,Sandra Loayza Vega,480,51,0.8,490,475,15,0.14,66.5
+19/01/2026,C,22:00-06:00,COMP-04,Línea de Laminación 1,Laminación,Laminación,Marco Antezana Ríos,480,41,0.8,485,466,19,0.14,65.24
+19/01/2026,A,06:00-14:00,COMP-05,Colada Continua 02,Colada,Colada,Carla Fernández Ugarte,480,44,3.55,108,104,4,0.6,62.4
+19/01/2026,B,14:00-22:00,COMP-05,Colada Continua 02,Colada,Colada,Óscar Condori Lima,480,43,3.55,113,109,4,0.6,65.4
+19/01/2026,C,22:00-06:00,COMP-05,Colada Continua 02,Colada,Colada,Paola Gutiérrez Arce,480,36,3.55,109,104,5,0.6,62.4
+19/01/2026,A,06:00-14:00,COMP-07,Línea de Laminación 2,Laminación,Laminación,Elena Quiroga Salinas,480,23,0.9,457,439,18,0.14,61.46
+19/01/2026,B,14:00-22:00,COMP-07,Línea de Laminación 2,Laminación,Laminación,Rubén Chambi Tórrez,480,14,0.9,458,440,18,0.14,61.6
+19/01/2026,C,22:00-06:00,COMP-07,Línea de Laminación 2,Laminación,Laminación,Gabriela Rocha Medina,480,40,0.9,435,419,16,0.14,58.66
+20/01/2026,A,06:00-14:00,COMP-03,Colada Continua 01,Colada,Colada,Hernán Villca Rojas,480,16,3.55,120,116,4,0.6,69.6
+20/01/2026,B,14:00-22:00,COMP-03,Colada Continua 01,Colada,Colada,Mónica Aguilar Soria,480,48,3.55,114,109,5,0.6,65.4
+20/01/2026,C,22:00-06:00,COMP-03,Colada Continua 01,Colada,Colada,Julio Mamani Terrazas,480,101,3.55,98,95,3,0.6,57.0
+20/01/2026,A,06:00-14:00,COMP-04,Línea de Laminación 1,Laminación,Laminación,Wilson Ticona Paz,480,47,0.8,494,476,18,0.14,66.64
+20/01/2026,B,14:00-22:00,COMP-04,Línea de Laminación 1,Laminación,Laminación,Sandra Loayza Vega,480,39,0.8,505,480,25,0.14,67.2
+20/01/2026,C,22:00-06:00,COMP-04,Línea de Laminación 1,Laminación,Laminación,Marco Antezana Ríos,480,68,0.8,448,428,20,0.14,59.92
+20/01/2026,A,06:00-14:00,COMP-05,Colada Continua 02,Colada,Colada,Carla Fernández Ugarte,480,11,3.55,116,110,6,0.6,66.0
+20/01/2026,B,14:00-22:00,COMP-05,Colada Continua 02,Colada,Colada,Óscar Condori Lima,480,70,3.55,103,100,3,0.6,60.0
+20/01/2026,C,22:00-06:00,COMP-05,Colada Continua 02,Colada,Colada,Paola Gutiérrez Arce,480,114,3.55,91,87,4,0.6,52.2
+20/01/2026,A,06:00-14:00,COMP-07,Línea de Laminación 2,Laminación,Laminación,Elena Quiroga Salinas,480,85,0.9,382,372,10,0.14,52.08
+20/01/2026,B,14:00-22:00,COMP-07,Línea de Laminación 2,Laminación,Laminación,Rubén Chambi Tórrez,480,23,0.9,456,438,18,0.14,61.32
+20/01/2026,C,22:00-06:00,COMP-07,Línea de Laminación 2,Laminación,Laminación,Gabriela Rocha Medina,480,54,0.9,422,409,13,0.14,57.26
+21/01/2026,A,06:00-14:00,COMP-03,Colada Continua 01,Colada,Colada,Hernán Villca Rojas,480,31,3.55,116,112,4,0.6,67.2
+21/01/2026,B,14:00-22:00,COMP-03,Colada Continua 01,Colada,Colada,Mónica Aguilar Soria,480,27,3.55,115,110,5,0.6,66.0
+21/01/2026,C,22:00-06:00,COMP-03,Colada Continua 01,Colada,Colada,Julio Mamani Terrazas,480,94,3.55,95,90,5,0.6,54.0
+21/01/2026,A,06:00-14:00,COMP-04,Línea de Laminación 1,Laminación,Laminación,Wilson Ticona Paz,480,44,0.8,480,462,18,0.14,64.68
+21/01/2026,B,14:00-22:00,COMP-04,Línea de Laminación 1,Laminación,Laminación,Sandra Loayza Vega,480,62,0.8,477,460,17,0.14,64.4
+21/01/2026,C,22:00-06:00,COMP-04,Línea de Laminación 1,Laminación,Laminación,Marco Antezana Ríos,480,17,0.8,506,491,15,0.14,68.74
+21/01/2026,A,06:00-14:00,COMP-05,Colada Continua 02,Colada,Colada,Carla Fernández Ugarte,480,66,3.55,104,101,3,0.6,60.6
+21/01/2026,B,14:00-22:00,COMP-05,Colada Continua 02,Colada,Colada,Óscar Condori Lima,480,27,3.55,112,108,4,0.6,64.8
+21/01/2026,C,22:00-06:00,COMP-05,Colada Continua 02,Colada,Colada,Paola Gutiérrez Arce,480,50,3.55,110,106,4,0.6,63.6
+21/01/2026,A,06:00-14:00,COMP-07,Línea de Laminación 2,Laminación,Laminación,Elena Quiroga Salinas,480,56,0.9,420,407,13,0.14,56.98
+21/01/2026,B,14:00-22:00,COMP-07,Línea de Laminación 2,Laminación,Laminación,Rubén Chambi Tórrez,480,57,0.9,399,386,13,0.14,54.04
+21/01/2026,C,22:00-06:00,COMP-07,Línea de Laminación 2,Laminación,Laminación,Gabriela Rocha Medina,480,8,0.9,467,457,10,0.14,63.98
+22/01/2026,A,06:00-14:00,COMP-03,Colada Continua 01,Colada,Colada,Hernán Villca Rojas,480,25,3.55,118,112,6,0.6,67.2
+22/01/2026,B,14:00-22:00,COMP-03,Colada Continua 01,Colada,Colada,Mónica Aguilar Soria,480,63,3.55,105,101,4,0.6,60.6
+22/01/2026,C,22:00-06:00,COMP-03,Colada Continua 01,Colada,Colada,Julio Mamani Terrazas,480,47,3.55,108,104,4,0.6,62.4
+22/01/2026,A,06:00-14:00,COMP-04,Línea de Laminación 1,Laminación,Laminación,Wilson Ticona Paz,480,47,0.8,498,474,24,0.14,66.36
+22/01/2026,B,14:00-22:00,COMP-04,Línea de Laminación 1,Laminación,Laminación,Sandra Loayza Vega,480,33,0.8,483,462,21,0.14,64.68
+22/01/2026,C,22:00-06:00,COMP-04,Línea de Laminación 1,Laminación,Laminación,Marco Antezana Ríos,480,27,0.8,500,482,18,0.14,67.48
+22/01/2026,A,06:00-14:00,COMP-05,Colada Continua 02,Colada,Colada,Carla Fernández Ugarte,480,29,3.55,115,110,5,0.6,66.0
+22/01/2026,B,14:00-22:00,COMP-05,Colada Continua 02,Colada,Colada,Óscar Condori Lima,480,68,3.55,102,98,4,0.6,58.8
+22/01/2026,C,22:00-06:00,COMP-05,Colada Continua 02,Colada,Colada,Paola Gutiérrez Arce,480,37,3.55,109,105,4,0.6,63.0
+22/01/2026,A,06:00-14:00,COMP-07,Línea de Laminación 2,Laminación,Laminación,Elena Quiroga Salinas,480,37,0.9,434,420,14,0.14,58.8
+22/01/2026,B,14:00-22:00,COMP-07,Línea de Laminación 2,Laminación,Laminación,Rubén Chambi Tórrez,480,52,0.9,428,411,17,0.14,57.54
+22/01/2026,C,22:00-06:00,COMP-07,Línea de Laminación 2,Laminación,Laminación,Gabriela Rocha Medina,480,43,0.9,422,410,12,0.14,57.4
+23/01/2026,A,06:00-14:00,COMP-03,Colada Continua 01,Colada,Colada,Hernán Villca Rojas,480,8,3.55,120,115,5,0.6,69.0
+23/01/2026,B,14:00-22:00,COMP-03,Colada Continua 01,Colada,Colada,Mónica Aguilar Soria,480,80,3.55,103,99,4,0.6,59.4
+23/01/2026,C,22:00-06:00,COMP-03,Colada Continua 01,Colada,Colada,Julio Mamani Terrazas,480,55,3.55,110,105,5,0.6,63.0
+23/01/2026,A,06:00-14:00,COMP-04,Línea de Laminación 1,Laminación,Laminación,Wilson Ticona Paz,480,96,0.8,428,417,11,0.14,58.38
+23/01/2026,B,14:00-22:00,COMP-04,Línea de Laminación 1,Laminación,Laminación,Sandra Loayza Vega,480,76,0.8,448,430,18,0.14,60.2
+23/01/2026,C,22:00-06:00,COMP-04,Línea de Laminación 1,Laminación,Laminación,Marco Antezana Ríos,480,27,0.8,512,486,26,0.14,68.04
+23/01/2026,A,06:00-14:00,COMP-05,Colada Continua 02,Colada,Colada,Carla Fernández Ugarte,480,31,3.55,113,108,5,0.6,64.8
+23/01/2026,B,14:00-22:00,COMP-05,Colada Continua 02,Colada,Colada,Óscar Condori Lima,480,50,3.55,110,106,4,0.6,63.6
+23/01/2026,C,22:00-06:00,COMP-05,Colada Continua 02,Colada,Colada,Paola Gutiérrez Arce,480,121,3.55,88,84,4,0.6,50.4
+23/01/2026,A,06:00-14:00,COMP-07,Línea de Laminación 2,Laminación,Laminación,Elena Quiroga Salinas,480,38,0.9,441,427,14,0.14,59.78
+23/01/2026,B,14:00-22:00,COMP-07,Línea de Laminación 2,Laminación,Laminación,Rubén Chambi Tórrez,480,25,0.9,438,425,13,0.14,59.5
+23/01/2026,C,22:00-06:00,COMP-07,Línea de Laminación 2,Laminación,Laminación,Gabriela Rocha Medina,480,46,0.9,419,404,15,0.14,56.56
+24/01/2026,A,06:00-14:00,COMP-03,Colada Continua 01,Colada,Colada,Hernán Villca Rojas,480,17,3.55,118,112,6,0.6,67.2
+24/01/2026,B,14:00-22:00,COMP-03,Colada Continua 01,Colada,Colada,Mónica Aguilar Soria,480,26,3.55,113,107,6,0.6,64.2
+24/01/2026,C,22:00-06:00,COMP-03,Colada Continua 01,Colada,Colada,Julio Mamani Terrazas,480,78,3.55,103,98,5,0.6,58.8
+24/01/2026,A,06:00-14:00,COMP-04,Línea de Laminación 1,Laminación,Laminación,Wilson Ticona Paz,480,40,0.8,489,467,22,0.14,65.38
+24/01/2026,B,14:00-22:00,COMP-04,Línea de Laminación 1,Laminación,Laminación,Sandra Loayza Vega,480,27,0.8,511,490,21,0.14,68.6
+24/01/2026,C,22:00-06:00,COMP-04,Línea de Laminación 1,Laminación,Laminación,Marco Antezana Ríos,480,73,0.8,465,452,13,0.14,63.28
+24/01/2026,A,06:00-14:00,COMP-05,Colada Continua 02,Colada,Colada,Carla Fernández Ugarte,480,41,3.55,114,111,3,0.6,66.6
+24/01/2026,B,14:00-22:00,COMP-05,Colada Continua 02,Colada,Colada,Óscar Condori Lima,480,79,3.55,99,96,3,0.6,57.6
+24/01/2026,C,22:00-06:00,COMP-05,Colada Continua 02,Colada,Colada,Paola Gutiérrez Arce,480,57,3.55,107,103,4,0.6,61.8
+24/01/2026,A,06:00-14:00,COMP-07,Línea de Laminación 2,Laminación,Laminación,Elena Quiroga Salinas,480,21,0.9,463,453,10,0.14,63.42
+24/01/2026,B,14:00-22:00,COMP-07,Línea de Laminación 2,Laminación,Laminación,Rubén Chambi Tórrez,480,75,0.9,383,372,11,0.14,52.08
+24/01/2026,C,22:00-06:00,COMP-07,Línea de Laminación 2,Laminación,Laminación,Gabriela Rocha Medina,480,60,0.9,422,412,10,0.14,57.68
+25/01/2026,A,06:00-14:00,COMP-03,Colada Continua 01,Colada,Colada,Hernán Villca Rojas,480,26,3.55,117,111,6,0.6,66.6
+25/01/2026,B,14:00-22:00,COMP-03,Colada Continua 01,Colada,Colada,Mónica Aguilar Soria,480,80,3.55,103,99,4,0.6,59.4
+25/01/2026,C,22:00-06:00,COMP-03,Colada Continua 01,Colada,Colada,Julio Mamani Terrazas,480,45,3.55,105,100,5,0.6,60.0
+25/01/2026,A,06:00-14:00,COMP-04,Línea de Laminación 1,Laminación,Laminación,Wilson Ticona Paz,480,25,0.8,507,483,24,0.14,67.62
+25/01/2026,B,14:00-22:00,COMP-04,Línea de Laminación 1,Laminación,Laminación,Sandra Loayza Vega,480,20,0.8,530,508,22,0.14,71.12
+25/01/2026,C,22:00-06:00,COMP-04,Línea de Laminación 1,Laminación,Laminación,Marco Antezana Ríos,480,50,0.8,480,462,18,0.14,64.68
+25/01/2026,A,06:00-14:00,COMP-05,Colada Continua 02,Colada,Colada,Carla Fernández Ugarte,480,31,3.55,112,108,4,0.6,64.8
+25/01/2026,B,14:00-22:00,COMP-05,Colada Continua 02,Colada,Colada,Óscar Condori Lima,480,21,3.55,111,109,2,0.6,65.4
+25/01/2026,C,22:00-06:00,COMP-05,Colada Continua 02,Colada,Colada,Paola Gutiérrez Arce,480,53,3.55,105,100,5,0.6,60.0
+25/01/2026,A,06:00-14:00,COMP-07,Línea de Laminación 2,Laminación,Laminación,Elena Quiroga Salinas,480,29,0.9,450,432,18,0.14,60.48
+25/01/2026,B,14:00-22:00,COMP-07,Línea de Laminación 2,Laminación,Laminación,Rubén Chambi Tórrez,480,64,0.9,424,412,12,0.14,57.68
+25/01/2026,C,22:00-06:00,COMP-07,Línea de Laminación 2,Laminación,Laminación,Gabriela Rocha Medina,480,111,0.9,362,348,14,0.14,48.72
+26/01/2026,A,06:00-14:00,COMP-03,Colada Continua 01,Colada,Colada,Hernán Villca Rojas,480,24,3.55,117,112,5,0.6,67.2
+26/01/2026,B,14:00-22:00,COMP-03,Colada Continua 01,Colada,Colada,Mónica Aguilar Soria,480,60,3.55,109,104,5,0.6,62.4
+26/01/2026,C,22:00-06:00,COMP-03,Colada Continua 01,Colada,Colada,Julio Mamani Terrazas,480,81,3.55,103,100,3,0.6,60.0
+26/01/2026,A,06:00-14:00,COMP-04,Línea de Laminación 1,Laminación,Laminación,Wilson Ticona Paz,480,44,0.8,498,479,19,0.14,67.06
+26/01/2026,B,14:00-22:00,COMP-04,Línea de Laminación 1,Laminación,Laminación,Sandra Loayza Vega,480,29,0.8,508,485,23,0.14,67.9
+26/01/2026,C,22:00-06:00,COMP-04,Línea de Laminación 1,Laminación,Laminación,Marco Antezana Ríos,480,46,0.8,497,478,19,0.14,66.92
+26/01/2026,A,06:00-14:00,COMP-05,Colada Continua 02,Colada,Colada,Carla Fernández Ugarte,480,39,3.55,116,111,5,0.6,66.6
+26/01/2026,B,14:00-22:00,COMP-05,Colada Continua 02,Colada,Colada,Óscar Condori Lima,480,66,3.55,100,95,5,0.6,57.0
+26/01/2026,C,22:00-06:00,COMP-05,Colada Continua 02,Colada,Colada,Paola Gutiérrez Arce,480,70,3.55,103,100,3,0.6,60.0
+26/01/2026,A,06:00-14:00,COMP-07,Línea de Laminación 2,Laminación,Laminación,Elena Quiroga Salinas,480,34,0.9,457,446,11,0.14,62.44
+26/01/2026,B,14:00-22:00,COMP-07,Línea de Laminación 2,Laminación,Laminación,Rubén Chambi Tórrez,480,53,0.9,422,408,14,0.14,57.12
+26/01/2026,C,22:00-06:00,COMP-07,Línea de Laminación 2,Laminación,Laminación,Gabriela Rocha Medina,480,64,0.9,404,393,11,0.14,55.02
+27/01/2026,A,06:00-14:00,COMP-03,Colada Continua 01,Colada,Colada,Hernán Villca Rojas,480,23,3.55,117,113,4,0.6,67.8
+27/01/2026,B,14:00-22:00,COMP-03,Colada Continua 01,Colada,Colada,Mónica Aguilar Soria,480,60,3.55,107,104,3,0.6,62.4
+27/01/2026,C,22:00-06:00,COMP-03,Colada Continua 01,Colada,Colada,Julio Mamani Terrazas,480,17,3.55,122,117,5,0.6,70.2
+27/01/2026,A,06:00-14:00,COMP-04,Línea de Laminación 1,Laminación,Laminación,Wilson Ticona Paz,480,26,0.8,517,490,27,0.14,68.6
+27/01/2026,B,14:00-22:00,COMP-04,Línea de Laminación 1,Laminación,Laminación,Sandra Loayza Vega,480,26,0.8,517,501,16,0.14,70.14
+27/01/2026,C,22:00-06:00,COMP-04,Línea de Laminación 1,Laminación,Laminación,Marco Antezana Ríos,480,24,0.8,517,494,23,0.14,69.16
+27/01/2026,A,06:00-14:00,COMP-05,Colada Continua 02,Colada,Colada,Carla Fernández Ugarte,480,62,3.55,105,100,5,0.6,60.0
+27/01/2026,B,14:00-22:00,COMP-05,Colada Continua 02,Colada,Colada,Óscar Condori Lima,480,44,3.55,111,109,2,0.6,65.4
+27/01/2026,C,22:00-06:00,COMP-05,Colada Continua 02,Colada,Colada,Paola Gutiérrez Arce,480,60,3.55,108,103,5,0.6,61.8
+27/01/2026,A,06:00-14:00,COMP-07,Línea de Laminación 2,Laminación,Laminación,Elena Quiroga Salinas,480,9,0.9,461,452,9,0.14,63.28
+27/01/2026,B,14:00-22:00,COMP-07,Línea de Laminación 2,Laminación,Laminación,Rubén Chambi Tórrez,480,34,0.9,441,422,19,0.14,59.08
+27/01/2026,C,22:00-06:00,COMP-07,Línea de Laminación 2,Laminación,Laminación,Gabriela Rocha Medina,480,59,0.9,404,392,12,0.14,54.88
+28/01/2026,A,06:00-14:00,COMP-03,Colada Continua 01,Colada,Colada,Hernán Villca Rojas,480,80,3.55,100,95,5,0.6,57.0
+28/01/2026,B,14:00-22:00,COMP-03,Colada Continua 01,Colada,Colada,Mónica Aguilar Soria,480,52,3.55,104,100,4,0.6,60.0
+28/01/2026,C,22:00-06:00,COMP-03,Colada Continua 01,Colada,Colada,Julio Mamani Terrazas,480,38,3.55,109,104,5,0.6,62.4
+28/01/2026,A,06:00-14:00,COMP-04,Línea de Laminación 1,Laminación,Laminación,Wilson Ticona Paz,480,46,0.8,484,462,22,0.14,64.68
+28/01/2026,B,14:00-22:00,COMP-04,Línea de Laminación 1,Laminación,Laminación,Sandra Loayza Vega,480,58,0.8,470,456,14,0.14,63.84
+28/01/2026,C,22:00-06:00,COMP-04,Línea de Laminación 1,Laminación,Laminación,Marco Antezana Ríos,480,22,0.8,504,487,17,0.14,68.18
+28/01/2026,A,06:00-14:00,COMP-05,Colada Continua 02,Colada,Colada,Carla Fernández Ugarte,480,42,3.55,112,109,3,0.6,65.4
+28/01/2026,B,14:00-22:00,COMP-05,Colada Continua 02,Colada,Colada,Óscar Condori Lima,480,46,3.55,109,105,4,0.6,63.0
+28/01/2026,C,22:00-06:00,COMP-05,Colada Continua 02,Colada,Colada,Paola Gutiérrez Arce,480,94,3.55,95,92,3,0.6,55.2
+28/01/2026,A,06:00-14:00,COMP-07,Línea de Laminación 2,Laminación,Laminación,Elena Quiroga Salinas,480,31,0.9,442,431,11,0.14,60.34
+28/01/2026,B,14:00-22:00,COMP-07,Línea de Laminación 2,Laminación,Laminación,Rubén Chambi Tórrez,480,30,0.9,460,445,15,0.14,62.3
+28/01/2026,C,22:00-06:00,COMP-07,Línea de Laminación 2,Laminación,Laminación,Gabriela Rocha Medina,480,31,0.9,455,438,17,0.14,61.32
+29/01/2026,A,06:00-14:00,COMP-03,Colada Continua 01,Colada,Colada,Hernán Villca Rojas,480,91,3.55,100,96,4,0.6,57.6
+29/01/2026,B,14:00-22:00,COMP-03,Colada Continua 01,Colada,Colada,Mónica Aguilar Soria,480,107,3.55,95,91,4,0.6,54.6
+29/01/2026,C,22:00-06:00,COMP-03,Colada Continua 01,Colada,Colada,Julio Mamani Terrazas,480,45,3.55,109,105,4,0.6,63.0
+29/01/2026,A,06:00-14:00,COMP-04,Línea de Laminación 1,Laminación,Laminación,Wilson Ticona Paz,480,54,0.8,481,464,17,0.14,64.96
+29/01/2026,B,14:00-22:00,COMP-04,Línea de Laminación 1,Laminación,Laminación,Sandra Loayza Vega,480,60,0.8,467,454,13,0.14,63.56
+29/01/2026,C,22:00-06:00,COMP-04,Línea de Laminación 1,Laminación,Laminación,Marco Antezana Ríos,480,27,0.8,491,468,23,0.14,65.52
+29/01/2026,A,06:00-14:00,COMP-05,Colada Continua 02,Colada,Colada,Carla Fernández Ugarte,480,40,3.55,112,108,4,0.6,64.8
+29/01/2026,B,14:00-22:00,COMP-05,Colada Continua 02,Colada,Colada,Óscar Condori Lima,480,34,3.55,115,111,4,0.6,66.6
+29/01/2026,C,22:00-06:00,COMP-05,Colada Continua 02,Colada,Colada,Paola Gutiérrez Arce,480,86,3.55,101,98,3,0.6,58.8
+29/01/2026,A,06:00-14:00,COMP-07,Línea de Laminación 2,Laminación,Laminación,Elena Quiroga Salinas,480,59,0.9,416,404,12,0.14,56.56
+29/01/2026,B,14:00-22:00,COMP-07,Línea de Laminación 2,Laminación,Laminación,Rubén Chambi Tórrez,480,36,0.9,458,448,10,0.14,62.72
+29/01/2026,C,22:00-06:00,COMP-07,Línea de Laminación 2,Laminación,Laminación,Gabriela Rocha Medina,480,55,0.9,413,397,16,0.14,55.58
+30/01/2026,A,06:00-14:00,COMP-03,Colada Continua 01,Colada,Colada,Hernán Villca Rojas,480,38,3.55,112,106,6,0.6,63.6
+30/01/2026,B,14:00-22:00,COMP-03,Colada Continua 01,Colada,Colada,Mónica Aguilar Soria,480,104,3.55,97,93,4,0.6,55.8
+30/01/2026,C,22:00-06:00,COMP-03,Colada Continua 01,Colada,Colada,Julio Mamani Terrazas,480,19,3.55,116,112,4,0.6,67.2
+30/01/2026,A,06:00-14:00,COMP-04,Línea de Laminación 1,Laminación,Laminación,Wilson Ticona Paz,480,49,0.8,498,485,13,0.14,67.9
+30/01/2026,B,14:00-22:00,COMP-04,Línea de Laminación 1,Laminación,Laminación,Sandra Loayza Vega,480,14,0.8,555,537,18,0.14,75.18
+30/01/2026,C,22:00-06:00,COMP-04,Línea de Laminación 1,Laminación,Laminación,Marco Antezana Ríos,480,56,0.8,472,446,26,0.14,62.44
+30/01/2026,A,06:00-14:00,COMP-05,Colada Continua 02,Colada,Colada,Carla Fernández Ugarte,480,64,3.55,107,104,3,0.6,62.4
+30/01/2026,B,14:00-22:00,COMP-05,Colada Continua 02,Colada,Colada,Óscar Condori Lima,480,56,3.55,108,102,6,0.6,61.2
+30/01/2026,C,22:00-06:00,COMP-05,Colada Continua 02,Colada,Colada,Paola Gutiérrez Arce,480,53,3.55,107,102,5,0.6,61.2
+30/01/2026,A,06:00-14:00,COMP-07,Línea de Laminación 2,Laminación,Laminación,Elena Quiroga Salinas,480,21,0.9,448,432,16,0.14,60.48
+30/01/2026,B,14:00-22:00,COMP-07,Línea de Laminación 2,Laminación,Laminación,Rubén Chambi Tórrez,480,111,0.9,366,355,11,0.14,49.7
+30/01/2026,C,22:00-06:00,COMP-07,Línea de Laminación 2,Laminación,Laminación,Gabriela Rocha Medina,480,61,0.9,420,408,12,0.14,57.12
+31/01/2026,A,06:00-14:00,COMP-03,Colada Continua 01,Colada,Colada,Hernán Villca Rojas,480,17,3.55,118,113,5,0.6,67.8
+31/01/2026,B,14:00-22:00,COMP-03,Colada Continua 01,Colada,Colada,Mónica Aguilar Soria,480,52,3.55,110,106,4,0.6,63.6
+31/01/2026,C,22:00-06:00,COMP-03,Colada Continua 01,Colada,Colada,Julio Mamani Terrazas,480,52,3.55,110,106,4,0.6,63.6
+31/01/2026,A,06:00-14:00,COMP-04,Línea de Laminación 1,Laminación,Laminación,Wilson Ticona Paz,480,54,0.8,490,467,23,0.14,65.38
+31/01/2026,B,14:00-22:00,COMP-04,Línea de Laminación 1,Laminación,Laminación,Sandra Loayza Vega,480,42,0.8,497,473,24,0.14,66.22
+31/01/2026,C,22:00-06:00,COMP-04,Línea de Laminación 1,Laminación,Laminación,Marco Antezana Ríos,480,69,0.8,452,428,24,0.14,59.92
+31/01/2026,A,06:00-14:00,COMP-05,Colada Continua 02,Colada,Colada,Carla Fernández Ugarte,480,23,3.55,117,114,3,0.6,68.4
+31/01/2026,B,14:00-22:00,COMP-05,Colada Continua 02,Colada,Colada,Óscar Condori Lima,480,59,3.55,108,104,4,0.6,62.4
+31/01/2026,C,22:00-06:00,COMP-05,Colada Continua 02,Colada,Colada,Paola Gutiérrez Arce,480,70,3.55,105,100,5,0.6,60.0
+31/01/2026,A,06:00-14:00,COMP-07,Línea de Laminación 2,Laminación,Laminación,Elena Quiroga Salinas,480,49,0.9,431,422,9,0.14,59.08
+31/01/2026,B,14:00-22:00,COMP-07,Línea de Laminación 2,Laminación,Laminación,Rubén Chambi Tórrez,480,31,0.9,444,429,15,0.14,60.06
+31/01/2026,C,22:00-06:00,COMP-07,Línea de Laminación 2,Laminación,Laminación,Gabriela Rocha Medina,480,85,0.9,382,372,10,0.14,52.08

@@ -1,0 +1,36 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "b90193e0682d4e7cb44c",
+  "position": {
+    "x": 35,
+    "y": 620,
+    "width": 1840,
+    "height": 90,
+    "z": 1000,
+    "tabOrder": 1000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Simulacion historica: supone salida efectiva anticipada al maximo. La alerta de 30 dias permite gestionar; no obliga a despachar ese dia. El valor a costo es exposicion historica, no ahorro.",
+                    "textStyle": {
+                      "fontSize": "16pt",
+                      "color": "#16324F"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

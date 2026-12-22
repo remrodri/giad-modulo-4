@@ -1,0 +1,353 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "234cd63488a24e704eb9",
+  "position": {
+    "x": 18.18181818181818,
+    "y": 294.5454545454545,
+    "z": 2000,
+    "height": 65.454545454545453,
+    "width": 305.45454545454544,
+    "tabOrder": 2000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_produccion_turno"
+                    }
+                  },
+                  "Property": "Filas fact_produccion"
+                }
+              },
+              "queryRef": "fact_produccion_turno.Filas fact_produccion",
+              "nativeQueryRef": "Filas fact_produccion"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_produccion_turno"
+                    }
+                  },
+                  "Property": "Filas dim_activo"
+                }
+              },
+              "queryRef": "fact_produccion_turno.Filas dim_activo",
+              "nativeQueryRef": "Filas dim_activo"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_produccion_turno"
+                    }
+                  },
+                  "Property": "Filas dim_turno"
+                }
+              },
+              "queryRef": "fact_produccion_turno.Filas dim_turno",
+              "nativeQueryRef": "Filas dim_turno"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_produccion_turno"
+                    }
+                  },
+                  "Property": "Filas dim_fecha"
+                }
+              },
+              "queryRef": "fact_produccion_turno.Filas dim_fecha",
+              "nativeQueryRef": "Filas dim_fecha"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_produccion_turno"
+                    }
+                  },
+                  "Property": "Claves distintas activo"
+                }
+              },
+              "queryRef": "fact_produccion_turno.Claves distintas activo",
+              "nativeQueryRef": "Claves distintas activo"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_produccion_turno"
+                    }
+                  },
+                  "Property": "Vacíos activo"
+                }
+              },
+              "queryRef": "fact_produccion_turno.Vacíos activo",
+              "nativeQueryRef": "Vacíos activo"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_produccion_turno"
+                    }
+                  },
+                  "Property": "Claves distintas turno"
+                }
+              },
+              "queryRef": "fact_produccion_turno.Claves distintas turno",
+              "nativeQueryRef": "Claves distintas turno"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_produccion_turno"
+                    }
+                  },
+                  "Property": "Vacíos turno"
+                }
+              },
+              "queryRef": "fact_produccion_turno.Vacíos turno",
+              "nativeQueryRef": "Vacíos turno"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_produccion_turno"
+                    }
+                  },
+                  "Property": "Claves distintas fecha"
+                }
+              },
+              "queryRef": "fact_produccion_turno.Claves distintas fecha",
+              "nativeQueryRef": "Claves distintas fecha"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_produccion_turno"
+                    }
+                  },
+                  "Property": "Vacíos fecha"
+                }
+              },
+              "queryRef": "fact_produccion_turno.Vacíos fecha",
+              "nativeQueryRef": "Vacíos fecha"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_produccion_turno"
+                    }
+                  },
+                  "Property": "Granos distintos"
+                }
+              },
+              "queryRef": "fact_produccion_turno.Granos distintos",
+              "nativeQueryRef": "Granos distintos"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "fact_produccion_turno"
+                  }
+                },
+                "Property": "Filas fact_produccion"
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": true
+      }
+    }
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "1c3279f696ba63585359",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "fact_produccion_turno"
+              }
+            },
+            "Property": "Filas fact_produccion"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "8aaa892dabc542a39020",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "fact_produccion_turno"
+              }
+            },
+            "Property": "Filas dim_activo"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "a3134bc89c3bd8bb9d56",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "fact_produccion_turno"
+              }
+            },
+            "Property": "Filas dim_turno"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "4353b69ea728b0645d53",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "fact_produccion_turno"
+              }
+            },
+            "Property": "Filas dim_fecha"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "560a0ec28e53f0a987a7",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "fact_produccion_turno"
+              }
+            },
+            "Property": "Claves distintas activo"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "f7010de657d2acf3b4cb",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "fact_produccion_turno"
+              }
+            },
+            "Property": "Vacíos activo"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "46c87f8df317dd1828cf",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "fact_produccion_turno"
+              }
+            },
+            "Property": "Claves distintas turno"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "da6250b6661471f267ae",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "fact_produccion_turno"
+              }
+            },
+            "Property": "Vacíos turno"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "2b04c833a570cb9f33cf",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "fact_produccion_turno"
+              }
+            },
+            "Property": "Claves distintas fecha"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "c9647c355dc26e5bcca1",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "fact_produccion_turno"
+              }
+            },
+            "Property": "Vacíos fecha"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "a50b153dc55a7680fd7d",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "fact_produccion_turno"
+              }
+            },
+            "Property": "Granos distintos"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}

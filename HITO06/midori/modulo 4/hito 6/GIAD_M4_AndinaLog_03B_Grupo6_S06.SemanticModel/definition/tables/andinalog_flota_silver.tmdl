@@ -1,0 +1,87 @@
+table andinalog_flota_silver
+	lineageTag: 32d42166-43e2-4c93-9054-b77dd4a44bee
+
+	column camion_id
+		dataType: string
+		lineageTag: d409938a-d33f-4b13-8caf-ec02be6e1e64
+		summarizeBy: none
+		sourceColumn: camion_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column centro_distribucion_base
+		dataType: string
+		lineageTag: dda2ad34-3159-49b5-8a14-75cfb074c452
+		summarizeBy: none
+		sourceColumn: centro_distribucion_base
+
+		annotation SummarizationSetBy = Automatic
+
+	column capacidad_kg
+		dataType: int64
+		formatString: 0
+		lineageTag: 624f448d-3bf5-49ee-a8b7-dad05465f6ad
+		summarizeBy: sum
+		sourceColumn: capacidad_kg
+
+		annotation SummarizationSetBy = Automatic
+
+	column tipo_camion
+		dataType: string
+		lineageTag: e04610fe-4f86-4823-a5a8-02fdf925131e
+		summarizeBy: none
+		sourceColumn: tipo_camion
+
+		annotation SummarizationSetBy = Automatic
+
+	column antiguedad_anios
+		dataType: int64
+		formatString: 0
+		lineageTag: d128e106-8854-4894-aaa5-4c0e2f3dd28d
+		summarizeBy: sum
+		sourceColumn: antiguedad_anios
+
+		annotation SummarizationSetBy = Automatic
+
+	column fecha_ultimo_mantenimiento
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 171c9357-d068-4773-839a-648b9a11e43e
+		summarizeBy: none
+		sourceColumn: fecha_ultimo_mantenimiento
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	partition andinalog_flota_silver = m
+		mode: import
+		source =
+				let
+				    Origen = Csv.Document(
+				        File.Contents(RutaSilver & "andinalog_flota_silver.csv"),
+				        [Delimiter=",", Columns=6, Encoding=65001, QuoteStyle=QuoteStyle.None]
+				    ),
+				    #"Encabezados promovidos" =
+				        Table.PromoteHeaders(
+				            Origen,
+				            [PromoteAllScalars=true]
+				        ),
+				    #"Tipo de columna cambiado" =
+				        Table.TransformColumnTypes(
+				            #"Encabezados promovidos",
+				            {
+				                {"camion_id", type text},
+				                {"centro_distribucion_base", type text},
+				                {"capacidad_kg", Int64.Type},
+				                {"tipo_camion", type text},
+				                {"antiguedad_anios", Int64.Type},
+				                {"fecha_ultimo_mantenimiento", type date}
+				            },
+				            "en-US"
+				        )
+				in
+				    #"Tipo de columna cambiado"
+
+	annotation PBI_ResultType = Table
+

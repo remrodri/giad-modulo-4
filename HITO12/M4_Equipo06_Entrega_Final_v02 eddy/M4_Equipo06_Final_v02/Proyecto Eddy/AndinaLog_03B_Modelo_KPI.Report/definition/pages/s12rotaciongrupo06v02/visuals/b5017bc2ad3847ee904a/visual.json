@@ -1,0 +1,68 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "b5017bc2ad3847ee904a",
+  "position": {
+    "x": 35,
+    "y": 430,
+    "width": 1820,
+    "height": 170,
+    "z": 1000,
+    "tabOrder": 1000
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_inventory_tracking_silver"
+                    }
+                  },
+                  "Property": "S12 Vencidos Evitables"
+                }
+              },
+              "queryRef": "andinalog_inventory_tracking_silver.S12 Vencidos Evitables",
+              "nativeQueryRef": "S12 Vencidos Evitables",
+              "displayName": "S12 Vencidos Evitables"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_inventory_tracking_silver"
+                    }
+                  },
+                  "Property": "S12 Vencidos Residuales"
+                }
+              },
+              "queryRef": "andinalog_inventory_tracking_silver.S12 Vencidos Residuales",
+              "nativeQueryRef": "S12 Vencidos Residuales",
+              "displayName": "S12 Vencidos Residuales"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_inventory_tracking_silver"
+                    }
+                  },
+                  "Property": "S12 Lotes a Anticipar"
+                }
+              },
+              "queryRef": "andinalog_inventory_tracking_silver.S12 Lotes a Anticipar",
+              "nativeQueryRef": "S12 Lotes a Anticipar",
+              "displayName": "S12 Lotes a Anticipar"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "s10Footer20261026",
+  "position": {
+    "x": 70,
+    "y": 1005,
+    "z": 7000,
+    "height": 40,
+    "width": 1710,
+    "tabOrder": 7000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Interpretación: precisión = proporción de alertas acertadas; cobertura = proporción de desviaciones futuras detectadas. Fuente: AndinaLog Silver v10.",
+                    "textStyle": {
+                      "fontSize": "10pt",
+                      "color": "#5F6670"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

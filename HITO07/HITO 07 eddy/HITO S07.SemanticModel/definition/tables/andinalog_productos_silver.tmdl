@@ -1,0 +1,80 @@
+table andinalog_productos_silver
+	lineageTag: adde4ce5-cde2-4c79-8134-d8b576fa4b22
+
+	column producto_id
+		dataType: string
+		lineageTag: a6fe21cb-ab28-45c7-a63e-60c5331cbcc2
+		summarizeBy: none
+		sourceColumn: producto_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column nombre_producto
+		dataType: string
+		lineageTag: 66b86283-a240-4668-9da1-27d833ea9bb9
+		summarizeBy: none
+		sourceColumn: nombre_producto
+
+		annotation SummarizationSetBy = Automatic
+
+	column categoria_logistica
+		dataType: string
+		lineageTag: ea14bb52-a7cc-405d-8313-f78c201d7223
+		summarizeBy: none
+		sourceColumn: categoria_logistica
+
+		annotation SummarizationSetBy = Automatic
+
+	column temperatura_conservacion_requerida_c
+		dataType: int64
+		formatString: 0
+		lineageTag: ab89cbe2-b946-416a-9ff8-5d24d9268604
+		summarizeBy: sum
+		sourceColumn: temperatura_conservacion_requerida_c
+
+		annotation SummarizationSetBy = Automatic
+
+	column tolerancia_temperatura_c
+		dataType: int64
+		formatString: 0
+		lineageTag: b32b120f-0cba-46cb-ac74-0626845fe22a
+		summarizeBy: sum
+		sourceColumn: tolerancia_temperatura_c
+
+		annotation SummarizationSetBy = Automatic
+
+	column costo_unitario_bob
+		dataType: double
+		lineageTag: 83fdeab0-d81e-4907-8e22-af3c3862c002
+		summarizeBy: sum
+		sourceColumn: costo_unitario_bob
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column precio_unitario_bob
+		dataType: double
+		lineageTag: bdad1b10-59b9-49c2-9429-f98f1634d1e8
+		summarizeBy: sum
+		sourceColumn: precio_unitario_bob
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition andinalog_productos_silver = m
+		mode: import
+		source =
+				let
+				    Origen = Csv.Document(File.Contents(RutaSilver & "andinalog_productos_silver.csv"),[Delimiter=",", Columns=7, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+				    #"Usar la primera fila como encabezado" = Table.PromoteHeaders(Origen, [PromoteAllScalars=true]),
+				    #"Tipo cambiado" = Table.TransformColumnTypes(#"Usar la primera fila como encabezado",{{"producto_id", type text}, {"nombre_producto", type text}, {"categoria_logistica", type text}, {"temperatura_conservacion_requerida_c", type number}, {"tolerancia_temperatura_c", type number}, {"costo_unitario_bob", type number}, {"precio_unitario_bob", type number}}),
+				    #"Cambiar tipo" = Table.TransformColumnTypes(#"Tipo cambiado",{{"producto_id", type text}, {"nombre_producto", type text}, {"categoria_logistica", type text}, {"temperatura_conservacion_requerida_c", Int64.Type}, {"tolerancia_temperatura_c", Int64.Type}, {"costo_unitario_bob", type number}, {"precio_unitario_bob", type number}})
+				in
+				    #"Cambiar tipo"
+
+	annotation PBI_NavigationStepName = Navegación
+
+	annotation PBI_ResultType = Table
+

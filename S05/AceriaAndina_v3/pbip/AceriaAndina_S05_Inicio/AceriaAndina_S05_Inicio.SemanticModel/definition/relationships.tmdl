@@ -1,0 +1,16 @@
+relationship AutoDetected_14ded698-5da9-4169-bcd7-391ee691e12f
+	crossFilteringBehavior: bothDirections
+	fromCardinality: one
+	fromColumn: ordenes_activo.id_orden
+	toColumn: fact_ordenes_silver.id_orden
+
+relationship a4668a46-beda-94dc-2d70-8b3e30356237
+	crossFilteringBehavior: bothDirections
+	fromCardinality: one
+	fromColumn: catalogo_tecnicos.id_activo_erp
+	toColumn: catalogo_activos.id_activo_erp
+
+relationship dabc719c-9b0f-276d-5646-3201141ec8a5
+	fromColumn: ordenes_activo.id_activo
+	toColumn: catalogo_activos.id_activo_erp
+

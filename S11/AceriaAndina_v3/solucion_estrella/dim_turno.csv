@@ -1,0 +1,4 @@
+turno,horario,nocturno
+A,06:00-14:00,False
+B,14:00-22:00,False
+C,22:00-06:00,True

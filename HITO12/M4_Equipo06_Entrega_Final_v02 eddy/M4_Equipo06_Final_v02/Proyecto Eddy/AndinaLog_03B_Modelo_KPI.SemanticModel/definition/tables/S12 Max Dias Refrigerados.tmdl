@@ -1,0 +1,18 @@
+table 'S12 Max Dias Refrigerados'
+	lineageTag: 743ee59a-522d-4683-abaa-3d41f65491e9
+
+	measure 'S12 Max Dias' = SELECTEDVALUE('S12 Max Dias Refrigerados'[Value], 30)
+		formatString: #,0
+		displayFolder: Revision S12
+		lineageTag: e6647016-9067-4829-887a-a8f50a04bc77
+
+	column Value
+		dataType: int64
+		lineageTag: 06db5fc6-f095-4afc-900b-cb4b48633515
+		summarizeBy: none
+		sourceColumn: [Value]
+
+	partition 'S12 Max Dias Refrigerados' = calculated
+		mode: import
+		source = GENERATESERIES(30, 60, 1)
+

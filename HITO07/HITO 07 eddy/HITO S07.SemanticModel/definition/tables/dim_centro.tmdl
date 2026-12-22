@@ -1,0 +1,29 @@
+table dim_centro
+	lineageTag: 06e3306f-77a1-4a5a-b325-31bf027825c9
+
+	column centro
+		dataType: string
+		lineageTag: 93662f61-20c7-4793-a959-adab94f82e19
+		summarizeBy: none
+		sourceColumn: centro
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_centro = m
+		mode: import
+		source =
+				let
+				    Origen = fact_inventario,
+				    #"Otras columnas quitadas" = Table.SelectColumns(Origen,{"centro_distribucion"}),
+				    #"Texto recortado" = Table.TransformColumns(#"Otras columnas quitadas",{{"centro_distribucion", Text.Trim, type text}}),
+				    #"Texto limpio" = Table.TransformColumns(#"Texto recortado",{{"centro_distribucion", Text.Clean, type text}}),
+				    #"Duplicados quitados" = Table.Distinct(#"Texto limpio"),
+				    #"Filas ordenadas" = Table.Sort(#"Duplicados quitados",{{"centro_distribucion", Order.Ascending}}),
+				    #"Columnas con nombre cambiado" = Table.RenameColumns(#"Filas ordenadas",{{"centro_distribucion", "centro"}})
+				in
+				    #"Columnas con nombre cambiado"
+
+	annotation PBI_NavigationStepName = Navegación
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,89 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "26c7737fadd568d0588a",
+  "position": {
+    "x": 20,
+    "y": 20,
+    "z": 0,
+    "height": 500,
+    "width": 900,
+    "tabOrder": 0
+  },
+  "visual": {
+    "visualType": "pivotTable",
+    "query": {
+      "queryState": {
+        "Rows": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_activo"
+                    }
+                  },
+                  "Property": "area"
+                }
+              },
+              "queryRef": "dim_activo.area",
+              "nativeQueryRef": "area",
+              "active": true
+            }
+          ]
+        },
+        "Columns": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_fecha"
+                    }
+                  },
+                  "Property": "anio"
+                }
+              },
+              "queryRef": "dim_fecha.anio",
+              "nativeQueryRef": "anio",
+              "active": true
+            }
+          ]
+        },
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_produccion_turno"
+                    }
+                  },
+                  "Property": "Participacion Critica Sin VAR"
+                }
+              },
+              "queryRef": "fact_produccion_turno.Participacion Critica Sin VAR",
+              "nativeQueryRef": "Participacion Critica Sin VAR"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_produccion_turno"
+                    }
+                  },
+                  "Property": "Participacion Critica VAR"
+                }
+              },
+              "queryRef": "fact_produccion_turno.Participacion Critica VAR",
+              "nativeQueryRef": "Participacion Critica VAR"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

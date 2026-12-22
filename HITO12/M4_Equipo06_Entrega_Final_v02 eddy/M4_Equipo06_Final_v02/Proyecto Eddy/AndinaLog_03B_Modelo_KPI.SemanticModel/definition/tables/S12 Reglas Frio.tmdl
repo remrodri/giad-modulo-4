@@ -1,0 +1,19 @@
+table 'S12 Reglas Frio'
+	lineageTag: 9760d17f-5001-4246-9638-95828e4b880b
+
+	column id
+		dataType: int64
+		lineageTag: 135c724e-64bb-4e76-8fe9-3f63fc9ab2f7
+		summarizeBy: none
+		sourceColumn: [id]
+
+	column regla
+		dataType: string
+		lineageTag: 54be9d81-d84d-4451-916f-df0c65c27761
+		summarizeBy: none
+		sourceColumn: [regla]
+
+	partition 'S12 Reglas Frio' = calculated
+		mode: import
+		source = DATATABLE("id", INTEGER, "regla", STRING, {{1, "Variacion > 0,5 C"}, {2, "Desviacion actual"}, {3, "Actual o variacion"}})
+

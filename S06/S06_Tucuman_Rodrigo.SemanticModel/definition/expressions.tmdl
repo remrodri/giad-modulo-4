@@ -1,0 +1,47 @@
+expression RutaCrudo = "C:\GIAD\AceriaAndina_v3\crudo\" meta [IsParameterQuery = true, Type = "Text", IsParameterQueryRequired = true]
+	lineageTag: bcc76008-d610-5ab0-a66d-b0a1a4667e60
+
+	annotation PBI_ResultType = Text
+
+expression exc_ordenes_sin_activo =
+		let
+		    Anti = Table.NestedJoin(fact_ordenes_silver, {"id_activo"}, catalogo_activos, {"id_activo_erp"}, "Catalogo", JoinKind.LeftAnti),
+		    Resultado = Table.RemoveColumns(Anti, {"Catalogo"})
+		in
+		    Resultado
+	lineageTag: 617e554a-7d75-5099-8d75-f97682da6d9e
+
+	annotation PBI_ResultType = Table
+
+expression catalogo_activos =
+		let
+		    Origen = Excel.Workbook(File.Contents(RutaCrudo & "catalogo_activos.xlsx"), null, true),
+		    Hoja = Origen{[Item = "Maestro_Activos", Kind = "Sheet"]}[Data],
+		    Encabezados = Table.PromoteHeaders(Hoja, [PromoteAllScalars = true]),
+		    TiposFecha = Table.TransformColumnTypes(Encabezados, {{"fecha_instalacion", type date}}, "es-BO"),
+		    Tipos = Table.TransformColumnTypes(TiposFecha, {{"id_activo_erp", type text}, {"id_activo_planta", type text}, {"nombre_activo", type text}, {"area", type text}, {"criticidad", type text}, {"responsable", type text}}, "en-US")
+		in
+		    Tipos
+	lineageTag: c1a7eeef-12dc-4d6b-bd48-38f8dc8c51a5
+
+	annotation PBI_ResultType = Table
+
+expression produccion =
+		let
+		    Origen = Folder.Files(RutaCrudo & "produccion"),
+		    SoloCsv = Table.SelectRows(Origen, each [Extension] = ".csv"),
+		    Leidas = Table.AddColumn(SoloCsv, "Datos", each Table.RenameColumns(Table.PromoteHeaders(Csv.Document([Content], [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]), [PromoteAllScalars = true]), {{"minutos_paro", "minutos_parada"}}, MissingField.Ignore)),
+		    Seleccion = Table.SelectColumns(Leidas, {"Name", "Datos"}),
+		    Archivo = Table.RenameColumns(Seleccion, {{"Name", "archivo_origen"}}),
+		    Anexada = Table.ExpandTableColumn(Archivo, "Datos", {"fecha", "turno", "horario_turno", "id_activo", "nombre_activo", "area", "etapa", "supervisor", "minutos_planificados", "minutos_parada", "ciclo_ideal_min_unidad", "unidades_totales", "unidades_buenas", "unidades_rechazadas", "peso_unidad_t", "toneladas_buenas"}),
+		    TiposFecha = Table.TransformColumnTypes(Anexada, {{"fecha", type date}}, "es-BO"),
+		    Tipos = Table.TransformColumnTypes(TiposFecha, {{"turno", type text}, {"horario_turno", type text}, {"id_activo", type text}, {"nombre_activo", type text}, {"area", type text}, {"etapa", type text}, {"supervisor", type text}, {"minutos_planificados", Int64.Type}, {"minutos_parada", Int64.Type}, {"ciclo_ideal_min_unidad", type number}, {"unidades_totales", Int64.Type}, {"unidades_buenas", Int64.Type}, {"unidades_rechazadas", Int64.Type}, {"peso_unidad_t", type number}, {"toneladas_buenas", type number}}, "en-US"),
+		    CodigoNormalizado = Table.TransformColumns(Tipos, {{"id_activo", each Text.Replace(Text.Upper(Text.Trim(_)), " ", "-"), type text}}),
+		    SinDuplicados = Table.Distinct(CodigoNormalizado),
+		    Calidad = Table.AddColumn(SinDuplicados, "calidad_fila", each if [unidades_totales] = null then "Revisar: unidades vacías" else if [minutos_parada] > 480 then "Revisar: parada mayor a 480" else "OK", type text)
+		in
+		    Calidad
+	lineageTag: 6138e322-06ce-4a0d-9efc-f5e27b527739
+
+	annotation PBI_ResultType = Table
+

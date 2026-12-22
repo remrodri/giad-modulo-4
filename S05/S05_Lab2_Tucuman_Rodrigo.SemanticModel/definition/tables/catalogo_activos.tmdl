@@ -1,0 +1,76 @@
+table catalogo_activos
+	lineageTag: 0f25fd5c-18a7-59a6-897c-4fde3ded986b
+
+	column id_activo_erp
+		dataType: string
+		lineageTag: d4dc8974-3a33-58a2-8c7f-aa60eb8df3b0
+		summarizeBy: none
+		sourceColumn: id_activo_erp
+
+		annotation SummarizationSetBy = Automatic
+
+	column id_activo_planta
+		dataType: string
+		lineageTag: b87cc6cf-82f4-5ac3-8132-24269391bf9d
+		summarizeBy: none
+		sourceColumn: id_activo_planta
+
+		annotation SummarizationSetBy = Automatic
+
+	column nombre_activo
+		dataType: string
+		lineageTag: e211b1fe-a403-5f47-8715-b6de5db399c1
+		summarizeBy: none
+		sourceColumn: nombre_activo
+
+		annotation SummarizationSetBy = Automatic
+
+	column area
+		dataType: string
+		lineageTag: 6a70cde8-668b-5dde-89be-8371ca7a1595
+		summarizeBy: none
+		sourceColumn: area
+
+		annotation SummarizationSetBy = Automatic
+
+	column criticidad
+		dataType: string
+		lineageTag: 6f4e4fa2-b0bc-5887-9119-815ade8c3d62
+		summarizeBy: none
+		sourceColumn: criticidad
+
+		annotation SummarizationSetBy = Automatic
+
+	column responsable
+		dataType: string
+		lineageTag: 0c5756d2-8a00-51f6-aa5c-5f9eaf72c178
+		summarizeBy: none
+		sourceColumn: responsable
+
+		annotation SummarizationSetBy = Automatic
+
+	column fecha_instalacion
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: 798cbd88-561e-5631-bf46-6e78b1a4c7e4
+		summarizeBy: none
+		sourceColumn: fecha_instalacion
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	partition catalogo_activos = m
+		mode: import
+		source =
+				let
+				    Origen = Excel.Workbook(File.Contents(RutaCrudo & "catalogo_activos.xlsx"), null, true),
+				    Hoja = Origen{[Item = "Maestro_Activos", Kind = "Sheet"]}[Data],
+				    Encabezados = Table.PromoteHeaders(Hoja, [PromoteAllScalars = true]),
+				    TiposFecha = Table.TransformColumnTypes(Encabezados, {{"fecha_instalacion", type date}}, "es-BO"),
+				    Tipos = Table.TransformColumnTypes(TiposFecha, {{"id_activo_erp", type text}, {"id_activo_planta", type text}, {"nombre_activo", type text}, {"area", type text}, {"criticidad", type text}, {"responsable", type text}}, "en-US")
+				in
+				    Tipos
+
+	annotation PBI_ResultType = Table
+

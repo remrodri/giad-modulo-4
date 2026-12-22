@@ -1,0 +1,110 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "bcc081d181fa7eb76568",
+  "position": {
+    "x": 10,
+    "y": 20,
+    "z": 0,
+    "height": 79,
+    "width": 586,
+    "tabOrder": 0
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_produccion_turno"
+                    }
+                  },
+                  "Property": "Toneladas"
+                }
+              },
+              "queryRef": "fact_produccion_turno.Toneladas",
+              "nativeQueryRef": "Toneladas"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_produccion_turno"
+                    }
+                  },
+                  "Property": "Toneladas Criticas"
+                }
+              },
+              "queryRef": "fact_produccion_turno.Toneladas Criticas",
+              "nativeQueryRef": "Toneladas Criticas"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_produccion_turno"
+                    }
+                  },
+                  "Property": "Participacion Critica"
+                }
+              },
+              "queryRef": "fact_produccion_turno.Participacion Critica",
+              "nativeQueryRef": "Participacion Critica"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_produccion_turno"
+                    }
+                  },
+                  "Property": "Participacion Critica Sin VAR"
+                }
+              },
+              "queryRef": "fact_produccion_turno.Participacion Critica Sin VAR",
+              "nativeQueryRef": "Participacion Critica Sin VAR"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_produccion_turno"
+                    }
+                  },
+                  "Property": "Participacion Critica VAR"
+                }
+              },
+              "queryRef": "fact_produccion_turno.Participacion Critica VAR",
+              "nativeQueryRef": "Participacion Critica VAR"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "fact_produccion_turno"
+                  }
+                },
+                "Property": "Participacion Critica Sin VAR"
+              }
+            },
+            "direction": "Descending"
+          }
+        ]
+      }
+    }
+  }
+}

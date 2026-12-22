@@ -1,0 +1,128 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "11c7c01c814248bc942b",
+  "position": {
+    "x": 35,
+    "y": 270,
+    "width": 1820,
+    "height": 400,
+    "z": 1000,
+    "tabOrder": 1000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Reglas de alerta termica"
+                    }
+                  },
+                  "Property": "regla"
+                }
+              },
+              "queryRef": "Reglas de alerta termica.regla",
+              "nativeQueryRef": "regla",
+              "displayName": "regla"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_iot_telemetry_silver"
+                    }
+                  },
+                  "Property": "Alertas regla seleccionada"
+                }
+              },
+              "queryRef": "andinalog_iot_telemetry_silver.Alertas regla seleccionada",
+              "nativeQueryRef": "Alertas regla seleccionada",
+              "displayName": "Alertas regla seleccionada"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_iot_telemetry_silver"
+                    }
+                  },
+                  "Property": "Aciertos regla seleccionada"
+                }
+              },
+              "queryRef": "andinalog_iot_telemetry_silver.Aciertos regla seleccionada",
+              "nativeQueryRef": "Aciertos regla seleccionada",
+              "displayName": "Aciertos regla seleccionada"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_iot_telemetry_silver"
+                    }
+                  },
+                  "Property": "Precision regla seleccionada"
+                }
+              },
+              "queryRef": "andinalog_iot_telemetry_silver.Precision regla seleccionada",
+              "nativeQueryRef": "Precision regla seleccionada",
+              "displayName": "Precision regla seleccionada"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_iot_telemetry_silver"
+                    }
+                  },
+                  "Property": "Cobertura regla seleccionada"
+                }
+              },
+              "queryRef": "andinalog_iot_telemetry_silver.Cobertura regla seleccionada",
+              "nativeQueryRef": "Cobertura regla seleccionada",
+              "displayName": "Cobertura regla seleccionada"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_iot_telemetry_silver"
+                    }
+                  },
+                  "Property": "Falsas alertas regla seleccionada"
+                }
+              },
+              "queryRef": "andinalog_iot_telemetry_silver.Falsas alertas regla seleccionada",
+              "nativeQueryRef": "Falsas alertas regla seleccionada",
+              "displayName": "Falsas alertas regla seleccionada"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "total": [
+        {
+          "properties": {
+            "totals": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "365ff2c18ed992abaece",
+  "position": {
+    "x": 1101,
+    "y": 130,
+    "z": 7000,
+    "height": 190,
+    "width": 520,
+    "tabOrder": 5000
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_inventory_tracking_silver"
+                    }
+                  },
+                  "Property": "Lotes salidos vencidos"
+                }
+              },
+              "queryRef": "andinalog_inventory_tracking_silver.Lotes salidos vencidos",
+              "nativeQueryRef": "Lotes vencidos",
+              "displayName": "Lotes vencidos",
+              "format": "#,0"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_inventory_tracking_silver"
+                    }
+                  },
+                  "Property": "Meta lotes vencidos"
+                }
+              },
+              "queryRef": "andinalog_inventory_tracking_silver.Meta lotes vencidos",
+              "nativeQueryRef": "Meta",
+              "displayName": "Meta"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_inventory_tracking_silver"
+                    }
+                  },
+                  "Property": "Brecha lotes vencidos"
+                }
+              },
+              "queryRef": "andinalog_inventory_tracking_silver.Brecha lotes vencidos",
+              "nativeQueryRef": "Brecha ",
+              "displayName": "Brecha "
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_inventory_tracking_silver"
+                    }
+                  },
+                  "Property": "Estado lotes vencidos"
+                }
+              },
+              "queryRef": "andinalog_inventory_tracking_silver.Estado lotes vencidos",
+              "nativeQueryRef": "Estado ",
+              "displayName": "Estado "
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "general": [
+        {
+          "properties": {
+            "altText": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Cantidad de lotes cuya fecha de salida es posterior al vencimiento. Meta 800, verde hasta 800 y rojo sobre 1.100.'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

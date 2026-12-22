@@ -1,0 +1,48 @@
+expression RutaCrudo = "C:\GIAD\AceriaAndina_v3\crudo\" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=false]
+	lineageTag: 2e485451-6066-4b65-be8c-896362347ce8
+
+	annotation PBI_ResultType = Text
+
+expression Parameter = #"Sample file" meta [IsParameterQuery=true, BinaryIdentifier=#"Sample file", Type="Binary", IsParameterQueryRequired=false]
+	lineageTag: c36644d6-d318-48a5-b4f9-919fe3cbf245
+	queryGroup: 'Transform file from produccion\Helper queries'
+
+	annotation PBI_ResultType = Binary
+
+expression 'Sample file' =
+		let
+		  Source = Folder.Files(RutaCrudo & "produccion"),
+		  #"Filtered hidden files" = Table.SelectRows(Source, each [Attributes]?[Hidden]? <> true),
+		  Navigation = #"Filtered hidden files"{0}[Content]
+		in
+		  Navigation
+	lineageTag: 0bd7e68f-f0b6-497c-b0cc-6d5e87cf36b6
+	queryGroup: 'Transform file from produccion\Helper queries'
+
+	annotation PBI_ResultType = Binary
+
+expression 'Transform Sample file' =
+		let
+		  Source = Csv.Document(Parameter, [Delimiter = ",", Columns = 16, Encoding = 65001, QuoteStyle = QuoteStyle.None]),
+		  #"Promoted headers" = Table.PromoteHeaders(Source, [PromoteAllScalars = true])
+		in
+		  #"Promoted headers"
+	lineageTag: e661c2c9-7a20-4e0b-b6bb-ceb8c58493ec
+	queryGroup: 'Transform file from produccion'
+
+	annotation PBI_ResultType = Table
+
+expression 'Transform file' =
+		let
+		    Source = (Parameter as binary) => let
+		  Source = Csv.Document(Parameter, [Delimiter = ",", Columns = 16, Encoding = 65001, QuoteStyle = QuoteStyle.None]),
+		  #"Promoted headers" = Table.PromoteHeaders(Source, [PromoteAllScalars = true])
+		in
+		  #"Promoted headers"
+		in
+		    Source
+	lineageTag: ec8bc7f4-a913-4e02-9304-083bc7c2e491
+	queryGroup: 'Transform file from produccion\Helper queries'
+
+	annotation PBI_ResultType = Function
+

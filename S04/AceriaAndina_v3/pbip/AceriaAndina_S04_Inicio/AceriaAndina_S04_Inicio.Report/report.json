@@ -1,0 +1,44 @@
+{
+  "config": "{\"version\":\"5.68\",\"themeCollection\":{},\"activeSectionIndex\":0,\"linguisticSchemaSyncVersion\":2}",
+  "layoutOptimization": 0,
+  "sections": [
+    {
+      "config": "{}",
+      "displayName": "Práctica S04",
+      "displayOption": 1,
+      "filters": "[]",
+      "height": 720.00,
+      "name": "ReportSection1",
+      "visualContainers": [
+        {
+          "config": "{\"name\":\"1bd0b184380734fe8400\",\"layouts\":[{\"id\":0,\"position\":{\"x\":432.05047318611986,\"y\":105.99369085173502,\"z\":1,\"width\":300,\"height\":300,\"tabOrder\":1}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"catalogo_activos.area\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"c\",\"Entity\":\"catalogo_activos\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"area\"},\"Name\":\"catalogo_activos.area\",\"NativeReferenceName\":\"area\"}]},\"objects\":{\"data\":[{\"properties\":{\"mode\":{\"expr\":{\"Literal\":{\"Value\":\"'Basic'\"}}}}}],\"general\":[{\"properties\":{\"filter\":{\"filter\":{\"Version\":2,\"From\":[{\"Name\":\"c\",\"Entity\":\"catalogo_activos\",\"Type\":0}],\"Where\":[{\"Condition\":{\"In\":{\"Expressions\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"area\"}}],\"Values\":[[{\"Literal\":{\"Value\":\"'Colada'\"}}]]}}}]}}}}]}}}",
+          "filters": "[]",
+          "height": 300.00,
+          "width": 300.00,
+          "x": 432.05,
+          "y": 105.99,
+          "z": 1.00
+        },
+        {
+          "config": "{\"name\":\"d5f8621a86e9dfd4070f\",\"layouts\":[{\"id\":0,\"position\":{\"x\":68.19672131147541,\"y\":117.50819672131148,\"z\":0,\"width\":317.98107255520506,\"height\":144.35331230283913,\"tabOrder\":0}}],\"singleVisual\":{\"visualType\":\"tableEx\",\"projections\":{\"Values\":[{\"queryRef\":\"catalogo_activos.nombre_activo\"},{\"queryRef\":\"Sum(produccion.minutos_parada)\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"c\",\"Entity\":\"catalogo_activos\",\"Type\":0},{\"Name\":\"p\",\"Entity\":\"produccion\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"nombre_activo\"},\"Name\":\"catalogo_activos.nombre_activo\",\"NativeReferenceName\":\"nombre_activo\"},{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"p\"}},\"Property\":\"minutos_parada\"}},\"Function\":0},\"Name\":\"Sum(produccion.minutos_parada)\",\"NativeReferenceName\":\"minutos_parada\"}],\"OrderBy\":[{\"Direction\":1,\"Expression\":{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"p\"}},\"Property\":\"minutos_parada\"}},\"Function\":0}}}]}}}",
+          "filters": "[]",
+          "height": 144.35,
+          "width": 317.98,
+          "x": 68.20,
+          "y": 117.51,
+          "z": 0.00
+        },
+        {
+          "config": "{\"name\":\"ff1b9a7016b348d2628f\",\"layouts\":[{\"id\":0,\"position\":{\"x\":841.4608695652174,\"y\":93.49565217391304,\"z\":2,\"width\":299.8107255520505,\"height\":193.81703470031547,\"tabOrder\":2}}],\"singleVisual\":{\"visualType\":\"cardVisual\",\"projections\":{\"Data\":[{\"queryRef\":\"catalogo_activos.Total Minutos Parada\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"c\",\"Entity\":\"catalogo_activos\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"Total Minutos Parada\"},\"Name\":\"catalogo_activos.Total Minutos Parada\",\"NativeReferenceName\":\"Total Minutos Parada\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"Total Minutos Parada\"}}}]},\"hasDefaultSort\":true,\"objects\":{\"layout\":[{\"properties\":{\"calloutSize\":{\"expr\":{\"Literal\":{\"Value\":\"100D\"}}},\"alignment\":{\"expr\":{\"Literal\":{\"Value\":\"'top'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 193.82,
+          "width": 299.81,
+          "x": 841.46,
+          "y": 93.50,
+          "z": 2.00
+        }
+      ],
+      "width": 1280.00
+    }
+  ]
+}

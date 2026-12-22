@@ -1,0 +1,34 @@
+model Model
+	culture: es-MX
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+	valueFilterBehavior: independent
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+annotation PBI_QueryOrder = ["andinalog_iot_telemetry_silver","andinalog_productos_silver","andinalog_flota_silver","andinalog_inventory_tracking_silver","andinalog_warehouse_costs_silver","dim_centro","RutaSilver","resumen_viajes_S05","excepciones_producto_S05","prueba_combinacion_S05"]
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table andinalog_iot_telemetry_silver
+ref table DateTableTemplate_b642c6bf-5c0b-4cad-abec-d1603d8e1652
+ref table LocalDateTable_580e827c-ae17-4b84-9c54-9f7539ac19b7
+ref table andinalog_productos_silver
+ref table andinalog_flota_silver
+ref table LocalDateTable_881446cb-0a19-41e6-9ab1-c8a079f8cead
+ref table andinalog_inventory_tracking_silver
+ref table LocalDateTable_cd46d707-919c-47a0-8e18-2be84983d109
+ref table LocalDateTable_968cfc51-313e-4135-b99d-7fd6e1cffac6
+ref table LocalDateTable_01c95fcf-82b9-412e-920d-3e1c2528d04e
+ref table andinalog_warehouse_costs_silver
+ref table LocalDateTable_a160649e-d7fe-40b2-9037-5ff57bd22af8
+ref table dim_centro
+ref table dim_fecha
+ref table LocalDateTable_9b3ce2cb-1142-4168-8037-1ae81d56586c
+ref table resumen_viajes_S05
+
+ref cultureInfo es-MX
+

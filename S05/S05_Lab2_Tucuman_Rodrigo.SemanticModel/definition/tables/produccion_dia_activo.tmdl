@@ -1,0 +1,43 @@
+table produccion_dia_activo
+	lineageTag: 21c37530-d0db-491d-85e3-21e7f17ddccf
+
+	column fecha
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: cc6c0812-2433-4f45-b177-44f3b00f67f7
+		summarizeBy: none
+		sourceColumn: fecha
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column id_activo
+		dataType: string
+		lineageTag: 27810712-d04a-45ed-93aa-698d936be193
+		summarizeBy: none
+		sourceColumn: id_activo
+
+		annotation SummarizationSetBy = Automatic
+
+	column toneladas_buenas_total
+		dataType: double
+		lineageTag: cfcd1b7d-19f3-4db8-92ae-a05f26059b9f
+		summarizeBy: sum
+		sourceColumn: toneladas_buenas_total
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition produccion_dia_activo = m
+		mode: import
+		source =
+				let
+				  Source = produccion,
+				  #"Grouped rows" = Table.Group(Source, {"fecha", "id_activo"}, {{"toneladas_buenas_total", each List.Sum([toneladas_buenas]), type nullable number}})
+				in
+				  #"Grouped rows"
+
+	annotation PBI_ResultType = Table
+

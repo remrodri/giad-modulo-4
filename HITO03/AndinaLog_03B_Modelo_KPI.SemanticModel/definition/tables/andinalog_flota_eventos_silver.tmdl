@@ -1,0 +1,81 @@
+table andinalog_flota_eventos_silver
+	lineageTag: c235bb0c-ad85-42b0-9460-8a2f52f10d56
+
+	column camion_id
+		dataType: string
+		lineageTag: 38f008da-f677-41f7-81ad-0f7648361be5
+		summarizeBy: none
+		sourceColumn: camion_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column evento_id
+		dataType: string
+		lineageTag: 7c98f0f0-de05-4e3d-9ae5-20330ec168d4
+		summarizeBy: none
+		sourceColumn: evento_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column timestamp
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: d77c50a1-a08c-4496-b272-7b8e0ef95bb3
+		summarizeBy: none
+		sourceColumn: timestamp
+
+		annotation SummarizationSetBy = Automatic
+
+	column tipo
+		dataType: string
+		lineageTag: baf45f3f-98f5-4960-ad08-88cfd9cbaabd
+		summarizeBy: none
+		sourceColumn: tipo
+
+		annotation SummarizationSetBy = Automatic
+
+	column severidad
+		dataType: string
+		lineageTag: d9ca0641-ee5f-4e4f-a1ed-17ecf23bf4e5
+		summarizeBy: none
+		sourceColumn: severidad
+
+		annotation SummarizationSetBy = Automatic
+
+	column valor
+		dataType: double
+		lineageTag: 1257d797-c408-4ab5-9b35-bae12ddfab16
+		summarizeBy: sum
+		sourceColumn: valor
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column reconocido
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: 892715c7-c172-4e06-bac2-acd220486d1e
+		summarizeBy: none
+		sourceColumn: reconocido
+
+		annotation SummarizationSetBy = Automatic
+
+	partition andinalog_flota_eventos_silver = m
+		mode: import
+		source =
+				let
+				    Origen = Csv.Document(
+				        File.Contents(RutaSilver & "andinalog_flota_eventos_silver.csv"),
+				        [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]
+				    ),
+				    Encabezados = Table.PromoteHeaders(
+				        Origen,
+				        [PromoteAllScalars=true]
+				    ),
+				  #"Changed column type with locale" = Table.TransformColumnTypes(Encabezados, {{"timestamp", type datetime}, {"camion_id", type text}, {"evento_id", type text}, {"tipo", type text}, {"severidad", type text}, {"valor", type number}, {"reconocido", type logical}}, "en-US")
+				in
+				    #"Changed column type with locale"
+
+	annotation PBI_ResultType = Table
+

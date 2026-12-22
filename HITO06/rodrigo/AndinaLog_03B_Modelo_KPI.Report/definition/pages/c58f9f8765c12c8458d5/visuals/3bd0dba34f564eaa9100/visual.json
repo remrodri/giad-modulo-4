@@ -1,0 +1,71 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "3bd0dba34f564eaa9100",
+  "position": {
+    "x": 30,
+    "y": 490,
+    "z": 2,
+    "height": 400,
+    "width": 920,
+    "tabOrder": 2
+  },
+  "visual": {
+    "visualType": "pivotTable",
+    "query": {
+      "queryState": {
+        "Rows": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_flota_silver"
+                    }
+                  },
+                  "Property": "tipo_camion"
+                }
+              },
+              "queryRef": "andinalog_flota_silver.tipo_camion",
+              "nativeQueryRef": "tipo_camion",
+              "active": true
+            }
+          ]
+        },
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_iot_viaje_consolidado"
+                    }
+                  },
+                  "Property": "Viajes totales"
+                }
+              },
+              "queryRef": "andinalog_iot_viaje_consolidado.Viajes totales",
+              "nativeQueryRef": "Viajes totales"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_iot_telemetry_silver"
+                    }
+                  },
+                  "Property": "Lecturas"
+                }
+              },
+              "queryRef": "andinalog_iot_telemetry_silver.Lecturas",
+              "nativeQueryRef": "Lecturas"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

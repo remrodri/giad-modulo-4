@@ -1,0 +1,26 @@
+table 'Tasa Scrap'
+	lineageTag: 19f2c11c-5bc9-48a0-8b4c-89ac2babb784
+
+	measure 'Tasa Scrap Value' = SELECTEDVALUE('Tasa Scrap'[Tasa Scrap], 0.04)
+		formatString: 0.000
+		lineageTag: a64e776b-dcd3-4eac-a8dd-e85a21de84e8
+
+	column 'Tasa Scrap'
+		formatString: 0.000
+		lineageTag: ec08243e-48f4-41fd-912f-5224c4c78021
+		summarizeBy: none
+		sourceColumn: [Value]
+
+		extendedProperty ParameterMetadata =
+				{
+				  "version": 0
+				}
+
+		annotation SummarizationSetBy = User
+
+	partition 'Tasa Scrap' = calculated
+		mode: import
+		source = GENERATESERIES(0.02, 0.06, 0.005)
+
+	annotation PBI_Id = 8f2f8860c3c140b88a5e5b53e8d0e8c9
+

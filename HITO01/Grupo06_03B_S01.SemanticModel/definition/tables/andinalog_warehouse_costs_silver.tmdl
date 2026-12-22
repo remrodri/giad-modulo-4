@@ -1,0 +1,64 @@
+table andinalog_warehouse_costs_silver
+	lineageTag: 36a63619-e3bb-4d24-b65c-1b70502a8181
+
+	column centro_distribucion
+		dataType: string
+		lineageTag: 3f072368-7037-401a-8bb7-ed909cbd13bb
+		summarizeBy: none
+		sourceColumn: centro_distribucion
+
+		annotation SummarizationSetBy = Automatic
+
+	column rotacion_stock_dias
+		dataType: double
+		lineageTag: e24e0252-7161-46ad-a874-f58afb9484d3
+		summarizeBy: sum
+		sourceColumn: rotacion_stock_dias
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column perdida_mermas_bob
+		dataType: double
+		lineageTag: a4b0d121-6f1a-4ec8-8f08-816c9b7f0d2e
+		summarizeBy: sum
+		sourceColumn: perdida_mermas_bob
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column periodo_mes
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: a5305a98-6b41-42d1-ad2e-ed37cba55e3d
+		summarizeBy: none
+		sourceColumn: periodo_mes
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column costo_almacenamiento_mensual_bob
+		dataType: double
+		lineageTag: ca6803a2-43a0-453f-a65f-50538fcf772e
+		summarizeBy: sum
+		sourceColumn: costo_almacenamiento_mensual_bob
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition andinalog_warehouse_costs_silver = m
+		mode: import
+		source =
+				let
+				  Source = Csv.Document(File.Contents("C:\GIAD\GIAD-M3_datos_sinteticos_v10_silver\andinalog_warehouse_costs_silver.csv"), [Delimiter = ",", Columns = 5, QuoteStyle = QuoteStyle.None]),
+				  #"Promoted headers" = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				  #"Changed column type" = Table.TransformColumnTypes(#"Promoted headers", {{"centro_distribucion", type text}, {"rotacion_stock_dias", type number}, {"perdida_mermas_bob", type number}, {"periodo_mes", type date}, {"costo_almacenamiento_mensual_bob", type number}})
+				in
+				  #"Changed column type"
+
+	annotation PBI_ResultType = Table
+

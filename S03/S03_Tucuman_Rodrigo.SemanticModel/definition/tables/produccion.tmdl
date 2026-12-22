@@ -1,0 +1,176 @@
+table produccion
+	lineageTag: cc2ad179-b3bf-4eb3-b528-8a069a21920b
+
+	column 'Source.Name'
+		dataType: string
+		lineageTag: 9c2938a7-6939-4ac9-878d-a51317413a4d
+		summarizeBy: none
+		sourceColumn: Source.Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column fecha
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 8953040f-cf54-4e15-b092-8074e3b78424
+		summarizeBy: none
+		sourceColumn: fecha
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column turno
+		dataType: string
+		lineageTag: 5182767b-f66c-42a0-885b-a0eb3989e68d
+		summarizeBy: none
+		sourceColumn: turno
+
+		annotation SummarizationSetBy = Automatic
+
+	column horario_turno
+		dataType: string
+		lineageTag: 8b63b2b5-e91c-4c6d-b31a-6ea0fb3ddd77
+		summarizeBy: none
+		sourceColumn: horario_turno
+
+		annotation SummarizationSetBy = Automatic
+
+	column id_activo
+		dataType: string
+		lineageTag: dedc934a-d806-4e90-a741-87b72b668483
+		summarizeBy: none
+		sourceColumn: id_activo
+
+		annotation SummarizationSetBy = Automatic
+
+	column nombre_activo
+		dataType: string
+		lineageTag: 120d6b67-750b-4420-b5af-d7987457501f
+		summarizeBy: none
+		sourceColumn: nombre_activo
+
+		annotation SummarizationSetBy = Automatic
+
+	column area
+		dataType: string
+		lineageTag: 99a53ea1-4c43-4c91-abdd-e5ed35844f54
+		summarizeBy: none
+		sourceColumn: area
+
+		annotation SummarizationSetBy = Automatic
+
+	column etapa
+		dataType: string
+		lineageTag: f51d87d4-512f-4e47-af12-5c60e5ecf2f8
+		summarizeBy: none
+		sourceColumn: etapa
+
+		annotation SummarizationSetBy = Automatic
+
+	column supervisor
+		dataType: string
+		lineageTag: 0ba0325d-592e-4347-b494-e7d96ba7886a
+		summarizeBy: none
+		sourceColumn: supervisor
+
+		annotation SummarizationSetBy = Automatic
+
+	column minutos_planificados
+		dataType: int64
+		formatString: 0
+		lineageTag: 66a140fb-e308-4fea-bd0e-8d433a4439fe
+		summarizeBy: sum
+		sourceColumn: minutos_planificados
+
+		annotation SummarizationSetBy = Automatic
+
+	column minutos_parada
+		dataType: int64
+		formatString: 0
+		lineageTag: 9d8bd6e2-96bb-42dd-92f0-744d17956b32
+		summarizeBy: sum
+		sourceColumn: minutos_parada
+
+		annotation SummarizationSetBy = Automatic
+
+	column ciclo_ideal_min_unidad
+		dataType: double
+		lineageTag: 4abdab27-c1a0-4d8c-b5da-736ca7264eaa
+		summarizeBy: sum
+		sourceColumn: ciclo_ideal_min_unidad
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column unidades_totales
+		dataType: int64
+		formatString: 0
+		lineageTag: d3ddcda2-10c4-40d1-bb18-96c85841f1f2
+		summarizeBy: sum
+		sourceColumn: unidades_totales
+
+		annotation SummarizationSetBy = Automatic
+
+	column unidades_buenas
+		dataType: int64
+		formatString: 0
+		lineageTag: e9bb3fe7-0aac-4e0f-b1dc-2b8bd7973a90
+		summarizeBy: sum
+		sourceColumn: unidades_buenas
+
+		annotation SummarizationSetBy = Automatic
+
+	column unidades_rechazadas
+		dataType: int64
+		formatString: 0
+		lineageTag: 8bf042a0-0442-41ac-b72e-d020cf1a3b0d
+		summarizeBy: sum
+		sourceColumn: unidades_rechazadas
+
+		annotation SummarizationSetBy = Automatic
+
+	column peso_unidad_t
+		dataType: double
+		lineageTag: f229f8cc-bd35-421d-9efc-299bce1d3200
+		summarizeBy: sum
+		sourceColumn: peso_unidad_t
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column toneladas_buenas
+		dataType: double
+		lineageTag: 979fd9df-8e60-4534-8f2f-731cc00610cc
+		summarizeBy: sum
+		sourceColumn: toneladas_buenas
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition produccion = m
+		mode: import
+		source =
+				let
+				  Source = Folder.Files(RutaCrudo & "produccion"),
+				  #"Filtered hidden files" = Table.SelectRows(Source, each [Attributes]?[Hidden]? <> true),
+				  #"Added custom" = let
+				    rootPath = Text.TrimEnd(Value.Metadata(Value.Type(#"Filtered hidden files"))[FileSystemTable.RootPath]?, "\"),
+				    combinePaths = (path1, path2) => Text.Combine({Text.TrimEnd(path1, "\"), path2}, "\"),
+				    getRelativePath = (path, relativeTo) => Text.Middle(path, Text.Length(relativeTo) + 1)
+				in
+				    Table.AddColumn(#"Filtered hidden files", "Relative Path", each getRelativePath(combinePaths([Folder Path], [Name]), rootPath), type text),
+				  #"Invoke custom function" = Table.AddColumn(#"Added custom", "Transform file", each #"Transform file"([Content])),
+				  #"Renamed columns" = Table.RenameColumns(#"Invoke custom function", {{"Relative Path", "Source.Name"}}),
+				  #"Removed other columns" = Table.SelectColumns(#"Renamed columns", {"Source.Name", "Transform file"}),
+				  #"Expanded table column" = Table.ExpandTableColumn(#"Removed other columns", "Transform file", Table.ColumnNames(#"Transform file"(#"Sample file"))),
+				  #"Changed column type" = Table.TransformColumnTypes(#"Expanded table column", {{"fecha", type text}, {"turno", type text}, {"horario_turno", type text}, {"id_activo", type text}, {"nombre_activo", type text}, {"area", type text}, {"etapa", type text}, {"supervisor", type text}, {"minutos_planificados", Int64.Type}, {"minutos_parada", Int64.Type}, {"ciclo_ideal_min_unidad", type number}, {"unidades_totales", Int64.Type}, {"unidades_buenas", Int64.Type}, {"unidades_rechazadas", Int64.Type}, {"peso_unidad_t", type number}, {"toneladas_buenas", type number}}),
+				  #"Changed column type with locale" = Table.TransformColumnTypes(#"Changed column type", {{"fecha", type date}}, "es-BO")
+				in
+				  #"Changed column type with locale"
+
+	annotation PBI_ResultType = Table
+

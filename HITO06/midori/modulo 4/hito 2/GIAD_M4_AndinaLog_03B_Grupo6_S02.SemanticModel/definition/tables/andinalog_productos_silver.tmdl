@@ -1,0 +1,75 @@
+table andinalog_productos_silver
+	lineageTag: f7f96327-4ed9-4820-8823-b571a8596a84
+
+	column producto_id
+		dataType: string
+		lineageTag: 819cef4f-9d93-4992-a9a8-64a88adb89b8
+		summarizeBy: none
+		sourceColumn: producto_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column nombre_producto
+		dataType: string
+		lineageTag: 4ca83102-89b6-4e43-8553-230f639129fd
+		summarizeBy: none
+		sourceColumn: nombre_producto
+
+		annotation SummarizationSetBy = Automatic
+
+	column categoria_logistica
+		dataType: string
+		lineageTag: 8edefff7-519a-4399-9f51-86228e117ae1
+		summarizeBy: none
+		sourceColumn: categoria_logistica
+
+		annotation SummarizationSetBy = Automatic
+
+	column temperatura_conservacion_requerida_c
+		dataType: int64
+		formatString: 0
+		lineageTag: 6144da10-942f-4ce8-94af-65e1ac303749
+		summarizeBy: sum
+		sourceColumn: temperatura_conservacion_requerida_c
+
+		annotation SummarizationSetBy = Automatic
+
+	column tolerancia_temperatura_c
+		dataType: int64
+		formatString: 0
+		lineageTag: c410ad4c-ad7c-4cc4-8921-4760fe885d3a
+		summarizeBy: sum
+		sourceColumn: tolerancia_temperatura_c
+
+		annotation SummarizationSetBy = Automatic
+
+	column costo_unitario_bob
+		dataType: int64
+		formatString: 0
+		lineageTag: c389ec59-2fd1-4ed5-9cb6-1cdae249b205
+		summarizeBy: sum
+		sourceColumn: costo_unitario_bob
+
+		annotation SummarizationSetBy = Automatic
+
+	column precio_unitario_bob
+		dataType: int64
+		formatString: 0
+		lineageTag: 160587e2-a7b6-46c6-99e5-edc363852628
+		summarizeBy: sum
+		sourceColumn: precio_unitario_bob
+
+		annotation SummarizationSetBy = Automatic
+
+	partition andinalog_productos_silver = m
+		mode: import
+		source =
+				let
+				  Origen = Csv.Document(File.Contents("C:\Users\VICTUS HP\Downloads\GIAD-M3_datos_sinteticos_v10_silver_AndinaLog\GIAD-M3_datos_sinteticos_v10_silver\andinalog_productos_silver.csv"), [Delimiter = ",", Columns = 7, Encoding = 65001, QuoteStyle = QuoteStyle.None]),
+				  #"Encabezados promovidos" = Table.PromoteHeaders(Origen, [PromoteAllScalars = true]),
+				  #"Tipo de columna cambiado" = Table.TransformColumnTypes(#"Encabezados promovidos", {{"producto_id", type text}, {"nombre_producto", type text}, {"categoria_logistica", type text}, {"temperatura_conservacion_requerida_c", Int64.Type}, {"tolerancia_temperatura_c", Int64.Type}, {"costo_unitario_bob", Int64.Type}, {"precio_unitario_bob", Int64.Type}}, "es")
+				in
+				  #"Tipo de columna cambiado"
+
+	annotation PBI_ResultType = Table
+

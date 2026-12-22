@@ -1,0 +1,8 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
+  "name": "f8e16bf7c6ddd58cf72b",
+  "displayName": "pre defensa",
+  "displayOption": "FitToPage",
+  "height": 1080,
+  "width": 1920
+}

@@ -1,0 +1,68 @@
+table andinalog_flota_silver
+	lineageTag: 61fedbb9-4afc-4855-a559-96d31db98347
+
+	column camion_id
+		dataType: string
+		lineageTag: c4ab5e7e-8a9d-4944-bb7a-19bc4bdf6b5c
+		summarizeBy: none
+		sourceColumn: camion_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column centro_distribucion_base
+		dataType: string
+		lineageTag: c708b638-2b7b-4d10-97eb-1a4b54d4e03e
+		summarizeBy: none
+		sourceColumn: centro_distribucion_base
+
+		annotation SummarizationSetBy = Automatic
+
+	column capacidad_kg
+		dataType: int64
+		formatString: 0
+		lineageTag: ba0edef6-bcd9-4437-b9fb-5f21fff418cb
+		summarizeBy: none
+		sourceColumn: capacidad_kg
+
+		annotation SummarizationSetBy = Automatic
+
+	column tipo_camion
+		dataType: string
+		lineageTag: 76ea2e1e-b7e0-46cf-96d9-73dc8ff12cb2
+		summarizeBy: none
+		sourceColumn: tipo_camion
+
+		annotation SummarizationSetBy = Automatic
+
+	column antiguedad_anios
+		dataType: int64
+		formatString: 0
+		lineageTag: a86f8d95-abc8-435f-9b61-901fc6488853
+		summarizeBy: none
+		sourceColumn: antiguedad_anios
+
+		annotation SummarizationSetBy = Automatic
+
+	column fecha_ultimo_mantenimiento
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 8abd7783-68e4-4daf-bddd-17c7b0efdc91
+		summarizeBy: none
+		sourceColumn: fecha_ultimo_mantenimiento
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	partition andinalog_flota_silver = m
+		mode: import
+		source =
+				let
+				  Source = Csv.Document(File.Contents("C:\GIAD\GIAD-M3_datos_sinteticos_v10_silver\andinalog_flota_silver.csv"), [Delimiter = ",", Columns = 6, QuoteStyle = QuoteStyle.None]),
+				  #"Promoted headers" = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				  #"Changed column type" = Table.TransformColumnTypes(#"Promoted headers", {{"camion_id", type text}, {"centro_distribucion_base", type text}, {"capacidad_kg", Int64.Type}, {"tipo_camion", type text}, {"antiguedad_anios", Int64.Type}, {"fecha_ultimo_mantenimiento", type date}})
+				in
+				  #"Changed column type"
+
+	annotation PBI_ResultType = Table
+

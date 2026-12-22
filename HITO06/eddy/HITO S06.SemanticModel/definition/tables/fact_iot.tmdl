@@ -1,0 +1,181 @@
+table fact_iot
+	lineageTag: c479b80a-1c04-427e-a5a7-8604e8f0869b
+
+	measure 'S06 Lecturas' =
+			
+			COUNTROWS ( fact_iot )
+		formatString: 0
+		lineageTag: 009f704e-17f7-4d14-9a33-f2a59ae1db23
+
+	measure 'S06 Viajes' =
+			
+			DISTINCTCOUNT ( fact_iot[viaje_id] )
+		formatString: 0
+		lineageTag: a20ca217-4e0d-4014-bb29-ae6ddad06bf7
+
+	column timestamp
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: e1e28240-030a-40fa-9489-21b142a9d75c
+		summarizeBy: none
+		sourceColumn: timestamp
+
+		annotation SummarizationSetBy = Automatic
+
+	column viaje_id
+		dataType: string
+		lineageTag: b56f9bb6-544f-43ce-b718-50f7c1ad9d1b
+		summarizeBy: none
+		sourceColumn: viaje_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column order_id
+		dataType: string
+		lineageTag: 41b669b5-da2e-44b4-b478-3e916d27f653
+		summarizeBy: none
+		sourceColumn: order_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column camion_id
+		dataType: string
+		lineageTag: efb84bce-4a76-4fc4-8679-166c68d8fb3a
+		summarizeBy: none
+		sourceColumn: camion_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column producto_id
+		dataType: string
+		lineageTag: 186a4093-c513-4847-a6d8-b46cd6442c48
+		summarizeBy: none
+		sourceColumn: producto_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column temperatura_cabina_c
+		dataType: double
+		lineageTag: a541c708-6192-4a3d-b01c-dd7bb5204aac
+		summarizeBy: sum
+		sourceColumn: temperatura_cabina_c
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column temp_unit
+		dataType: string
+		lineageTag: 6ecda64e-8816-4d0b-bde7-633bfe7196c2
+		summarizeBy: none
+		sourceColumn: temp_unit
+
+		annotation SummarizationSetBy = Automatic
+
+	column humedad_cabina_pct
+		dataType: double
+		lineageTag: 6bd55270-ac60-4b74-9e7d-5440f05f637a
+		summarizeBy: sum
+		sourceColumn: humedad_cabina_pct
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column desviacion_termica_flag
+		dataType: int64
+		formatString: 0
+		lineageTag: 31ad1fe7-772d-43fb-ba8a-ade8ed094c43
+		summarizeBy: sum
+		sourceColumn: desviacion_termica_flag
+
+		annotation SummarizationSetBy = Automatic
+
+	column desviacion_proximos_60min_flag
+		dataType: int64
+		formatString: 0
+		lineageTag: 9ed0beeb-d516-40f1-8d2e-d9c004d4f25a
+		summarizeBy: sum
+		sourceColumn: desviacion_proximos_60min_flag
+
+		annotation SummarizationSetBy = Automatic
+
+	column temperatura_ambiente_c
+		dataType: double
+		lineageTag: 5e41d5ad-ea4e-424e-97a8-8c55e9cf8fcf
+		summarizeBy: sum
+		sourceColumn: temperatura_ambiente_c
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column puerta_abierta_flag
+		dataType: int64
+		formatString: 0
+		lineageTag: 3a161225-cbe7-4650-90d3-410865334aa8
+		summarizeBy: sum
+		sourceColumn: puerta_abierta_flag
+
+		annotation SummarizationSetBy = Automatic
+
+	column setpoint_c
+		dataType: double
+		lineageTag: c6f40b6b-43e0-4740-b8b9-e9bdef64e8bb
+		summarizeBy: sum
+		sourceColumn: setpoint_c
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column minutos_desde_despacho
+		dataType: int64
+		formatString: 0
+		lineageTag: 3c6d6be7-028f-44a6-b926-6f9cf555a274
+		summarizeBy: sum
+		sourceColumn: minutos_desde_despacho
+
+		annotation SummarizationSetBy = Automatic
+
+	column particion_modelo
+		dataType: string
+		lineageTag: f9a7bc0f-a3af-4cbd-81be-e59963f080ee
+		summarizeBy: none
+		sourceColumn: particion_modelo
+
+		annotation SummarizationSetBy = Automatic
+
+	column control_telemetria
+		dataType: string
+		lineageTag: d5550d8e-05de-4373-8d47-962737deef1c
+		summarizeBy: none
+		sourceColumn: control_telemetria
+
+		annotation SummarizationSetBy = Automatic
+
+	column fecha
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 998b8f8f-a15d-4551-bd62-0dd89a6a2c51
+		summarizeBy: none
+		sourceColumn: fecha
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	partition fact_iot = m
+		mode: import
+		source =
+				let
+				    Origen = andinalog_iot_telemetry_silver,
+				    #"Personalizada agregada" = Table.AddColumn(Origen, "fecha", each Date.From([timestamp])),
+				    S06_FechaTelemetria = Table.TransformColumnTypes(#"Personalizada agregada",{{"fecha", type date}})
+				in
+				    S06_FechaTelemetria
+
+	annotation PBI_NavigationStepName = Navegación
+
+	annotation PBI_ResultType = Table
+

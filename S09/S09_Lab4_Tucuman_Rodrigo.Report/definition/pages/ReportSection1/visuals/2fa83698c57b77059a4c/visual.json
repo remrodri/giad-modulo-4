@@ -1,0 +1,105 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "2fa83698c57b77059a4c",
+  "position": {
+    "x": 192.22222222222223,
+    "y": 101.11111111111111,
+    "z": 5,
+    "height": 73.333333333333329,
+    "width": 234.44444444444443,
+    "tabOrder": 5
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "perfiles_activos_kmeans_v1"
+                        }
+                      },
+                      "Property": "id_activo"
+                    }
+                  },
+                  "Function": 5
+                }
+              },
+              "queryRef": "Min(perfiles_activos_kmeans_v1.id_activo)",
+              "nativeQueryRef": "Count of id_activo"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Aggregation": {
+                "Expression": {
+                  "Column": {
+                    "Expression": {
+                      "SourceRef": {
+                        "Entity": "perfiles_activos_kmeans_v1"
+                      }
+                    },
+                    "Property": "id_activo"
+                  }
+                },
+                "Function": 5
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": true
+      }
+    },
+    "objects": {
+      "label": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          },
+          "selector": {
+            "id": "default"
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Total de activos'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

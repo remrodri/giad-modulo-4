@@ -1,0 +1,38 @@
+table dim_turno
+	lineageTag: 0df8292a-df5d-5467-ab2c-acb049afdd4b
+
+	column turno
+		dataType: string
+		lineageTag: 00d31832-f8fa-5833-8c07-e98b87a7ca9a
+		summarizeBy: none
+		sourceColumn: turno
+
+		annotation SummarizationSetBy = Automatic
+
+	column horario
+		dataType: string
+		lineageTag: 0d43cc75-e1f1-50d7-baf1-931f25311dac
+		summarizeBy: none
+		sourceColumn: horario
+
+		annotation SummarizationSetBy = Automatic
+
+	column nocturno
+		dataType: boolean
+		lineageTag: f700a3ad-1ed3-5f77-9e2f-cf5e70f92048
+		summarizeBy: none
+		sourceColumn: nocturno
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_turno = m
+		mode: import
+		source =
+				let
+				    Origen = Csv.Document(File.Contents(RutaDatos & "dim_turno.csv"), [Delimiter = ",", Columns = 3, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Encabezados = Table.PromoteHeaders(Origen, [PromoteAllScalars = true]),
+				    Tipos = Table.TransformColumnTypes(Encabezados, {{"turno", type text}, {"horario", type text}, {"nocturno", type logical}}, "en-US")
+				in
+				    Tipos
+
+	annotation PBI_ResultType = Table

@@ -1,0 +1,16 @@
+expression RutaCrudo = "C:\GIAD\AceriaAndina_v3\crudo\" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: bcc76008-d610-5ab0-a66d-b0a1a4667e60
+
+	annotation PBI_ResultType = Text
+
+expression fnEnmascarar =
+		let
+		    Source = (t as nullable text) as nullable text =>
+		    if t = null or t = "" then t
+		    else Text.Start(t, 1) & Text.Repeat("*", Text.Length(t) - 1)
+		in
+		    Source
+	lineageTag: 23f2c666-8134-4e3c-aa12-c3fdbf01b4bb
+
+	annotation PBI_ResultType = Function
+

@@ -1,0 +1,57 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "05eacf10af3845d08bc4",
+  "position": {
+    "x": 35,
+    "y": 710,
+    "z": 0,
+    "height": 120,
+    "width": 1840,
+    "tabOrder": 0
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Probar la regla combinada en un piloto. Esta regla detecta el 91,3 % de las futuras desviaciones, frente al 81,3 % de la regla actual. Sin embargo, produce 4.132 falsas alertas adicionales. Durante el piloto se deben agrupar las alertas repetidas y registrar cuáles fueron atendidas.",
+                    "textStyle": {
+                      "fontSize": "14pt"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Recomendación para el piloto'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

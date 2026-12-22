@@ -1,0 +1,45 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "s10decisionrecomendacion20261021",
+  "position": {
+    "x": 70,
+    "y": 555,
+    "z": 5000,
+    "height": 80,
+    "width": 1710,
+    "tabOrder": 1000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Decisión: VALIDAR el umbral de 0,5 °C antes de aprobarlo. ",
+                    "textStyle": {
+                      "fontWeight": "bold",
+                      "fontSize": "14pt",
+                      "color": "#16324f"
+                    }
+                  },
+                  {
+                    "value": "Recomendación: usar 0,5 °C como punto inicial; elevar el umbral aumenta la precisión de las alertas, pero reduce su cobertura. Evidencia que cambiaría la decisión: resultados operativos en 3, 5 y 8 y costo de alertas falsas.",
+                    "textStyle": {
+                      "fontSize": "12pt",
+                      "color": "#333333"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

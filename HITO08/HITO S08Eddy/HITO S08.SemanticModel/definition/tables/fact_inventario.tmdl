@@ -1,0 +1,318 @@
+table fact_inventario
+	lineageTag: 4615fd8e-a019-4365-8ecb-8fe35d749024
+
+	measure 'S06 Movimientos' =
+			
+			COUNTROWS ( fact_inventario )
+		formatString: 0
+		lineageTag: fb30fa86-d233-4d84-8eef-405c6943321f
+
+	measure 'S06 Cantidad Merma' =
+			
+			SUM ( fact_inventario[cantidad_merma] )
+		formatString: 0
+		lineageTag: f135bc20-c6fa-4b5e-babc-dd3e0fe91948
+
+	measure 'S07 Cantidad Merma' =
+			
+			SUM ( fact_inventario[cantidad_merma] )
+		formatString: 0
+		lineageTag: 89ff2cd2-f086-4d06-a35c-0727b32ff698
+
+	measure 'S07 Cantidad Ingreso' =
+			
+			SUM ( fact_inventario[cantidad_ingreso] )
+		formatString: 0
+		lineageTag: ff480bc6-6a5f-4703-b0b0-8c9078769f74
+
+	measure 'S07 Merma %' =
+			
+			DIVIDE (
+			    [S07 Cantidad Merma],
+			    [S07 Cantidad Ingreso]
+			)
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: 581847f9-84f6-442a-bd3f-8a2a43a5c157
+
+	measure 'S07 Lotes con Salida' =
+			
+			CALCULATE (
+			    DISTINCTCOUNT ( fact_inventario[lote_id] ),
+			    FILTER (
+			        fact_inventario,
+			        NOT ISBLANK ( fact_inventario[lote_id] )
+			            && NOT ISBLANK ( fact_inventario[fecha_salida] )
+			    )
+			)
+		formatString: 0
+		lineageTag: 9bbba85c-dee8-4efd-8e4f-4cb9bd9e6f34
+
+	measure 'S07 Lotes Salidos Vencidos' =
+			
+			CALCULATE (
+			    DISTINCTCOUNT ( fact_inventario[lote_id] ),
+			    FILTER (
+			        fact_inventario,
+			        NOT ISBLANK ( fact_inventario[lote_id] )
+			            && NOT ISBLANK ( fact_inventario[fecha_salida] )
+			            && NOT ISBLANK ( fact_inventario[fecha_vencimiento] )
+			            && fact_inventario[fecha_salida]
+			                > fact_inventario[fecha_vencimiento]
+			    )
+			)
+		formatString: 0
+		lineageTag: 2692af40-c983-4c8e-8f41-df592dd7011f
+
+	measure 'S07 Lotes Salidos Vencidos %' =
+			
+			DIVIDE (
+			    [S07 Lotes Salidos Vencidos],
+			    [S07 Lotes con Salida]
+			)
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: ad00ae95-824b-4968-8f9f-159823ba101a
+
+	measure 'S08 Meta Merma %' =
+			
+			0.05
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: 2ecf65f4-de89-44fb-8e13-a481be0e3b7c
+
+	measure 'S08 Meta Vencidos %' =
+			
+			0.08
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: c8372c6c-084c-48d3-8f6e-063419fb03e8
+
+	measure 'S08 Brecha Merma pp' =
+			
+			VAR Valor = [S07 Merma %]
+			RETURN
+			    IF (
+			        ISBLANK ( Valor ),
+			        BLANK (),
+			        100 * ( Valor - [S08 Meta Merma %] )
+			    )
+		formatString: 0.00
+		lineageTag: e2c147f0-9d4d-44ae-948e-aa994482791a
+
+	measure 'S08 Brecha Vencidos pp' =
+			
+			VAR Valor = [S07 Lotes Salidos Vencidos %]
+			RETURN
+			    IF (
+			        ISBLANK ( Valor ),
+			        BLANK (),
+			        100 * ( Valor - [S08 Meta Vencidos %] )
+			    )
+		formatString: 0.00
+		lineageTag: c3fcd5f9-6c85-4383-a4be-0ac97126b745
+
+	measure 'S08 Estado Merma' =
+			
+			VAR Valor = [S07 Merma %]
+			RETURN
+			    SWITCH (
+			        TRUE (),
+			        ISBLANK ( Valor ), "— Sin datos",
+			        Valor <= 0.05, "✓ Verde: dentro del umbral",
+			        Valor > 0.07, "✕ Rojo: requiere intervención",
+			        "▲ Amarillo: seguimiento"
+			    )
+		lineageTag: be53abac-5699-4512-8be1-10a0b314baa7
+
+	measure 'S08 Estado Vencidos' =
+			
+			VAR Valor = [S07 Lotes Salidos Vencidos %]
+			RETURN
+			    SWITCH (
+			        TRUE (),
+			        ISBLANK ( Valor ), "— Sin datos",
+			        Valor <= 0.08, "✓ Verde: dentro del umbral",
+			        Valor > 0.12, "✕ Rojo: requiere intervención",
+			        "▲ Amarillo: seguimiento"
+			    )
+		lineageTag: 2dfd877b-412d-4a89-8073-6bd43c162c75
+
+	column movimiento_id
+		dataType: string
+		lineageTag: 365b5f1b-0771-4344-bff8-02f3bbc646c6
+		summarizeBy: none
+		sourceColumn: movimiento_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column lote_id
+		dataType: string
+		lineageTag: 6e116f97-fba4-4665-bb22-98d1bfa2b1da
+		summarizeBy: none
+		sourceColumn: lote_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column producto_id
+		dataType: string
+		lineageTag: af8642be-6ffd-4e1a-9059-4ac776f4da46
+		summarizeBy: none
+		sourceColumn: producto_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column centro_distribucion
+		dataType: string
+		lineageTag: 0d2d75f9-66be-4f82-b8ed-39b0d9826bac
+		summarizeBy: none
+		sourceColumn: centro_distribucion
+
+		annotation SummarizationSetBy = Automatic
+
+	column fecha_ingreso
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 4725a7ed-3f71-4be3-a656-521a511b9131
+		summarizeBy: none
+		sourceColumn: fecha_ingreso
+
+		annotation SummarizationSetBy = Automatic
+
+	column fecha_salida
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: bd8b1bc2-a703-4618-9d78-85f747503f3b
+		summarizeBy: none
+		sourceColumn: fecha_salida
+
+		annotation SummarizationSetBy = Automatic
+
+	column fecha_vencimiento
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 983f09a2-bcf0-4261-b710-ed634777f3f7
+		summarizeBy: none
+		sourceColumn: fecha_vencimiento
+
+		annotation SummarizationSetBy = Automatic
+
+	column cantidad_ingreso
+		dataType: int64
+		formatString: 0
+		lineageTag: 0914d432-17c0-4622-a92c-e914ac2ea1c4
+		summarizeBy: sum
+		sourceColumn: cantidad_ingreso
+
+		annotation SummarizationSetBy = Automatic
+
+	column cantidad_salida
+		dataType: int64
+		formatString: 0
+		lineageTag: b5e0e9dd-2e8b-4745-957f-5272c768e3ab
+		summarizeBy: sum
+		sourceColumn: cantidad_salida
+
+		annotation SummarizationSetBy = Automatic
+
+	column cantidad_merma
+		dataType: int64
+		formatString: 0
+		lineageTag: 72cd1b20-65f3-4a60-a38b-7260460fdcc6
+		summarizeBy: sum
+		sourceColumn: cantidad_merma
+
+		annotation SummarizationSetBy = Automatic
+
+	column dias_en_almacen
+		dataType: int64
+		formatString: 0
+		lineageTag: 9d120027-e493-4a89-bb3f-f8867856a056
+		summarizeBy: sum
+		sourceColumn: dias_en_almacen
+
+		annotation SummarizationSetBy = Automatic
+
+	column costo_unitario_bob
+		dataType: double
+		lineageTag: 1ee6f191-6c18-4c9e-9770-1e0ff6258f22
+		summarizeBy: sum
+		sourceColumn: costo_unitario_bob
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column fecha_ingreso_dia
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 81f27328-ba4c-413e-821c-df06c4bab133
+		summarizeBy: none
+		sourceColumn: fecha_ingreso_dia
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column fecha_salida_dia
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 8c0a3a52-02f5-4371-9585-84226776cf2a
+		summarizeBy: none
+		sourceColumn: fecha_salida_dia
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column fecha_vencimiento_dia
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: b116c206-2368-4552-aa92-73a8e53e7766
+		summarizeBy: none
+		sourceColumn: fecha_vencimiento_dia
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column dias_calendario_almacen
+		dataType: int64
+		formatString: 0
+		lineageTag: 8fb343b5-3f6c-401f-8f64-9461f64d3781
+		summarizeBy: sum
+		sourceColumn: dias_calendario_almacen
+
+		annotation SummarizationSetBy = Automatic
+
+	column control_balance_inventario
+		dataType: string
+		lineageTag: 7f86e258-23f0-44e4-9f2d-b0643b515fde
+		summarizeBy: none
+		sourceColumn: control_balance_inventario
+
+		annotation SummarizationSetBy = Automatic
+
+	column fecha
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: dcc30449-0028-414e-8e41-f5cec0144d0f
+		summarizeBy: none
+		sourceColumn: fecha
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	partition fact_inventario = m
+		mode: import
+		source =
+				let
+				    Origen = andinalog_inventory_tracking_silver,
+				    #"Texto recortado" = Table.TransformColumns(Origen,{{"centro_distribucion", Text.Trim, type text}}),
+				    #"Texto limpio" = Table.TransformColumns(#"Texto recortado",{{"centro_distribucion", Text.Clean, type text}}),
+				    #"Personalizada agregada" = Table.AddColumn(#"Texto limpio", "fecha", each Date.From([fecha_ingreso])),
+				    S06_FechaIngresoInventario = Table.TransformColumnTypes(#"Personalizada agregada",{{"fecha", type date}})
+				in
+				    S06_FechaIngresoInventario
+
+	annotation PBI_NavigationStepName = Navegación
+
+	annotation PBI_ResultType = Table
+

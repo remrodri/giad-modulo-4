@@ -1,0 +1,60 @@
+table produccion_dia_activo
+	lineageTag: 83dc03d7-52d4-5bfe-8a69-becee212335b
+
+	measure 'Toneladas Agrupadas' = SUM ( produccion_dia_activo[toneladas_buenas] )
+		formatString: #,0.00
+		lineageTag: 090cc623-d9c4-524d-98fc-30716a5baa07
+
+	column fecha
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: ca8d8150-4764-5573-8f35-af7cdb79063a
+		summarizeBy: none
+		sourceColumn: fecha
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column id_activo
+		dataType: string
+		lineageTag: ee6c4de9-ab9c-5010-a46a-04494b53c525
+		summarizeBy: none
+		sourceColumn: id_activo
+
+		annotation SummarizationSetBy = Automatic
+
+	column minutos_parada
+		dataType: double
+		lineageTag: 55d75c45-d656-5ecf-93c2-0ba76e3f4c9f
+		summarizeBy: sum
+		sourceColumn: minutos_parada
+
+		annotation SummarizationSetBy = Automatic
+
+	column unidades_totales
+		dataType: double
+		lineageTag: 13b18761-9ea7-5b0b-a87b-d48698094cfb
+		summarizeBy: sum
+		sourceColumn: unidades_totales
+
+		annotation SummarizationSetBy = Automatic
+
+	column toneladas_buenas
+		dataType: double
+		lineageTag: 87bcdf02-3983-59a6-a84d-fb9297341dc3
+		summarizeBy: sum
+		sourceColumn: toneladas_buenas
+
+		annotation SummarizationSetBy = Automatic
+
+	partition produccion_dia_activo = m
+		mode: import
+		source =
+				let
+				    Agrupada = Table.Group(produccion, {"fecha", "id_activo"}, {{"minutos_parada", each List.Sum([minutos_parada]), type number}, {"unidades_totales", each List.Sum([unidades_totales]), type number}, {"toneladas_buenas", each List.Sum([toneladas_buenas]), type number}})
+				in
+				    Agrupada
+
+	annotation PBI_ResultType = Table
+

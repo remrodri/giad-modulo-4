@@ -1,0 +1,26 @@
+table 'Umbral Variación'
+	lineageTag: 288591ae-6dca-45f6-b0da-68f8602dcd6f
+
+	measure 'Valor de Umbral Variación' = SELECTEDVALUE('Umbral Variación'[Umbral Variación], 5)
+		formatString: 0
+		lineageTag: 0b9309c0-c6e4-436c-ba91-66b2cd6187b8
+
+	column 'Umbral Variación'
+		formatString: 0
+		lineageTag: 257cce19-187f-41c7-b931-d73937529e6f
+		summarizeBy: none
+		sourceColumn: [Value]
+
+		extendedProperty ParameterMetadata =
+				{
+				  "version": 0
+				}
+
+		annotation SummarizationSetBy = User
+
+	partition 'Umbral Variación' = calculated
+		mode: import
+		source = GENERATESERIES(3, 8, 1)
+
+	annotation PBI_Id = 4edd8c8012b6433c9c578815f30c6e15
+

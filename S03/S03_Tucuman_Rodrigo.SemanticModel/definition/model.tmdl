@@ -1,0 +1,29 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+	valueFilterBehavior: independent
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+queryGroup 'Transform file from produccion'
+
+	annotation PBI_QueryGroupOrder = 0
+
+queryGroup 'Transform file from produccion\Helper queries'
+
+	annotation PBI_QueryGroupOrder = 0
+
+annotation __PBI_TimeIntelligenceEnabled = 0
+
+annotation PBI_QueryOrder = ["RutaCrudo","produccion","Sample file","Parameter","Transform Sample file","Transform file","fact_ordenes_silver","Maestro_Activos"]
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table produccion
+ref table fact_ordenes_silver
+ref table Maestro_Activos
+
+ref cultureInfo en-US
+

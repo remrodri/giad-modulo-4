@@ -1,0 +1,136 @@
+{
+  "config": "{\"version\":\"5.68\",\"themeCollection\":{},\"activeSectionIndex\":1,\"linguisticSchemaSyncVersion\":2}",
+  "layoutOptimization": 0,
+  "sections": [
+    {
+      "config": "{}",
+      "displayName": "Práctica S08",
+      "displayOption": 1,
+      "filters": "[]",
+      "height": 720.00,
+      "name": "ReportSection1",
+      "visualContainers": [],
+      "width": 1280.00
+    },
+    {
+      "config": "{}",
+      "displayName": "Estado OEE",
+      "displayOption": 1,
+      "filters": "[]",
+      "height": 1080.00,
+      "name": "bcd7cd8e24ce233cb277",
+      "ordinal": 1,
+      "visualContainers": [
+        {
+          "config": "{\"name\":\"13396d9bf7c761704090\",\"layouts\":[{\"id\":0,\"position\":{\"x\":480.00000000000006,\"y\":20,\"z\":3000,\"width\":167.14285714285717,\"height\":97.14285714285715,\"tabOrder\":8000}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"dim_turno.turno\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"d\",\"Entity\":\"dim_turno\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"d\"}},\"Property\":\"turno\"},\"Name\":\"dim_turno.turno\",\"NativeReferenceName\":\"turno\"}]},\"objects\":{\"data\":[{\"properties\":{\"mode\":{\"expr\":{\"Literal\":{\"Value\":\"'Dropdown'\"}}},\"isInvertedSelectionMode\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"general\":[{\"properties\":{}}],\"selection\":[{\"properties\":{\"selectAllCheckboxEnabled\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 97.14,
+          "width": 167.14,
+          "x": 480.00,
+          "y": 20.00,
+          "z": 3000.00
+        },
+        {
+          "config": "{\"name\":\"1e747ab4956af51321e0\",\"layouts\":[{\"id\":0,\"position\":{\"x\":248.57142857142858,\"y\":148.57142857142858,\"z\":5000,\"width\":201,\"height\":153,\"tabOrder\":7000}}],\"singleVisual\":{\"visualType\":\"cardVisual\",\"projections\":{\"Data\":[{\"queryRef\":\"fact_produccion_turno.OEE\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"f\",\"Entity\":\"fact_produccion_turno\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"f\"}},\"Property\":\"OEE\"},\"Name\":\"fact_produccion_turno.OEE\",\"NativeReferenceName\":\"OEE\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"f\"}},\"Property\":\"OEE\"}}}]},\"hasDefaultSort\":true,\"objects\":{\"value\":[{\"properties\":{\"fontColor\":{\"solid\":{\"color\":{\"expr\":{\"Conditional\":{\"Cases\":[{\"Condition\":{\"And\":{\"Left\":{\"Comparison\":{\"ComparisonKind\":2,\"Left\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"fact_produccion_turno\"}},\"Property\":\"OEE\"}},\"Right\":{\"Literal\":{\"Value\":\"0.85D\"}}}},\"Right\":{\"Comparison\":{\"ComparisonKind\":4,\"Left\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"fact_produccion_turno\"}},\"Property\":\"OEE\"}},\"Right\":{\"Literal\":{\"Value\":\"1D\"}}}}}},\"Value\":{\"Literal\":{\"Value\":\"'#01B8AA'\"}}},{\"Condition\":{\"And\":{\"Left\":{\"Comparison\":{\"ComparisonKind\":2,\"Left\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"fact_produccion_turno\"}},\"Property\":\"OEE\"}},\"Right\":{\"Literal\":{\"Value\":\"0.75D\"}}}},\"Right\":{\"Comparison\":{\"ComparisonKind\":3,\"Left\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"fact_produccion_turno\"}},\"Property\":\"OEE\"}},\"Right\":{\"Literal\":{\"Value\":\"0.85D\"}}}}}},\"Value\":{\"Literal\":{\"Value\":\"'#9A6700'\"}}},{\"Condition\":{\"And\":{\"Left\":{\"Comparison\":{\"ComparisonKind\":2,\"Left\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"fact_produccion_turno\"}},\"Property\":\"OEE\"}},\"Right\":{\"Literal\":{\"Value\":\"0D\"}}}},\"Right\":{\"Comparison\":{\"ComparisonKind\":3,\"Left\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"fact_produccion_turno\"}},\"Property\":\"OEE\"}},\"Right\":{\"Literal\":{\"Value\":\"0.75D\"}}}}}},\"Value\":{\"Literal\":{\"Value\":\"'#FD625E'\"}}}]}}}}}},\"selector\":{\"id\":\"default\"}}]},\"vcObjects\":{\"general\":[{\"properties\":{\"altText\":{\"expr\":{\"Literal\":{\"Value\":\"'Tarjeta que muestra el OEE de la selección actual. El valor está por debajo de la meta del 85 %, por lo que requiere seguimiento.'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 153.00,
+          "width": 201.00,
+          "x": 248.57,
+          "y": 148.57,
+          "z": 5000.00
+        },
+        {
+          "config": "{\"name\":\"365ff2c18ed992abaece\",\"layouts\":[{\"id\":0,\"position\":{\"x\":681.4285714285714,\"y\":148.57142857142858,\"z\":7000,\"width\":201,\"height\":153,\"tabOrder\":5000}}],\"singleVisual\":{\"visualType\":\"cardVisual\",\"projections\":{\"Data\":[{\"queryRef\":\"fact_produccion_turno.Brecha OEE\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"f\",\"Entity\":\"fact_produccion_turno\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"f\"}},\"Property\":\"Brecha OEE\"},\"Name\":\"fact_produccion_turno.Brecha OEE\",\"NativeReferenceName\":\"Brecha OEE\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"f\"}},\"Property\":\"Brecha OEE\"}}}]},\"hasDefaultSort\":true,\"vcObjects\":{\"general\":[{\"properties\":{\"altText\":{\"expr\":{\"Literal\":{\"Value\":\"'Tarjeta que muestra la diferencia entre el OEE real y la meta, expresada en puntos porcentuales. Un valor negativo indica que no se alcanzó el objetivo.'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 153.00,
+          "width": 201.00,
+          "x": 681.43,
+          "y": 148.57,
+          "z": 7000.00
+        },
+        {
+          "config": "{\"name\":\"3e2119df53c9a2d8dc28\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1008.5714285714287,\"y\":370,\"z\":11000,\"width\":494.28571428571433,\"height\":510.00000000000006,\"tabOrder\":2000}}],\"singleVisual\":{\"visualType\":\"tableEx\",\"projections\":{\"Values\":[{\"queryRef\":\"fact_eventos_parada.evento_id\"},{\"queryRef\":\"fact_eventos_parada.fecha\"},{\"queryRef\":\"fact_eventos_parada.turno\"},{\"queryRef\":\"fact_eventos_parada.id_activo\"},{\"queryRef\":\"fact_eventos_parada.senal\"},{\"queryRef\":\"fact_eventos_parada.duracion_min\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"f\",\"Entity\":\"fact_eventos_parada\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"f\"}},\"Property\":\"evento_id\"},\"Name\":\"fact_eventos_parada.evento_id\",\"NativeReferenceName\":\"evento_id\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"f\"}},\"Property\":\"fecha\"},\"Name\":\"fact_eventos_parada.fecha\",\"NativeReferenceName\":\"fecha\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"f\"}},\"Property\":\"turno\"},\"Name\":\"fact_eventos_parada.turno\",\"NativeReferenceName\":\"turno\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"f\"}},\"Property\":\"id_activo\"},\"Name\":\"fact_eventos_parada.id_activo\",\"NativeReferenceName\":\"id_activo\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"f\"}},\"Property\":\"senal\"},\"Name\":\"fact_eventos_parada.senal\",\"NativeReferenceName\":\"senal\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"f\"}},\"Property\":\"duracion_min\"},\"Name\":\"fact_eventos_parada.duracion_min\",\"NativeReferenceName\":\"duracion_min\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"f\"}},\"Property\":\"fecha\"}}}]},\"vcObjects\":{\"general\":[{\"properties\":{\"altText\":{\"expr\":{\"Literal\":{\"Value\":\"'Gráfico de líneas que muestra la evolución mensual del OEE de COMP-04 durante 2026. El OEE disminuye de 78,6 % en julio a 74,8 % en septiembre. El eje vertical comienza en 70 %.'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 510.00,
+          "width": 494.29,
+          "x": 1008.57,
+          "y": 370.00,
+          "z": 11000.00
+        },
+        {
+          "config": "{\"name\":\"63f15b80f9d8530d8b56\",\"layouts\":[{\"id\":0,\"position\":{\"x\":905.7142857142858,\"y\":148.57142857142858,\"z\":8000,\"width\":257.14285714285717,\"height\":150,\"tabOrder\":4000}}],\"singleVisual\":{\"visualType\":\"cardVisual\",\"projections\":{\"Data\":[{\"queryRef\":\"fact_produccion_turno.Estado OEE\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"f\",\"Entity\":\"fact_produccion_turno\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"f\"}},\"Property\":\"Estado OEE\"},\"Name\":\"fact_produccion_turno.Estado OEE\",\"NativeReferenceName\":\"Estado OEE\"}]},\"vcObjects\":{\"general\":[{\"properties\":{\"altText\":{\"expr\":{\"Literal\":{\"Value\":\"'Tarjeta que clasifica el cumplimiento del OEE mediante texto y símbolo. El estado actual es Seguimiento, porque el OEE está por debajo de la meta.'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 150.00,
+          "width": 257.14,
+          "x": 905.71,
+          "y": 148.57,
+          "z": 8000.00
+        },
+        {
+          "config": "{\"name\":\"66fe8eccfbbd84f3d34f\",\"layouts\":[{\"id\":0,\"position\":{\"x\":131.42857142857144,\"y\":20,\"z\":1000,\"width\":167.14285714285717,\"height\":152.85714285714286,\"tabOrder\":10000}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"dim_activo.area\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"d\",\"Entity\":\"dim_activo\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"d\"}},\"Property\":\"area\"},\"Name\":\"dim_activo.area\",\"NativeReferenceName\":\"area\"}]},\"objects\":{\"data\":[{\"properties\":{\"mode\":{\"expr\":{\"Literal\":{\"Value\":\"'Dropdown'\"}}}}}],\"general\":[{\"properties\":{\"filter\":{\"filter\":{\"Version\":2,\"From\":[{\"Name\":\"d\",\"Entity\":\"dim_activo\",\"Type\":0}],\"Where\":[{\"Condition\":{\"In\":{\"Expressions\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"d\"}},\"Property\":\"area\"}}],\"Values\":[[{\"Literal\":{\"Value\":\"'Laminación'\"}}]]}}}]}}}}]}}}",
+          "filters": "[]",
+          "height": 152.86,
+          "width": 167.14,
+          "x": 131.43,
+          "y": 20.00,
+          "z": 1000.00
+        },
+        {
+          "config": "{\"name\":\"7608e2904ea46bc7d0c1\",\"layouts\":[{\"id\":0,\"position\":{\"x\":312.8571428571429,\"y\":27.142857142857146,\"z\":2000,\"width\":167,\"height\":153,\"tabOrder\":9000}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"dim_activo.id_activo\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"d\",\"Entity\":\"dim_activo\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"d\"}},\"Property\":\"id_activo\"},\"Name\":\"dim_activo.id_activo\",\"NativeReferenceName\":\"id_activo\"}]},\"objects\":{\"data\":[{\"properties\":{\"mode\":{\"expr\":{\"Literal\":{\"Value\":\"'Dropdown'\"}}}}}],\"general\":[{\"properties\":{\"filter\":{\"filter\":{\"Version\":2,\"From\":[{\"Name\":\"d\",\"Entity\":\"dim_activo\",\"Type\":0}],\"Where\":[{\"Condition\":{\"In\":{\"Expressions\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"d\"}},\"Property\":\"id_activo\"}}],\"Values\":[[{\"Literal\":{\"Value\":\"'COMP-04'\"}}]]}}}]}}}}]}}}",
+          "filters": "[]",
+          "height": 153.00,
+          "width": 167.00,
+          "x": 312.86,
+          "y": 27.14,
+          "z": 2000.00
+        },
+        {
+          "config": "{\"name\":\"99cbf27e845aab19678f\",\"layouts\":[{\"id\":0,\"position\":{\"x\":10,\"y\":20,\"z\":0,\"width\":121.42857142857143,\"height\":84.28571428571429,\"tabOrder\":11000}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"dim_fecha.anio\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"d\",\"Entity\":\"dim_fecha\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"d\"}},\"Property\":\"anio\"},\"Name\":\"dim_fecha.anio\",\"NativeReferenceName\":\"anio\"}]},\"objects\":{\"data\":[{\"properties\":{\"mode\":{\"expr\":{\"Literal\":{\"Value\":\"'Dropdown'\"}}}}}],\"general\":[{\"properties\":{\"orientation\":{\"expr\":{\"Literal\":{\"Value\":\"0D\"}}},\"filter\":{\"filter\":{\"Version\":2,\"From\":[{\"Name\":\"d\",\"Entity\":\"dim_fecha\",\"Type\":0}],\"Where\":[{\"Condition\":{\"In\":{\"Expressions\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"d\"}},\"Property\":\"anio\"}}],\"Values\":[[{\"Literal\":{\"Value\":\"2026L\"}}]]}}}]}}}}]}}}",
+          "filters": "[]",
+          "height": 84.29,
+          "width": 121.43,
+          "x": 10.00,
+          "y": 20.00,
+          "z": 0.00
+        },
+        {
+          "config": "{\"name\":\"af3d7133b51dec9fc03e\",\"layouts\":[{\"id\":0,\"position\":{\"x\":541.4285714285714,\"y\":370,\"z\":10000,\"width\":432.8571428571429,\"height\":274.2857142857143,\"tabOrder\":3250}}],\"singleVisual\":{\"visualType\":\"clusteredBarChart\",\"projections\":{\"Category\":[{\"queryRef\":\"fact_eventos_parada.senal\",\"active\":true}],\"Y\":[{\"queryRef\":\"fact_eventos_parada.Minutos Parada Evento\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"f\",\"Entity\":\"fact_eventos_parada\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"f\"}},\"Property\":\"senal\"},\"Name\":\"fact_eventos_parada.senal\",\"NativeReferenceName\":\"senal\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"f\"}},\"Property\":\"Minutos Parada Evento\"},\"Name\":\"fact_eventos_parada.Minutos Parada Evento\",\"NativeReferenceName\":\"Minutos Parada Evento\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"f\"}},\"Property\":\"Minutos Parada Evento\"}}}]},\"hasDefaultSort\":true,\"objects\":{\"labels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"labelDisplayUnits\":{\"expr\":{\"Literal\":{\"Value\":\"1D\"}}}}}]},\"vcObjects\":{\"general\":[{\"properties\":{\"altText\":{\"expr\":{\"Literal\":{\"Value\":\"'Gráfico de barras horizontales que muestra los minutos acumulados de parada por señal, ordenados de mayor a menor. En Laminación 2026, la vibración elevada es la principal señal, con 8.521 minutos.'\"}}}}}],\"title\":[{\"properties\":{\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Minutos Parada Evento por senal'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 274.29,
+          "width": 432.86,
+          "x": 541.43,
+          "y": 370.00,
+          "z": 10000.00
+        },
+        {
+          "config": "{\"name\":\"c53203a16354980d8931\",\"layouts\":[{\"id\":0,\"position\":{\"x\":71.42857142857143,\"y\":740,\"z\":12000,\"width\":715.7142857142858,\"height\":298.5714285714286,\"tabOrder\":3000}}],\"singleVisual\":{\"visualType\":\"lineChart\",\"projections\":{\"Category\":[{\"queryRef\":\"dim_fecha.anio_mes\",\"active\":true}],\"Y\":[{\"queryRef\":\"fact_produccion_turno.OEE\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"d\",\"Entity\":\"dim_fecha\",\"Type\":0},{\"Name\":\"f\",\"Entity\":\"fact_produccion_turno\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"d\"}},\"Property\":\"anio_mes\"},\"Name\":\"dim_fecha.anio_mes\",\"NativeReferenceName\":\"anio_mes\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"f\"}},\"Property\":\"OEE\"},\"Name\":\"fact_produccion_turno.OEE\",\"NativeReferenceName\":\"OEE\"}],\"OrderBy\":[{\"Direction\":1,\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"d\"}},\"Property\":\"anio_mes\"}}}]},\"objects\":{\"valueAxis\":[{\"properties\":{\"start\":{\"expr\":{\"Literal\":{\"Value\":\"0.7D\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'OEE de COMP-04 por mes · 2026 · eje desde 70 %'\"}}}}}],\"general\":[{\"properties\":{\"altText\":{\"expr\":{\"Literal\":{\"Value\":\"'Tabla de eventos de parada que muestra identificador, fecha, turno, activo, señal y duración en minutos, ordenados por fecha descendente. Permite identificar los eventos más recientes según los filtros seleccionados.'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 298.57,
+          "width": 715.71,
+          "x": 71.43,
+          "y": 740.00,
+          "z": 12000.00
+        },
+        {
+          "config": "{\"name\":\"c57158384876bd2294b4\",\"layouts\":[{\"id\":0,\"position\":{\"x\":462.8571428571429,\"y\":148.57142857142858,\"z\":6000,\"width\":201,\"height\":153,\"tabOrder\":6000}}],\"singleVisual\":{\"visualType\":\"cardVisual\",\"projections\":{\"Data\":[{\"queryRef\":\"fact_produccion_turno.Meta OEE\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"f\",\"Entity\":\"fact_produccion_turno\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"f\"}},\"Property\":\"Meta OEE\"},\"Name\":\"fact_produccion_turno.Meta OEE\",\"NativeReferenceName\":\"Meta OEE\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"f\"}},\"Property\":\"Meta OEE\"}}}]},\"hasDefaultSort\":true,\"vcObjects\":{\"general\":[{\"properties\":{\"altText\":{\"expr\":{\"Literal\":{\"Value\":\"'Tarjeta que muestra la meta de OEE correspondiente al año y área seleccionados, actualmente establecida en 85 %.'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 153.00,
+          "width": 201.00,
+          "x": 462.86,
+          "y": 148.57,
+          "z": 6000.00
+        },
+        {
+          "config": "{\"name\":\"d158041989a9d32d3e5d\",\"layouts\":[{\"id\":0,\"position\":{\"x\":31.42857142857143,\"y\":370,\"z\":9000,\"width\":448.5714285714286,\"height\":150,\"tabOrder\":3500}}],\"singleVisual\":{\"visualType\":\"clusteredBarChart\",\"projections\":{\"Category\":[{\"queryRef\":\"dim_turno.turno\",\"active\":true}],\"Y\":[{\"queryRef\":\"fact_produccion_turno.OEE\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"d\",\"Entity\":\"dim_turno\",\"Type\":0},{\"Name\":\"f\",\"Entity\":\"fact_produccion_turno\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"d\"}},\"Property\":\"turno\"},\"Name\":\"dim_turno.turno\",\"NativeReferenceName\":\"turno\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"f\"}},\"Property\":\"OEE\"},\"Name\":\"fact_produccion_turno.OEE\",\"NativeReferenceName\":\"OEE\"}],\"OrderBy\":[{\"Direction\":1,\"Expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"f\"}},\"Property\":\"OEE\"}}}]},\"objects\":{\"labels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}]},\"vcObjects\":{\"general\":[{\"properties\":{\"altText\":{\"expr\":{\"Literal\":{\"Value\":\"'Gráfico de barras horizontales que compara el OEE de los turnos de producción. En Laminación 2026, el turno C presenta el menor OEE, con 76,5 %.'\"}}}}}],\"title\":[{\"properties\":{\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'OEE por turno'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 150.00,
+          "width": 448.57,
+          "x": 31.43,
+          "y": 370.00,
+          "z": 9000.00
+        }
+      ],
+      "width": 1920.00
+    }
+  ]
+}

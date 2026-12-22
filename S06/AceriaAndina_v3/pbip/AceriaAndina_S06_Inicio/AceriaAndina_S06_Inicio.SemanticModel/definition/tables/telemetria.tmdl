@@ -1,0 +1,58 @@
+table telemetria
+	lineageTag: 0724c1c2-eca5-5407-897b-5f2cef5e4e7e
+
+	column fecha_hora
+		dataType: dateTime
+		formatString: yyyy-mm-dd hh:nn:ss
+		lineageTag: d9d97115-4a5d-598e-b0c1-51ad66602e86
+		summarizeBy: none
+		sourceColumn: fecha_hora
+
+		annotation SummarizationSetBy = Automatic
+
+	column id_activo
+		dataType: string
+		lineageTag: b750a46d-8896-5352-a0d9-4f29ea881eb3
+		summarizeBy: none
+		sourceColumn: id_activo
+
+		annotation SummarizationSetBy = Automatic
+
+	column temperatura_c
+		dataType: double
+		lineageTag: ac781db3-8a4e-59fd-96c1-d5abe5468547
+		summarizeBy: none
+		sourceColumn: temperatura_c
+
+		annotation SummarizationSetBy = Automatic
+
+	column vibracion_mm_s
+		dataType: double
+		lineageTag: d1439621-e2ec-5668-b46e-1fb033a89b0e
+		summarizeBy: none
+		sourceColumn: vibracion_mm_s
+
+		annotation SummarizationSetBy = Automatic
+
+	column potencia_kw
+		dataType: double
+		lineageTag: 508e609f-bbc9-5c11-89a6-c4c545078a67
+		summarizeBy: none
+		sourceColumn: potencia_kw
+
+		annotation SummarizationSetBy = Automatic
+
+	partition telemetria = m
+		mode: import
+		source =
+				let
+				    Origen = Csv.Document(File.Contents(RutaCrudo & "telemetria_20261006.csv"), [Delimiter = ",", Columns = 5, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Encabezados = Table.PromoteHeaders(Origen, [PromoteAllScalars = true]),
+				    TiposFecha = Table.TransformColumnTypes(Encabezados, {{"fecha_hora", type datetime}}, "es-BO"),
+				    Tipos = Table.TransformColumnTypes(TiposFecha, {{"id_activo", type text}, {"temperatura_c", type number}, {"vibracion_mm_s", type number}, {"potencia_kw", type number}}, "en-US"),
+				    SinCentinela = Table.ReplaceValue(Tipos, -999, null, Replacer.ReplaceValue, {"temperatura_c"})
+				in
+				    SinCentinela
+
+	annotation PBI_ResultType = Table
+

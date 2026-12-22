@@ -1,0 +1,26 @@
+table 'Calidad Escenario'
+	lineageTag: 8a0036ea-5835-4451-b71e-579c084815ef
+
+	measure 'Calidad Escenario Value' = SELECTEDVALUE('Calidad Escenario'[Calidad Escenario], 0.959)
+		formatString: 0.000
+		lineageTag: 7b5f155c-9e5f-46d0-ab58-3f852594071b
+
+	column 'Calidad Escenario'
+		formatString: 0.000
+		lineageTag: 11aac95f-b570-4510-9ca9-ddd61e0088e0
+		summarizeBy: none
+		sourceColumn: [Value]
+
+		extendedProperty ParameterMetadata =
+				{
+				  "version": 0
+				}
+
+		annotation SummarizationSetBy = User
+
+	partition 'Calidad Escenario' = calculated
+		mode: import
+		source = GENERATESERIES(0.959, 0.979, 0.001)
+
+	annotation PBI_Id = 9a75344869d5496bbdf895092c10c2b7
+

@@ -1,0 +1,33 @@
+table dim_centro
+	lineageTag: d75630bd-a40d-4fd9-b75b-594e40d497ce
+
+	column centro_distribucion
+		dataType: string
+		lineageTag: f002c5ab-0efd-41ab-bb5e-a7d8f9f87b19
+		summarizeBy: none
+		sourceColumn: centro_distribucion
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_centro = m
+		mode: import
+		source =
+				let
+				    Desde_inventario = Table.RenameColumns(
+				        Table.SelectColumns(andinalog_inventory_tracking_silver, {"centro_distribucion"}),
+				        {{"centro_distribucion", "centro_distribucion"}}
+				    ),
+				    Desde_costos = Table.SelectColumns(andinalog_warehouse_costs_silver, {"centro_distribucion"}),
+				    Desde_flota = Table.RenameColumns(
+				        Table.SelectColumns(andinalog_flota_silver, {"centro_distribucion_base"}),
+				        {{"centro_distribucion_base", "centro_distribucion"}}
+				    ),
+				    Combinados = Table.Combine({Desde_inventario, Desde_costos, Desde_flota}),
+				    Sin_vacios = Table.SelectRows(Combinados, each [centro_distribucion] <> null and Text.Trim([centro_distribucion]) <> ""),
+				    Tipos = Table.TransformColumnTypes(Sin_vacios, {{"centro_distribucion", type text}}),
+				    Centros_unicos = Table.Sort(Table.Distinct(Tipos, {"centro_distribucion"}), {{"centro_distribucion", Order.Ascending}})
+				in
+				    Centros_unicos
+
+	annotation PBI_ResultType = Table
+

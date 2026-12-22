@@ -1,0 +1,481 @@
+/// Una fila es una lectura de telemetria; viaje_id es una dimension degenerada.
+table andinalog_iot_telemetry_silver
+	lineageTag: b4776758-0645-4749-8f20-c8d795b47e81
+
+	measure Lecturas = COUNTROWS(andinalog_iot_telemetry_silver)
+		formatString: #,0
+		lineageTag: 75e19d92-fedf-4bc8-9848-a46ac8ba19e5
+
+	measure 'Lecturas invalidas' = CALCULATE(COUNTROWS(andinalog_iot_telemetry_silver), andinalog_iot_telemetry_silver[lectura_iot_invalida_flag] = 1)
+		formatString: #,0
+		lineageTag: eb765ed6-efe8-4e68-9e77-c4f8a40c77b8
+
+	measure 'Lecturas validas' = CALCULATE(COUNTROWS(andinalog_iot_telemetry_silver), andinalog_iot_telemetry_silver[lectura_iot_invalida_flag] = 0)
+		formatString: #,0
+		lineageTag: 311ca24b-51f1-4bec-9e47-bbaf47e59cdf
+
+	measure 'N Viajes' = CALCULATE(DISTINCTCOUNT(andinalog_iot_telemetry_silver[viaje_id]), andinalog_iot_telemetry_silver[lectura_iot_invalida_flag] = 0)
+		formatString: #,0
+		lineageTag: a158b615-e958-4cc2-80b8-0f518ff50c1b
+
+	measure '% Viajes con Desviacion' = DIVIDE([Viajes con Desviacion], [N Viajes])
+		formatString: 0.00%
+		lineageTag: a143c311-7259-411b-8702-31c374488a4a
+
+	measure '% Lecturas con Desviacion' = AVERAGE(andinalog_iot_telemetry_silver[desviacion_termica_flag])
+		formatString: 0.00%
+		lineageTag: ce2299a2-1d09-483f-9889-2ed87a8a8b6f
+
+	measure 'Tasa observada Desviacion 60 min' = AVERAGE(andinalog_iot_telemetry_silver[desviacion_proximos_60min_flag])
+		formatString: 0.00%
+		lineageTag: eb744e0c-b3d7-41ca-ab54-693baa0f3ae8
+
+	measure 'Cobertura de la Regla' = DIVIDE(SUM(andinalog_iot_telemetry_silver[desviacion_proximos_60min_flag]), CALCULATE(SUM(andinalog_iot_telemetry_silver[desviacion_proximos_60min_flag]), ALLSELECTED()))
+		formatString: 0.00%
+		lineageTag: 8ebbcd5c-6607-4a3a-b712-521e30b3fd54
+
+	measure 'Control diferencia lecturas global' = CALCULATE(SUMX(VALUES(andinalog_iot_telemetry_silver[viaje_id]), CALCULATE(COUNTROWS(andinalog_iot_telemetry_silver))) - COUNTROWS(andinalog_iot_telemetry_silver), REMOVEFILTERS())
+		formatString: #,0
+		lineageTag: 0bc4b8d5-5eed-48d6-923e-5ff1db3b1b22
+
+	measure 'Control lecturas invalidas global' = CALCULATE([Lecturas invalidas], REMOVEFILTERS())
+		formatString: #,0
+		lineageTag: e743a4a3-ced3-4466-bfa5-60f095683eb2
+
+	measure 'Viajes con Desviacion' =
+			VAR v =
+				ADDCOLUMNS(
+					CALCULATETABLE(VALUES(andinalog_iot_telemetry_silver[viaje_id]), andinalog_iot_telemetry_silver[lectura_iot_invalida_flag] = 0),
+					"d", CALCULATE(MAX(andinalog_iot_telemetry_silver[desviacion_termica_flag]), andinalog_iot_telemetry_silver[lectura_iot_invalida_flag] = 0)
+				)
+			RETURN SUMX(v, [d])
+		formatString: #,0
+		lineageTag: c08173e6-5d69-4cc6-8c4f-a4509a16cd83
+
+	measure 'Meta Viajes con Desviacion' = 0.10
+		formatString: 0.00%
+		lineageTag: 478104f0-be7d-465f-a1be-cf6709c76af3
+
+	measure 'Brecha Viajes con Desviacion' = ([% Viajes con Desviacion] - [Meta Viajes con Desviacion]) * 100
+		formatString: +0.00 "pp";-0.00 "pp";0.00 "pp"
+		lineageTag: 782f3557-77c1-495e-a599-c0c7ed31a977
+
+	measure 'Estado Viajes con Desviacion' =
+			
+			SWITCH(
+			    TRUE(),
+			    [% Viajes con Desviacion] <= 0.10, "✓ En meta",
+			    [% Viajes con Desviacion] >= 0.15, "✕ Intervención requerida",
+			    "▲ Seguimiento"
+			)
+		formatString: General
+		lineageTag: 155db2ee-75e2-47cd-8d43-0f8db70af5e3
+
+	measure 'Temp anterior LOOKUPVALUE S09' =
+			VAR Viaje = SELECTEDVALUE(andinalog_iot_telemetry_silver[viaje_id])
+			VAR Minuto = SELECTEDVALUE(andinalog_iot_telemetry_silver[minutos_desde_despacho])
+			RETURN
+				IF(
+					NOT ISBLANK(Viaje) && NOT ISBLANK(Minuto),
+					CALCULATE(
+						LOOKUPVALUE(
+							andinalog_iot_telemetry_silver[temperatura_cabina_c],
+							andinalog_iot_telemetry_silver[viaje_id], Viaje,
+							andinalog_iot_telemetry_silver[minutos_desde_despacho], Minuto - 30
+						),
+						REMOVEFILTERS(andinalog_iot_telemetry_silver[minutos_desde_despacho])
+					)
+				)
+		formatString: 0.00
+		lineageTag: 721bd17e-a01b-477b-af9e-1c93b324ab97
+
+	measure 'Temp anterior FILTER S09' =
+			VAR Viaje = SELECTEDVALUE(andinalog_iot_telemetry_silver[viaje_id])
+			VAR Minuto = SELECTEDVALUE(andinalog_iot_telemetry_silver[minutos_desde_despacho])
+			RETURN
+				IF(
+					NOT ISBLANK(Viaje) && NOT ISBLANK(Minuto),
+					MAXX(
+						FILTER(
+							ALL(andinalog_iot_telemetry_silver),
+							andinalog_iot_telemetry_silver[viaje_id] = Viaje
+								&& andinalog_iot_telemetry_silver[minutos_desde_despacho] = Minuto - 30
+						),
+						andinalog_iot_telemetry_silver[temperatura_cabina_c]
+					)
+				)
+		formatString: 0.00
+		lineageTag: b1ee87cf-3047-44ac-bbe9-edce72cbcd03
+
+	measure 'Prob Desviacion Observada 0.5' = CALCULATE([Tasa observada Desviacion 60 min], andinalog_iot_telemetry_silver[Variacion 30 min] > 0.5)
+		formatString: 0.0%
+		lineageTag: 617794c3-3f9a-48cb-a620-224755971cf5
+
+	measure 'Cobertura Observada 0.5' = DIVIDE(CALCULATE(SUM(andinalog_iot_telemetry_silver[desviacion_proximos_60min_flag]), andinalog_iot_telemetry_silver[Variacion 30 min] > 0.5), SUM(andinalog_iot_telemetry_silver[desviacion_proximos_60min_flag]))
+		formatString: 0.0%
+		lineageTag: 98af5316-0c02-4ae5-beb8-98073adea816
+
+	measure 'Prob Desviacion Escenario' =
+			VAR u = [Valor de Umbral Variacion] / 10
+			RETURN CALCULATE([Tasa observada Desviacion 60 min], andinalog_iot_telemetry_silver[Variacion 30 min] > u)
+		formatString: 0.0%
+		lineageTag: 701f5484-8c7a-4136-b4f3-f4442a842530
+
+	measure 'Cobertura Escenario' =
+			VAR u = [Valor de Umbral Variacion] / 10
+			RETURN DIVIDE(CALCULATE(SUM(andinalog_iot_telemetry_silver[desviacion_proximos_60min_flag]), andinalog_iot_telemetry_silver[Variacion 30 min] > u), SUM(andinalog_iot_telemetry_silver[desviacion_proximos_60min_flag]))
+		formatString: 0.0%
+		lineageTag: e030a79d-616e-4972-adcd-094b471edcf4
+
+	measure 'Filas Lecturas' = COUNTROWS(andinalog_iot_telemetry_silver)
+		formatString: #,0
+		lineageTag: 0f32ce14-6e40-42c2-a608-7d096793ba27
+
+	measure 'Precision Regla Variacion 0.5' = CALCULATE(AVERAGE(andinalog_iot_telemetry_silver[desviacion_proximos_60min_flag]), andinalog_iot_telemetry_silver[Variacion 30 min] > 0.5)
+		formatString: 0.0%
+		lineageTag: a01a83af-8614-45e4-947c-58cf288ef48c
+
+	measure 'Cobertura Regla Variacion 0.5' = DIVIDE(CALCULATE(SUM(andinalog_iot_telemetry_silver[desviacion_proximos_60min_flag]), andinalog_iot_telemetry_silver[Variacion 30 min] > 0.5), SUM(andinalog_iot_telemetry_silver[desviacion_proximos_60min_flag]))
+		formatString: 0.0%
+		lineageTag: a06a4070-4c67-4ccc-a5ad-787a2d7b6093
+
+	measure 'Precision Regla Desviacion Actual' = CALCULATE(AVERAGE(andinalog_iot_telemetry_silver[desviacion_proximos_60min_flag]), andinalog_iot_telemetry_silver[desviacion_termica_flag] = 1)
+		formatString: 0.0%
+		lineageTag: 439dc62a-0b8f-4b8b-966c-91f503a3c639
+
+	measure 'Cobertura Regla Desviacion Actual' = DIVIDE(CALCULATE(SUM(andinalog_iot_telemetry_silver[desviacion_proximos_60min_flag]), andinalog_iot_telemetry_silver[desviacion_termica_flag] = 1), SUM(andinalog_iot_telemetry_silver[desviacion_proximos_60min_flag]))
+		formatString: 0.0%
+		lineageTag: 5afc2632-ae07-4abe-8559-c8a5a1d3930a
+
+	measure 'Precision Regla Combinada' =
+			CALCULATE(
+				AVERAGE(andinalog_iot_telemetry_silver[desviacion_proximos_60min_flag]),
+				FILTER(
+					andinalog_iot_telemetry_silver,
+					andinalog_iot_telemetry_silver[desviacion_termica_flag] = 1
+						|| andinalog_iot_telemetry_silver[Variacion 30 min] > 0.5
+				)
+			)
+		formatString: 0.0%
+		lineageTag: ba06b442-aa34-49a7-8d1b-ae7a31979a5e
+
+	measure 'Cobertura Regla Combinada' =
+			DIVIDE(
+				CALCULATE(
+					SUM(andinalog_iot_telemetry_silver[desviacion_proximos_60min_flag]),
+					FILTER(
+						andinalog_iot_telemetry_silver,
+						andinalog_iot_telemetry_silver[desviacion_termica_flag] = 1
+							|| andinalog_iot_telemetry_silver[Variacion 30 min] > 0.5
+					)
+				),
+				SUM(andinalog_iot_telemetry_silver[desviacion_proximos_60min_flag])
+			)
+		formatString: 0.0%
+		lineageTag: 181f59d7-ae87-46ac-853b-45cbbf63996d
+
+	measure 'Alertas regla seleccionada' =
+			VAR Regla = SELECTEDVALUE('Reglas de alerta termica'[id], 3)
+			RETURN
+				CALCULATE(
+					COUNTROWS(andinalog_iot_telemetry_silver),
+					FILTER(
+						andinalog_iot_telemetry_silver,
+						SWITCH(
+							Regla,
+							1, andinalog_iot_telemetry_silver[Variacion 30 min] > 0.5,
+							2, andinalog_iot_telemetry_silver[desviacion_termica_flag] = 1,
+							andinalog_iot_telemetry_silver[desviacion_termica_flag] = 1 || andinalog_iot_telemetry_silver[Variacion 30 min] > 0.5
+						)
+					)
+				)
+		formatString: #,0
+		lineageTag: 20003520-a9fd-4b45-94fd-eb4ff97b1ec0
+
+	measure 'Aciertos regla seleccionada' =
+			VAR Regla = SELECTEDVALUE('Reglas de alerta termica'[id], 3)
+			RETURN
+				CALCULATE(
+					SUM(andinalog_iot_telemetry_silver[desviacion_proximos_60min_flag]),
+					FILTER(
+						andinalog_iot_telemetry_silver,
+						SWITCH(
+							Regla,
+							1, andinalog_iot_telemetry_silver[Variacion 30 min] > 0.5,
+							2, andinalog_iot_telemetry_silver[desviacion_termica_flag] = 1,
+							andinalog_iot_telemetry_silver[desviacion_termica_flag] = 1 || andinalog_iot_telemetry_silver[Variacion 30 min] > 0.5
+						)
+					)
+				)
+		formatString: #,0
+		lineageTag: ee753116-5ed7-4a99-93b9-4332dd106c0d
+
+	measure 'Precision regla seleccionada' = DIVIDE([Aciertos regla seleccionada], [Alertas regla seleccionada])
+		formatString: 0.0%
+		lineageTag: d583fb91-b8b1-4b1a-a3a0-ee892cd0c775
+
+	measure 'Cobertura regla seleccionada' = DIVIDE([Aciertos regla seleccionada], SUM(andinalog_iot_telemetry_silver[desviacion_proximos_60min_flag]))
+		formatString: 0.0%
+		lineageTag: e2f044ba-fc4d-4398-9bdf-777461fc61bf
+
+	measure 'Falsas alertas regla seleccionada' = [Alertas regla seleccionada] - [Aciertos regla seleccionada]
+		formatString: #,0
+		lineageTag: 8151f3ee-2f37-40f1-8341-0b5855033b3b
+
+	measure 'Color Estado Viajes con Desviacion' =
+			SWITCH(
+			    TRUE(),
+			    [% Viajes con Desviacion] <= 0.10, "#2E7D32",
+			    [% Viajes con Desviacion] >= 0.15, "#C62828",
+			    "#9A6700"
+			)
+		formatString: General
+		lineageTag: 5bb373f8-73e1-4ec0-8c5e-58ac16c42387
+
+	column timestamp
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: e0222783-e266-43e8-90bf-f75f8f66da49
+		summarizeBy: none
+		sourceColumn: timestamp
+
+		annotation SummarizationSetBy = Automatic
+
+	column viaje_id
+		dataType: string
+		lineageTag: a9c83ad1-7afb-41ea-91aa-939c34866051
+		summarizeBy: none
+		sourceColumn: viaje_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column order_id
+		dataType: string
+		lineageTag: a9b56528-3f95-45ee-8126-1afbbf4fbcac
+		summarizeBy: none
+		sourceColumn: order_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column camion_id
+		dataType: string
+		lineageTag: f84b5b85-5cf6-46f5-8a17-a12111a3692e
+		summarizeBy: none
+		sourceColumn: camion_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column producto_id
+		dataType: string
+		lineageTag: f8739a59-5bb2-4e23-b976-cb3a9f941259
+		summarizeBy: none
+		sourceColumn: producto_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column temperatura_cabina_c
+		dataType: double
+		lineageTag: 2953a1ce-82af-4f6c-82be-f7529dc0f1d0
+		summarizeBy: sum
+		sourceColumn: temperatura_cabina_c
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column temp_unit
+		dataType: string
+		lineageTag: 502d506f-2969-4857-a2d6-3bbb8ec31203
+		summarizeBy: none
+		sourceColumn: temp_unit
+
+		annotation SummarizationSetBy = Automatic
+
+	column humedad_cabina_pct
+		dataType: double
+		lineageTag: 3f01f9b8-bff5-4365-b97c-e391e41b94e1
+		summarizeBy: sum
+		sourceColumn: humedad_cabina_pct
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column desviacion_termica_flag
+		dataType: int64
+		formatString: 0
+		lineageTag: 3c729e03-6fc6-4854-8620-477d7f024ce7
+		summarizeBy: sum
+		sourceColumn: desviacion_termica_flag
+
+		annotation SummarizationSetBy = Automatic
+
+	column desviacion_proximos_60min_flag
+		dataType: int64
+		formatString: 0
+		lineageTag: 747f1b2a-6fa9-4404-bf1c-604298f59777
+		summarizeBy: sum
+		sourceColumn: desviacion_proximos_60min_flag
+
+		annotation SummarizationSetBy = Automatic
+
+	column temperatura_ambiente_c
+		dataType: double
+		lineageTag: 01932713-bfb3-463b-a755-8e21fc1f02c2
+		summarizeBy: sum
+		sourceColumn: temperatura_ambiente_c
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column puerta_abierta_flag
+		dataType: int64
+		formatString: 0
+		lineageTag: 394d9a22-cb6b-4b16-983c-c162aa96df37
+		summarizeBy: sum
+		sourceColumn: puerta_abierta_flag
+
+		annotation SummarizationSetBy = Automatic
+
+	column setpoint_c
+		dataType: double
+		formatString: 0
+		lineageTag: 2e57926e-0a25-4479-b491-1bda83b84c4e
+		summarizeBy: sum
+		sourceColumn: setpoint_c
+
+		annotation SummarizationSetBy = Automatic
+
+	column minutos_desde_despacho
+		dataType: int64
+		formatString: 0
+		lineageTag: 95ffb615-4066-4797-8f17-6c1c45516f29
+		summarizeBy: sum
+		sourceColumn: minutos_desde_despacho
+
+		annotation SummarizationSetBy = Automatic
+
+	column particion_modelo
+		dataType: string
+		lineageTag: 9c63c36b-0d61-4639-a3dd-5f8a8d021c69
+		summarizeBy: none
+		sourceColumn: particion_modelo
+
+		annotation SummarizationSetBy = Automatic
+
+	column lectura_iot_invalida_flag
+		dataType: int64
+		formatString: 0
+		lineageTag: 69f20435-5dcb-42ea-920c-901ced4c8001
+		summarizeBy: sum
+		sourceColumn: lectura_iot_invalida_flag
+
+		annotation SummarizationSetBy = Automatic
+
+	column fecha_lectura
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 4070c685-f944-4170-9970-fe8c222c4af3
+		summarizeBy: none
+		sourceColumn: fecha_lectura
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'Temp Anterior' = LOOKUPVALUE(andinalog_iot_telemetry_silver[temperatura_cabina_c], andinalog_iot_telemetry_silver[viaje_id], andinalog_iot_telemetry_silver[viaje_id], andinalog_iot_telemetry_silver[minutos_desde_despacho], andinalog_iot_telemetry_silver[minutos_desde_despacho] - 30)
+		formatString: 0.00
+		lineageTag: 1d337b42-01d5-408e-bff0-5f1674e21778
+		summarizeBy: none
+
+	column 'Variacion 30 min' = IF(ISBLANK(andinalog_iot_telemetry_silver[Temp Anterior]), BLANK(), andinalog_iot_telemetry_silver[temperatura_cabina_c] - andinalog_iot_telemetry_silver[Temp Anterior])
+		formatString: 0.00
+		lineageTag: 2a6bf2b9-4be4-4f0c-85f6-f602035baffa
+		summarizeBy: none
+
+	partition andinalog_iot_telemetry_silver = m
+		mode: import
+		source =
+				let
+				    Origen =
+				        Csv.Document(
+				            File.Contents(
+				                RutaSilver & "andinalog_iot_telemetry_silver.csv"
+				            ),
+				            [
+				                Delimiter = ",",
+				                Encoding = 65001,
+				                QuoteStyle = QuoteStyle.Csv
+				            ]
+				        ),
+				
+				    Encabezados =
+				        Table.PromoteHeaders(
+				            Origen,
+				            [PromoteAllScalars = true]
+				        ),
+				
+				    Tipos =
+				        Table.TransformColumnTypes(
+				            Encabezados,
+				            {
+				                {"timestamp", type datetime},
+				                {"viaje_id", type text},
+				                {"order_id", type text},
+				                {"camion_id", type text},
+				                {"producto_id", type text},
+				                {"temperatura_cabina_c", type number},
+				                {"temp_unit", type text},
+				                {"humedad_cabina_pct", type number},
+				                {"desviacion_termica_flag", Int64.Type},
+				                {"desviacion_proximos_60min_flag", Int64.Type},
+				                {"temperatura_ambiente_c", type number},
+				                {"puerta_abierta_flag", Int64.Type},
+				                {"setpoint_c", type number},
+				                {"minutos_desde_despacho", Int64.Type},
+				                {"particion_modelo", type text}
+				            },
+				            "en-US"
+				        ),
+				
+				    Marcar_lectura_IoT_invalida =
+				        Table.AddColumn(
+				            Tipos,
+				            "lectura_iot_invalida_flag",
+				            each
+				                if
+				                    [viaje_id] = null
+				                    or [viaje_id] = ""
+				                    or [producto_id] = null
+				                    or [producto_id] = ""
+				                    or [camion_id] = null
+				                    or [camion_id] = ""
+				                    or [timestamp] = null
+				                    or not List.Contains(
+				                        {0, 1},
+				                        [desviacion_termica_flag]
+				                    )
+				                    or not List.Contains(
+				                        {0, 1},
+				                        [desviacion_proximos_60min_flag]
+				                    )
+				                then 1
+				                else 0,
+				            Int64.Type
+				        ),
+				
+				    Agregar_fecha_lectura =
+				        Table.AddColumn(
+				            Marcar_lectura_IoT_invalida,
+				            "fecha_lectura",
+				            each Date.From([timestamp]),
+				            type date
+				        ),
+				
+				    Salida = Agregar_fecha_lectura
+				in
+				    Salida
+
+	annotation PBI_ResultType = Table
+

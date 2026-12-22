@@ -1,0 +1,202 @@
+table fact_produccion_turno
+	lineageTag: e284f577-a089-5d45-a1b5-dff0f66e832b
+
+	measure 'Minutos Planificados' = SUM(fact_produccion_turno[minutos_planificados])
+		formatString: #,0
+		lineageTag: 956f1022-0d5e-526f-917b-5550b85245e5
+
+	measure 'Minutos Operativos' = [Minutos Planificados] - SUM(fact_produccion_turno[minutos_parada])
+		formatString: #,0
+		lineageTag: c45992d2-a82e-58dc-b507-3b3ddf62e72f
+
+	measure 'Minutos Teoricos' = SUMX(fact_produccion_turno, fact_produccion_turno[unidades_totales] * fact_produccion_turno[ciclo_ideal_min_unidad])
+		formatString: #,0.0
+		lineageTag: 0eae565b-65b4-5fb5-9bcd-cff5b5f6814c
+
+	measure Disponibilidad = DIVIDE([Minutos Operativos], [Minutos Planificados])
+		formatString: 0.0%
+		lineageTag: dfe73d71-c4ef-531f-87a1-e9710454014c
+
+	measure Rendimiento = DIVIDE([Minutos Teoricos], [Minutos Operativos])
+		formatString: 0.0%
+		lineageTag: c4a95cac-a153-5cd0-89b6-43b0e72d6f02
+
+	measure Calidad = DIVIDE(SUM(fact_produccion_turno[unidades_buenas]), SUM(fact_produccion_turno[unidades_totales]))
+		formatString: 0.0%
+		lineageTag: f1bcf749-9b73-5803-a283-b34019a0e01f
+
+	measure OEE = [Disponibilidad] * [Rendimiento] * [Calidad]
+		formatString: 0.0%
+		lineageTag: 8a566e33-08cc-5606-8ba4-a4c17295c74b
+
+	measure Toneladas = SUM(fact_produccion_turno[toneladas_buenas])
+		formatString: #,0.0
+		lineageTag: e50cfa80-799f-5377-835b-ac45f4b540e5
+
+	measure 'OEE Año Anterior' = CALCULATE([OEE], SAMEPERIODLASTYEAR(dim_fecha[fecha]))
+		formatString: 0.0%
+		lineageTag: 2d87abb7-0040-5f13-aeb7-b8bf8db70a9c
+
+	measure 'Meta OEE' = DIVIDE(CALCULATE(MAX(metas_kpi[meta_pct]), metas_kpi[indicador] = "OEE", TREATAS(VALUES(dim_fecha[anio]), metas_kpi[anio]), TREATAS(VALUES(dim_activo[etapa]), metas_kpi[etapa])), 100)
+		formatString: 0.0%
+		lineageTag: 23b37402-9f86-5e95-9655-f809efdae454
+
+	measure 'Brecha OEE' = [OEE] - [Meta OEE]
+		formatString: +0.0%;-0.0%;0.0%
+		lineageTag: 3aee1431-1648-5d1a-9d7f-bf5aca1fb7d9
+
+	measure 'Minutos Parada' = SUM(fact_produccion_turno[minutos_parada])
+		formatString: #,0
+		lineageTag: f6e9f9a9-52bb-562d-bdae-d71b07e31b27
+
+	measure 'Minutos Evento' = SUM(fact_eventos_parada[duracion_min])
+		formatString: #,0
+		lineageTag: 57f5edf0-19dd-56a2-93c7-c08305c1cc5a
+
+	measure 'Titulo Medida' =
+			
+			"Evolución de " &
+			CONCATENATEX (
+			    'Medida elegida',
+			    'Medida elegida'[Medida elegida],
+			    ", "
+			)
+		lineageTag: f499652c-fc18-4040-9ed3-12de40d875b7
+
+	measure 'Toneladas Criticas' =
+			
+			CALCULATE (
+			    [Toneladas],
+			    dim_activo[criticidad] = "Alta"
+			)
+		lineageTag: 1f2a354a-cd8a-41e5-9feb-ab812c691b3d
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Participacion Critica Sin VAR' =
+			
+			IF (
+			    CALCULATE ( [Toneladas], REMOVEFILTERS ( dim_activo[criticidad] ) ) > 0,
+			    [Toneladas Criticas]
+			        / CALCULATE ( [Toneladas], REMOVEFILTERS ( dim_activo[criticidad] ) )
+			)
+		formatString: 0.0%;-0.0%;0.0%
+		lineageTag: f7424fae-ee70-4629-88f9-f38a493efa49
+
+	measure 'Participacion Critica VAR' =
+			
+			VAR Total =
+			    CALCULATE ( [Toneladas], REMOVEFILTERS ( dim_activo[criticidad] ) )
+			RETURN
+			    IF ( Total > 0, [Toneladas Criticas] / Total )
+		formatString: 0.0%;-0.0%;0.0%
+		lineageTag: a26c9a5f-ced2-4ede-b154-5c237ef7ff06
+
+	column fecha
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: 38add855-0bb6-575c-8953-e806a1d65409
+		summarizeBy: none
+		sourceColumn: fecha
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column turno
+		dataType: string
+		lineageTag: ebc22e93-9d27-515f-a877-28653d909c68
+		summarizeBy: none
+		sourceColumn: turno
+
+		annotation SummarizationSetBy = Automatic
+
+	column id_activo
+		dataType: string
+		lineageTag: 7d5c59aa-f93b-5e11-921d-2831869896de
+		summarizeBy: none
+		sourceColumn: id_activo
+
+		annotation SummarizationSetBy = Automatic
+
+	column supervisor_id
+		dataType: string
+		lineageTag: 871a0857-f5ce-524c-a088-22598aa41e96
+		summarizeBy: none
+		sourceColumn: supervisor_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column minutos_planificados
+		dataType: int64
+		formatString: 0
+		lineageTag: 24fd60f7-d48d-5305-8cfb-58013ec38344
+		summarizeBy: none
+		sourceColumn: minutos_planificados
+
+		annotation SummarizationSetBy = Automatic
+
+	column minutos_parada
+		dataType: int64
+		formatString: 0
+		lineageTag: baaa65c3-a0e1-5921-8695-8d3c3690d5fd
+		summarizeBy: none
+		sourceColumn: minutos_parada
+
+		annotation SummarizationSetBy = Automatic
+
+	column ciclo_ideal_min_unidad
+		dataType: double
+		lineageTag: 1a066ec5-4566-5819-bb32-9cf315b72123
+		summarizeBy: none
+		sourceColumn: ciclo_ideal_min_unidad
+
+		annotation SummarizationSetBy = Automatic
+
+	column unidades_totales
+		dataType: int64
+		formatString: 0
+		lineageTag: 841e0fab-516e-5edc-acdd-695d33a36149
+		summarizeBy: none
+		sourceColumn: unidades_totales
+
+		annotation SummarizationSetBy = Automatic
+
+	column unidades_buenas
+		dataType: int64
+		formatString: 0
+		lineageTag: c1a36ccb-14b1-5599-bdb2-3a6901d78387
+		summarizeBy: none
+		sourceColumn: unidades_buenas
+
+		annotation SummarizationSetBy = Automatic
+
+	column unidades_rechazadas
+		dataType: int64
+		formatString: 0
+		lineageTag: 02d11694-13ea-5ce9-b020-4ccb319267d6
+		summarizeBy: none
+		sourceColumn: unidades_rechazadas
+
+		annotation SummarizationSetBy = Automatic
+
+	column toneladas_buenas
+		dataType: double
+		lineageTag: 4df25a80-27e3-5803-be2f-365e28be631c
+		summarizeBy: none
+		sourceColumn: toneladas_buenas
+
+		annotation SummarizationSetBy = Automatic
+
+	partition fact_produccion_turno = m
+		mode: import
+		source =
+				let
+				    Origen = Csv.Document(File.Contents(RutaDatos & "fact_produccion_turno.csv"), [Delimiter = ",", Columns = 11, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Encabezados = Table.PromoteHeaders(Origen, [PromoteAllScalars = true]),
+				    Tipos = Table.TransformColumnTypes(Encabezados, {{"fecha", type date}, {"turno", type text}, {"id_activo", type text}, {"supervisor_id", type text}, {"minutos_planificados", Int64.Type}, {"minutos_parada", Int64.Type}, {"ciclo_ideal_min_unidad", type number}, {"unidades_totales", Int64.Type}, {"unidades_buenas", Int64.Type}, {"unidades_rechazadas", Int64.Type}, {"toneladas_buenas", type number}}, "en-US")
+				in
+				    Tipos
+
+	annotation PBI_ResultType = Table
+

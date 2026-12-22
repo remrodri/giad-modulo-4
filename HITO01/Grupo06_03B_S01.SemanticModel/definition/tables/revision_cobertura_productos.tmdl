@@ -1,0 +1,33 @@
+table revision_cobertura_productos
+	lineageTag: 25a62577-5fd6-40dd-a07a-d6db36e0da18
+
+	column categoria_logistica
+		dataType: string
+		lineageTag: d46d8f2f-9b18-4c39-ae6d-070f43c8bff1
+		summarizeBy: none
+		sourceColumn: categoria_logistica
+
+		annotation SummarizationSetBy = Automatic
+
+	column cantidad_productos
+		dataType: int64
+		formatString: 0
+		lineageTag: a909a23a-a947-4c96-bf15-3835d69013b3
+		summarizeBy: none
+		sourceColumn: cantidad_productos
+
+		annotation SummarizationSetBy = Automatic
+
+	partition revision_cobertura_productos = m
+		mode: import
+		source =
+				let
+				  Source = Table.NestedJoin(andinalog_productos_silver, {"producto_id"}, comprobacion_productos_iot, {"producto_id"}, "comprobacion_productos_iot", JoinKind.LeftOuter),
+				  #"Expanded comprobacion_productos_iot" = Table.ExpandTableColumn(Source, "comprobacion_productos_iot", {"producto_id"}, {"producto_id.1"}),
+				  #"Filtered rows" = Table.SelectRows(#"Expanded comprobacion_productos_iot", each ([producto_id.1] = null)),
+				  #"Grouped rows" = Table.Group(#"Filtered rows", {"categoria_logistica"}, {{"cantidad_productos", each Table.RowCount(_), Int64.Type}})
+				in
+				  #"Grouped rows"
+
+	annotation PBI_ResultType = Table
+

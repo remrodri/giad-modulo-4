@@ -1,0 +1,175 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "c3507ddffa059185537e",
+  "position": {
+    "x": 0,
+    "y": 687.5,
+    "z": 5005,
+    "height": 392.5,
+    "width": 1137.5,
+    "tabOrder": 5005
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_iot_viaje_consolidado"
+                    }
+                  },
+                  "Property": "viaje_id"
+                }
+              },
+              "queryRef": "andinalog_iot_viaje_consolidado.viaje_id",
+              "nativeQueryRef": "viaje_id"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_iot_viaje_consolidado"
+                    }
+                  },
+                  "Property": "fecha_viaje"
+                }
+              },
+              "queryRef": "andinalog_iot_viaje_consolidado.fecha_viaje",
+              "nativeQueryRef": "fecha_viaje"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_iot_viaje_consolidado"
+                    }
+                  },
+                  "Property": "camion_id"
+                }
+              },
+              "queryRef": "andinalog_iot_viaje_consolidado.camion_id",
+              "nativeQueryRef": "camion_id"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_iot_viaje_consolidado"
+                    }
+                  },
+                  "Property": "tipo_camion"
+                }
+              },
+              "queryRef": "andinalog_iot_viaje_consolidado.tipo_camion",
+              "nativeQueryRef": "tipo_camion"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_productos_silver"
+                    }
+                  },
+                  "Property": "nombre_producto"
+                }
+              },
+              "queryRef": "andinalog_productos_silver.nombre_producto",
+              "nativeQueryRef": "nombre_producto"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_productos_silver"
+                    }
+                  },
+                  "Property": "categoria_logistica"
+                }
+              },
+              "queryRef": "andinalog_productos_silver.categoria_logistica",
+              "nativeQueryRef": "categoria_logistica"
+            },
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "andinalog_iot_viaje_consolidado"
+                        }
+                      },
+                      "Property": "lecturas"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "Sum(andinalog_iot_viaje_consolidado.lecturas)",
+              "nativeQueryRef": "Suma de lecturas"
+            },
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "andinalog_iot_viaje_consolidado"
+                        }
+                      },
+                      "Property": "tiene_desviacion_flag"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "Sum(andinalog_iot_viaje_consolidado.tiene_desviacion_flag)",
+              "nativeQueryRef": "Suma de tiene_desviacion_flag"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Detalle Operativo de Viajes Monitoreados y Estado Térmico'"
+                }
+              }
+            },
+            "bold": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

@@ -1,0 +1,81 @@
+table fact_eventos_parada
+	lineageTag: f0c32e0f-de96-5c25-899e-d6298a0e03d8
+
+	measure 'Minutos Parada Evento' =
+			
+			SUM(fact_eventos_parada[duracion_min])
+		formatString: 0
+		lineageTag: 23c9e89e-c966-4248-8d99-bab5a5b12d1c
+
+	column evento_id
+		dataType: string
+		lineageTag: e8025ad9-f190-5b32-bdba-49705c393ba4
+		summarizeBy: none
+		sourceColumn: evento_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column fecha
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: 72d8f52f-864e-53ec-a67e-d585f12e088b
+		summarizeBy: none
+		sourceColumn: fecha
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column turno
+		dataType: string
+		lineageTag: 6def3fa0-47b5-5f0d-8d00-518a3446508f
+		summarizeBy: none
+		sourceColumn: turno
+
+		annotation SummarizationSetBy = Automatic
+
+	column id_activo
+		dataType: string
+		lineageTag: 9223bfb5-95f0-5f5c-9d2b-89d81677e3cc
+		summarizeBy: none
+		sourceColumn: id_activo
+
+		annotation SummarizationSetBy = Automatic
+
+	column categoria
+		dataType: string
+		lineageTag: 10782c4a-1f89-53b6-8617-46e4eb735b26
+		summarizeBy: none
+		sourceColumn: categoria
+
+		annotation SummarizationSetBy = Automatic
+
+	column senal
+		dataType: string
+		lineageTag: 890aedcd-84b0-5cc1-912a-43ffb2c609de
+		summarizeBy: none
+		sourceColumn: senal
+
+		annotation SummarizationSetBy = Automatic
+
+	column duracion_min
+		dataType: int64
+		formatString: 0
+		lineageTag: 1ad35943-af40-5b3c-94b9-7768b2defb60
+		summarizeBy: none
+		sourceColumn: duracion_min
+
+		annotation SummarizationSetBy = Automatic
+
+	partition fact_eventos_parada = m
+		mode: import
+		source =
+				let
+				    Origen = Csv.Document(File.Contents(RutaDatos & "fact_eventos_parada.csv"), [Delimiter = ",", Columns = 7, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Encabezados = Table.PromoteHeaders(Origen, [PromoteAllScalars = true]),
+				    Tipos = Table.TransformColumnTypes(Encabezados, {{"evento_id", type text}, {"fecha", type date}, {"turno", type text}, {"id_activo", type text}, {"categoria", type text}, {"senal", type text}, {"duracion_min", Int64.Type}}, "en-US")
+				in
+				    Tipos
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,194 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "a0f7497f836fe95bd54e",
+  "position": {
+    "x": 817.5,
+    "y": 575,
+    "z": 7,
+    "height": 452.5,
+    "width": 925,
+    "tabOrder": 7
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "DECISIÓN Y RECOMENDACIÓN EJECUTIVA:",
+                    "textStyle": {
+                      "fontWeight": "bold",
+                      "fontFamily": "Google Sans Text, sans-serif",
+                      "fontSize": "20pt"
+                    }
+                  },
+                  {
+                    "value": " ",
+                    "textStyle": {
+                      "fontFamily": "Google Sans Text, sans-serif",
+                      "fontSize": "20pt"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "• ",
+                    "textStyle": {
+                      "fontFamily": "Google Sans Text, sans-serif",
+                      "fontSize": "20pt"
+                    }
+                  },
+                  {
+                    "value": "Almacén (APROBAR):",
+                    "textStyle": {
+                      "fontWeight": "bold",
+                      "fontFamily": "Google Sans Text, sans-serif",
+                      "fontSize": "20pt"
+                    }
+                  },
+                  {
+                    "value": " Implementar de inmediato la política de rotación FEFO para productos refrigerados con alerta a los 30 días de permanencia y bloqueo automático de despacho para lotes vencidos. Esto permite reducir la meta de lotes vencidos del 8% a ",
+                    "textStyle": {
+                      "fontFamily": "Google Sans Text, sans-serif",
+                      "fontSize": "20pt"
+                    }
+                  },
+                  {
+                    "value": "cercano a 0%",
+                    "textStyle": {
+                      "fontWeight": "bold",
+                      "fontFamily": "Google Sans Text, sans-serif",
+                      "fontSize": "20pt"
+                    }
+                  },
+                  {
+                    "value": ", atacando una pérdida histórica de ",
+                    "textStyle": {
+                      "fontFamily": "Google Sans Text, sans-serif",
+                      "fontSize": "20pt"
+                    }
+                  },
+                  {
+                    "value": "Bs 58,9 millones",
+                    "textStyle": {
+                      "fontWeight": "bold",
+                      "fontFamily": "Google Sans Text, sans-serif",
+                      "fontSize": "20pt"
+                    }
+                  },
+                  {
+                    "value": ". ",
+                    "textStyle": {
+                      "fontFamily": "Google Sans Text, sans-serif",
+                      "fontSize": "20pt"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "• ",
+                    "textStyle": {
+                      "fontFamily": "Google Sans Text, sans-serif",
+                      "fontSize": "20pt"
+                    }
+                  },
+                  {
+                    "value": "Transporte (VALIDAR EN PILOTO):",
+                    "textStyle": {
+                      "fontWeight": "bold",
+                      "fontFamily": "Google Sans Text, sans-serif",
+                      "fontSize": "20pt"
+                    }
+                  },
+                  {
+                    "value": " Validar en prueba piloto la ",
+                    "textStyle": {
+                      "fontFamily": "Google Sans Text, sans-serif",
+                      "fontSize": "20pt"
+                    }
+                  },
+                  {
+                    "value": "Regla Combinada",
+                    "textStyle": {
+                      "fontWeight": "bold",
+                      "fontFamily": "Google Sans Text, sans-serif",
+                      "fontSize": "20pt"
+                    }
+                  },
+                  {
+                    "value": " (",
+                    "textStyle": {
+                      "fontFamily": "Google Sans Text, sans-serif",
+                      "fontSize": "20pt"
+                    }
+                  },
+                  {
+                    "value": "Desviación actual OR Variación > 0,5 °C en 30 min",
+                    "textStyle": {
+                      "fontFamily": "Google Sans Text, sans-serif",
+                      "fontStyle": "italic",
+                      "fontSize": "20pt"
+                    }
+                  },
+                  {
+                    "value": "), que alcanza ",
+                    "textStyle": {
+                      "fontFamily": "Google Sans Text, sans-serif",
+                      "fontSize": "20pt"
+                    }
+                  },
+                  {
+                    "value": "91% de cobertura",
+                    "textStyle": {
+                      "fontWeight": "bold",
+                      "fontFamily": "Google Sans Text, sans-serif",
+                      "fontSize": "20pt"
+                    }
+                  },
+                  {
+                    "value": " con ",
+                    "textStyle": {
+                      "fontFamily": "Google Sans Text, sans-serif",
+                      "fontSize": "20pt"
+                    }
+                  },
+                  {
+                    "value": "69% de precisión",
+                    "textStyle": {
+                      "fontWeight": "bold",
+                      "fontFamily": "Google Sans Text, sans-serif",
+                      "fontSize": "20pt"
+                    }
+                  },
+                  {
+                    "value": ", midiendo en terreno el costo de falsas alarmas antes de fijar sanciones operativas.",
+                    "textStyle": {
+                      "fontFamily": "Google Sans Text, sans-serif",
+                      "fontSize": "20pt"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

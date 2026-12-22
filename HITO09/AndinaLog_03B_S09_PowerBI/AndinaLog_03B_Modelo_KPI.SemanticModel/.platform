@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "AndinaLog_03B_Modelo_KPI"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "739cb291-b850-4207-a664-6a6665a2bb4a"
+  }
+}

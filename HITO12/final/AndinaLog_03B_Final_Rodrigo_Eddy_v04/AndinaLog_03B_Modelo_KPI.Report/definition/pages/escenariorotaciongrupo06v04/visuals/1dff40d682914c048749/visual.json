@@ -1,0 +1,83 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "1dff40d682914c048749",
+  "position": {
+    "x": 35,
+    "y": 230,
+    "width": 1820,
+    "height": 180,
+    "z": 1000,
+    "tabOrder": 1000
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_inventory_tracking_silver"
+                    }
+                  },
+                  "Property": "Lotes Refrigerados con Salida"
+                }
+              },
+              "queryRef": "andinalog_inventory_tracking_silver.Lotes Refrigerados con Salida",
+              "nativeQueryRef": "Lotes Refrigerados con Salida",
+              "displayName": "Lotes Refrigerados con Salida"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_inventory_tracking_silver"
+                    }
+                  },
+                  "Property": "Lotes Refrigerados Vencidos"
+                }
+              },
+              "queryRef": "andinalog_inventory_tracking_silver.Lotes Refrigerados Vencidos",
+              "nativeQueryRef": "Lotes Refrigerados Vencidos",
+              "displayName": "Lotes Refrigerados Vencidos"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_inventory_tracking_silver"
+                    }
+                  },
+                  "Property": "% Refrigerados Vencidos"
+                }
+              },
+              "queryRef": "andinalog_inventory_tracking_silver.% Refrigerados Vencidos",
+              "nativeQueryRef": "% Refrigerados Vencidos",
+              "displayName": "% Refrigerados Vencidos"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_inventory_tracking_silver"
+                    }
+                  },
+                  "Property": "Costo Despachado Vencido BOB"
+                }
+              },
+              "queryRef": "andinalog_inventory_tracking_silver.Costo Despachado Vencido BOB",
+              "nativeQueryRef": "Costo Despachado Vencido BOB",
+              "displayName": "Costo Despachado Vencido BOB"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

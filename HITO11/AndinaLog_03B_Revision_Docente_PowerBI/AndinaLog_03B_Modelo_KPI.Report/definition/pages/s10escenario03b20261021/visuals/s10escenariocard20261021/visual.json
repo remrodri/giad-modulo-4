@@ -1,0 +1,83 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "s10escenariocard20261021",
+  "position": {
+    "x": 980,
+    "y": 300,
+    "z": 3000,
+    "height": 250,
+    "width": 800,
+    "tabOrder": 4000
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_iot_telemetry_silver"
+                    }
+                  },
+                  "Property": "Cobertura Regla Variacion 0.5"
+                }
+              },
+              "queryRef": "andinalog_iot_telemetry_silver.Cobertura Regla Variacion 0.5",
+              "nativeQueryRef": "Cobertura: variación >0,5 °C",
+              "displayName": "Cobertura: variación >0,5 °C"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_iot_telemetry_silver"
+                    }
+                  },
+                  "Property": "Cobertura Regla Desviacion Actual"
+                }
+              },
+              "queryRef": "andinalog_iot_telemetry_silver.Cobertura Regla Desviacion Actual",
+              "nativeQueryRef": "Cobertura: desviación actual",
+              "displayName": "Cobertura: desviación actual"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_iot_telemetry_silver"
+                    }
+                  },
+                  "Property": "Cobertura Regla Combinada"
+                }
+              },
+              "queryRef": "andinalog_iot_telemetry_silver.Cobertura Regla Combinada",
+              "nativeQueryRef": "Cobertura: regla combinada",
+              "displayName": "Cobertura: regla combinada"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "general": [
+        {
+          "properties": {
+            "altText": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Cobertura de las tres reglas de alerta térmica comparadas.'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,31 @@
+model Model
+	culture: es-ES
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+	valueFilterBehavior: independent
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 0
+
+annotation PBI_QueryOrder = ["RutaSilver","andinalog_iot_telemetry_silver","andinalog_productos_silver","andinalog_flota_silver","andinalog_inventory_tracking_silver","andinalog_warehouse_costs_silver","S05_IoT_Productos","S05_IoT_Consolidada","S05_Inventario_Consolidado","EXC_IoT_SinProducto","EXC_IoT_SinCamion","EXC_Inventario_SinProducto","S05_Telemetria_PorViaje","Control_S05_Viajes","fact_iot","fact_inventario","fact_costos_almacen","dim_producto","dim_flota","dim_centro"]
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table andinalog_iot_telemetry_silver
+ref table andinalog_productos_silver
+ref table andinalog_flota_silver
+ref table andinalog_inventory_tracking_silver
+ref table andinalog_warehouse_costs_silver
+ref table EXC_IoT_SinCamion
+ref table fact_iot
+ref table fact_inventario
+ref table fact_costos_almacen
+ref table dim_producto
+ref table dim_flota
+ref table dim_centro
+ref table dim_fecha
+
+ref cultureInfo es-ES
+

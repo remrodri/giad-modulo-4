@@ -1,0 +1,84 @@
+table dim_fecha
+	lineageTag: 2f735647-9482-4d50-a336-539ec43cf751
+	dataCategory: Time
+
+	measure 'S06 Camiones' =
+			
+			COUNTROWS ( dim_flota )
+		formatString: 0
+		lineageTag: 6bf21acf-52bb-4a1a-8974-a230e68c3dd2
+
+	column fecha
+		isKey
+		formatString: Long Date
+		lineageTag: 8d8666d8-9183-41ad-a709-40ddbabe4bf5
+		summarizeBy: none
+		sourceColumn: [Date]
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Anio
+		formatString: 0
+		lineageTag: 399d126a-29cd-403c-9688-d87b3989e54d
+		summarizeBy: sum
+		isNameInferred
+		sourceColumn: [Anio]
+
+		annotation SummarizationSetBy = Automatic
+
+	column MesNumero
+		formatString: 0
+		lineageTag: f2106312-6bb7-4132-9bd3-7b4a1b15ae3c
+		summarizeBy: sum
+		isNameInferred
+		sourceColumn: [MesNumero]
+
+		annotation SummarizationSetBy = Automatic
+
+	column Mes
+		lineageTag: 52c94f06-06cf-4b8e-bca1-bb1e63c569ec
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Mes]
+		sortByColumn: MesNumero
+
+		annotation SummarizationSetBy = Automatic
+
+	column AnioMes
+		lineageTag: 67caeca5-e05d-45ac-ab28-5e7332de5382
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [AnioMes]
+		sortByColumn: AnioMesOrden
+
+		annotation SummarizationSetBy = Automatic
+
+	column AnioMesOrden
+		formatString: 0
+		lineageTag: eaaa3c00-c832-4dd0-8d3e-6e300c83d660
+		summarizeBy: sum
+		isNameInferred
+		sourceColumn: [AnioMesOrden]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_fecha = calculated
+		mode: import
+		source =
+				
+				ADDCOLUMNS (
+				    CALENDAR (
+				        DATE ( 2023, 1, 1 ),
+				        DATE ( 2026, 12, 31 )
+				    ),
+				    "Anio", YEAR ( [Date] ),
+				    "MesNumero", MONTH ( [Date] ),
+				    "Mes", FORMAT ( [Date], "mmmm", "es-ES" ),
+				    "AnioMes", FORMAT ( [Date], "yyyy-MM" ),
+				    "AnioMesOrden", YEAR ( [Date] ) * 100 + MONTH ( [Date] )
+				)
+
+	annotation PBI_Id = 0f6122a5f4074868a40261b3ed84f022
+

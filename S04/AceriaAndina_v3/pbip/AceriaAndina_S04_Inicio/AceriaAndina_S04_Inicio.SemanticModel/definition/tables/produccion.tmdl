@@ -1,0 +1,192 @@
+table produccion
+	lineageTag: ad63a3be-5198-59d3-b38e-e0d6dd3b6de8
+
+	column archivo_origen
+		dataType: string
+		lineageTag: aad50976-5b87-58c2-8d3b-c98215c9a9ac
+		summarizeBy: none
+		sourceColumn: archivo_origen
+
+		annotation SummarizationSetBy = Automatic
+
+	column fecha
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: a77c38a7-f928-5687-ba30-0cc75516cae9
+		summarizeBy: none
+		sourceColumn: fecha
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column turno
+		dataType: string
+		lineageTag: be3fb751-562b-5b7f-9f73-e7b31e1c3147
+		summarizeBy: none
+		sourceColumn: turno
+
+		annotation SummarizationSetBy = Automatic
+
+	column horario_turno
+		dataType: string
+		lineageTag: 7d400fc9-a248-525b-b618-7248d8867cdd
+		summarizeBy: none
+		sourceColumn: horario_turno
+
+		annotation SummarizationSetBy = Automatic
+
+	column id_activo
+		dataType: string
+		lineageTag: f3890abd-12ac-5173-9fc2-b3f79786423d
+		summarizeBy: none
+		sourceColumn: id_activo
+
+		annotation SummarizationSetBy = Automatic
+
+	column nombre_activo
+		dataType: string
+		lineageTag: 8076d383-4d7c-5ff7-b21c-629d98ceacea
+		summarizeBy: none
+		sourceColumn: nombre_activo
+
+		annotation SummarizationSetBy = Automatic
+
+	column area
+		dataType: string
+		lineageTag: 8e446d5f-f323-5fb1-be9e-97e66fb9b72f
+		summarizeBy: none
+		sourceColumn: area
+
+		annotation SummarizationSetBy = Automatic
+
+	column etapa
+		dataType: string
+		lineageTag: c2e99704-c1cc-57d4-a9e3-f35f64a225b4
+		summarizeBy: none
+		sourceColumn: etapa
+
+		annotation SummarizationSetBy = Automatic
+
+	column supervisor
+		dataType: string
+		lineageTag: e30e2535-acaa-5230-81b1-9d0fe6172fcd
+		summarizeBy: none
+		sourceColumn: supervisor
+
+		annotation SummarizationSetBy = Automatic
+
+	column minutos_planificados
+		dataType: int64
+		formatString: 0
+		lineageTag: 12fe6228-6600-538d-8c2f-e5ef6dea2443
+		summarizeBy: sum
+		sourceColumn: minutos_planificados
+
+		annotation SummarizationSetBy = Automatic
+
+	column minutos_parada
+		dataType: int64
+		formatString: 0
+		lineageTag: e8731baf-4b4f-5848-bce0-e7c00fe33a8b
+		summarizeBy: sum
+		sourceColumn: minutos_parada
+
+		annotation SummarizationSetBy = Automatic
+
+	column ciclo_ideal_min_unidad
+		dataType: double
+		lineageTag: f5d6904b-5a1f-522a-9172-f3615d82e4d7
+		summarizeBy: sum
+		sourceColumn: ciclo_ideal_min_unidad
+
+		annotation SummarizationSetBy = Automatic
+
+	column unidades_totales
+		dataType: int64
+		formatString: 0
+		lineageTag: 30858e1f-bffa-526f-b4bb-f53e6038b925
+		summarizeBy: sum
+		sourceColumn: unidades_totales
+
+		annotation SummarizationSetBy = Automatic
+
+	column unidades_buenas
+		dataType: int64
+		formatString: 0
+		lineageTag: 41f42338-9520-569a-bae5-bdfe0ee934bd
+		summarizeBy: sum
+		sourceColumn: unidades_buenas
+
+		annotation SummarizationSetBy = Automatic
+
+	column unidades_rechazadas
+		dataType: int64
+		formatString: 0
+		lineageTag: a373e12b-ccc3-5288-90bf-e883bb53af89
+		summarizeBy: sum
+		sourceColumn: unidades_rechazadas
+
+		annotation SummarizationSetBy = Automatic
+
+	column peso_unidad_t
+		dataType: double
+		lineageTag: fa038135-d83e-5903-83d6-76ca10c32de1
+		summarizeBy: sum
+		sourceColumn: peso_unidad_t
+
+		annotation SummarizationSetBy = Automatic
+
+	column toneladas_buenas
+		dataType: double
+		lineageTag: d9a022f5-4a88-5cf0-b020-bb087bea266a
+		summarizeBy: sum
+		sourceColumn: toneladas_buenas
+
+		annotation SummarizationSetBy = Automatic
+
+	column calidad_fila
+		dataType: string
+		lineageTag: 109944ea-0543-4816-81d1-7539dab58605
+		summarizeBy: none
+		sourceColumn: calidad_fila
+
+		annotation SummarizationSetBy = Automatic
+
+	partition produccion = m
+		mode: import
+		source =
+				let
+				    Origen = Folder.Files(RutaCrudo & "produccion"),
+				    SoloCsv = Table.SelectRows(Origen, each [Extension] = ".csv"),
+				    Leidas = Table.AddColumn(
+				    SoloCsv,
+				    "Datos",
+				    each Table.RenameColumns(
+				        Table.PromoteHeaders(
+				            Csv.Document(
+				                [Content],
+				                [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]
+				            ),
+				            [PromoteAllScalars = true]
+				        ),
+				        {{"minutos_paro", "minutos_parada"}},
+				        MissingField.Ignore
+				    )
+				),
+				    Seleccion = Table.SelectColumns(Leidas, {"Name", "Datos"}),
+				    Archivo = Table.RenameColumns(Seleccion, {{"Name", "archivo_origen"}}),
+				    Anexada = Table.ExpandTableColumn(Archivo, "Datos", {"fecha", "turno", "horario_turno", "id_activo", "nombre_activo", "area", "etapa", "supervisor", "minutos_planificados", "minutos_parada", "ciclo_ideal_min_unidad", "unidades_totales", "unidades_buenas", "unidades_rechazadas", "peso_unidad_t", "toneladas_buenas"}),
+				    TiposFecha = Table.TransformColumnTypes(Anexada, {{"fecha", type date}}, "es-BO"),
+				    Tipos = Table.TransformColumnTypes(TiposFecha, {{"turno", type text}, {"horario_turno", type text}, {"id_activo", type text}, {"nombre_activo", type text}, {"area", type text}, {"etapa", type text}, {"supervisor", type text}, {"minutos_planificados", Int64.Type}, {"minutos_parada", Int64.Type}, {"ciclo_ideal_min_unidad", type number}, {"unidades_totales", Int64.Type}, {"unidades_buenas", Int64.Type}, {"unidades_rechazadas", Int64.Type}, {"peso_unidad_t", type number}, {"toneladas_buenas", type number}}, "en-US"),
+				  #"Trimmed text" = Table.TransformColumns(Tipos, {{"id_activo", each Text.Trim(_), type nullable text}}),
+				  #"Uppercased text" = Table.TransformColumns(#"Trimmed text", {{"id_activo", each Text.Upper(_), type nullable text}}),
+				  NormalizarCodigoActivo = Table.ReplaceValue(#"Uppercased text", " ", "-", Replacer.ReplaceText, {"id_activo"}),
+				  #"Removed duplicates" = Table.Distinct(NormalizarCodigoActivo, {"archivo_origen", "fecha", "turno", "horario_turno", "id_activo", "nombre_activo", "area", "etapa", "supervisor", "minutos_planificados", "minutos_parada", "ciclo_ideal_min_unidad", "unidades_totales", "unidades_buenas", "unidades_rechazadas", "peso_unidad_t", "toneladas_buenas"}),
+				  #"Inserted conditional column" = Table.AddColumn(#"Removed duplicates", "calidad_fila", each if [unidades_totales] = null then "Revisar: unidades vacías" else if [minutos_parada] > 480 then "Revisar: parada mayor a 480" else "OK"),
+				  #"Changed column type" = Table.TransformColumnTypes(#"Inserted conditional column", {{"calidad_fila", type text}})
+				in
+				    #"Changed column type"
+
+	annotation PBI_ResultType = Table
+

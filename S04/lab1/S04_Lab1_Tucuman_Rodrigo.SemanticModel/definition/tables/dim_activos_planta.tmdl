@@ -1,0 +1,32 @@
+table dim_activos_planta
+	lineageTag: 0979b4d2-dfad-46e2-a9db-32069b792654
+
+	column id_activo_erp
+		dataType: string
+		lineageTag: 7ff3f786-cbb1-4603-b72f-b3dfff45cffe
+		summarizeBy: none
+		sourceColumn: id_activo_erp
+
+		annotation SummarizationSetBy = Automatic
+
+	column id_activo_planta
+		dataType: string
+		lineageTag: 4f70b318-8faf-44fe-bfa3-1bef280862bf
+		summarizeBy: none
+		sourceColumn: id_activo_planta
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_activos_planta = m
+		mode: import
+		source =
+				let
+				  Source = catalogo_activos,
+				  #"Removed columns" = Table.RemoveColumns(Source, {"nombre_activo", "area", "criticidad", "responsable", "fecha_instalacion"}),
+				  #"Filtered rows" = Table.SelectRows(#"Removed columns", each ([id_activo_planta] <> null)),
+				  #"Removed duplicates" = Table.Distinct(#"Filtered rows", {"id_activo_planta"})
+				in
+				  #"Removed duplicates"
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,70 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "63f15b80f9d8530d8b56",
+  "position": {
+    "x": 905.71428571428578,
+    "y": 148.57142857142858,
+    "z": 8000,
+    "height": 150,
+    "width": 257.14285714285717,
+    "tabOrder": 4000
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_produccion_turno"
+                    }
+                  },
+                  "Property": "Estado OEE"
+                }
+              },
+              "queryRef": "fact_produccion_turno.Estado OEE",
+              "nativeQueryRef": "Estado OEE"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "general": [
+        {
+          "properties": {
+            "altText": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Tarjeta que clasifica el cumplimiento del OEE mediante texto y símbolo. El estado actual es Seguimiento, porque el OEE está por debajo de la meta.'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "19a48025ac10258e1f82",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "fact_produccion_turno"
+              }
+            },
+            "Property": "Estado OEE"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}

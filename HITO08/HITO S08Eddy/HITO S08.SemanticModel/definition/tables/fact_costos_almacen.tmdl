@@ -1,0 +1,82 @@
+table fact_costos_almacen
+	lineageTag: 39975350-9b6c-4ab4-9fa4-c6cb68914c68
+
+	measure 'S06 Registros Costos' =
+			
+			COUNTROWS ( fact_costos_almacen )
+		formatString: 0
+		lineageTag: 11ec39b4-b791-48e8-b6ac-87903a2b4e18
+
+	measure 'S06 Costo Almacenamiento' =
+			
+			SUM (
+			    fact_costos_almacen[costo_almacenamiento_mensual_bob]
+			)
+		lineageTag: 2dfb703a-73ff-4d98-9e7c-ecc7ba466c21
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column centro_distribucion
+		dataType: string
+		lineageTag: 2410c75f-36f0-44a7-a689-d0fbe956f6bf
+		summarizeBy: none
+		sourceColumn: centro_distribucion
+
+		annotation SummarizationSetBy = Automatic
+
+	column rotacion_stock_dias
+		dataType: double
+		lineageTag: a8356d80-65f0-46db-be4e-1f1f021854e9
+		summarizeBy: sum
+		sourceColumn: rotacion_stock_dias
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column perdida_mermas_bob
+		dataType: double
+		lineageTag: 4296d743-e859-471e-8e54-715b3fdc4530
+		summarizeBy: sum
+		sourceColumn: perdida_mermas_bob
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column periodo_mes
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: b95a17a9-f9b2-4f3d-9317-0941d0380dc6
+		summarizeBy: none
+		sourceColumn: periodo_mes
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column costo_almacenamiento_mensual_bob
+		dataType: double
+		lineageTag: 5d777636-a711-47d1-a102-05efbbbc1ab4
+		summarizeBy: sum
+		sourceColumn: costo_almacenamiento_mensual_bob
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition fact_costos_almacen = m
+		mode: import
+		source =
+				let
+				    Origen = andinalog_warehouse_costs_silver,
+				    #"Texto recortado" = Table.TransformColumns(Origen,{{"centro_distribucion", Text.Trim, type text}}),
+				    #"Texto limpio" = Table.TransformColumns(#"Texto recortado",{{"centro_distribucion", Text.Clean, type text}}),
+				    #"Tipo cambiado" = Table.TransformColumnTypes(#"Texto limpio",{{"periodo_mes", type date}})
+				in
+				    #"Tipo cambiado"
+
+	annotation PBI_NavigationStepName = Navegación
+
+	annotation PBI_ResultType = Table
+

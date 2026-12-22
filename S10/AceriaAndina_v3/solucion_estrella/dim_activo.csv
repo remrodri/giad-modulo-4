@@ -1,0 +1,19 @@
+id_activo,codigo_planta,nombre_activo,area,criticidad,fecha_instalacion,etapa,peso_unidad_t
+COMP-01,HE-01,Horno Eléctrico 01,Acería (Fusión),Media,2017-12-22,Sin OEE,
+COMP-02,,Horno Eléctrico 02,Acería (Fusión),Baja,2024-11-01,Sin OEE,
+COMP-03,COL-01,Colada Continua 01,Colada,Alta,2020-01-17,Colada,0.6
+COMP-04,LAM-01,Línea de Laminación 1,Laminación,Baja,2022-11-03,Laminación,0.14
+COMP-05,COL-02,Colada Continua 02,Colada,Alta,2019-12-08,Colada,0.6
+COMP-06,CIZ-01,Cizalla de Corte 01,Laminación,Alta,2024-04-15,Sin OEE,
+COMP-07,LAM-02,Línea de Laminación 2,Laminación,Alta,2019-06-18,Laminación,0.14
+COMP-08,,Horno de Recalentamiento 01,Laminación,Media,2024-05-12,Sin OEE,
+COMP-09,CE-01,Cama de Enfriamiento 01,Colada,Alta,2020-06-25,Sin OEE,
+COMP-10,,Bobinadora 01,Laminación,Media,2017-12-04,Sin OEE,
+COMP-11,GP-01,Grúa Puente 01,Logística Interna,Media,2018-04-11,Sin OEE,
+COMP-12,GP-02,Grúa Puente 02,Logística Interna,Alta,2024-01-08,Sin OEE,
+COMP-13,,Cinta Transportadora 01,Logística Interna,Alta,2024-07-06,Sin OEE,
+COMP-14,CT-02,Cinta Transportadora 02,Logística Interna,Media,2024-05-15,Sin OEE,
+COMP-15,,Compresor 01,Servicios,Media,2019-05-23,Sin OEE,
+COMP-16,CP-02,Compresor 02,Servicios,Media,2016-08-18,Sin OEE,
+COMP-17,,Caldera Auxiliar 01,Servicios,Media,2022-08-01,Sin OEE,
+COMP-18,BR-01,Bomba de Refrigeración 01,Servicios,Media,2017-01-12,Sin OEE,

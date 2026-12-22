@@ -1,0 +1,52 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "63f15b80f9d8530d8b56",
+  "position": {
+    "x": 1636,
+    "y": 130,
+    "z": 8000,
+    "height": 190,
+    "width": 250,
+    "tabOrder": 8000
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "andinalog_inventory_tracking_silver"
+                    }
+                  },
+                  "Property": "Estado general S08"
+                }
+              },
+              "queryRef": "andinalog_inventory_tracking_silver.Estado general S08",
+              "nativeQueryRef": "Estado general S08"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "general": [
+        {
+          "properties": {
+            "altText": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Estado general de los tres KPI. El texto y el símbolo acompañan al color para no depender solo del semáforo.'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

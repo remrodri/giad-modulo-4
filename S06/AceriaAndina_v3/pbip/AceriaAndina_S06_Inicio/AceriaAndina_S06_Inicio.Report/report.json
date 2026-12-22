@@ -1,0 +1,44 @@
+{
+  "config": "{\"version\":\"5.37\",\"themeCollection\":{},\"activeSectionIndex\":0,\"linguisticSchemaSyncVersion\":2}",
+  "layoutOptimization": 0,
+  "sections": [
+    {
+      "config": "{\"objects\":{\"outspacePane\":[{\"properties\":{\"width\":{\"expr\":{\"Literal\":{\"Value\":\"181L\"}}}}}]}}",
+      "displayName": "Práctica S06",
+      "displayOption": 1,
+      "filters": "[]",
+      "height": 720.00,
+      "name": "ReportSection1",
+      "visualContainers": [
+        {
+          "config": "{\"name\":\"234cd63488a24e704eb9\",\"layouts\":[{\"id\":0,\"position\":{\"x\":18.18181818181818,\"y\":294.5454545454545,\"z\":2000,\"width\":305.45454545454544,\"height\":65.45454545454545,\"tabOrder\":2000}}],\"singleVisual\":{\"visualType\":\"tableEx\",\"projections\":{\"Values\":[{\"queryRef\":\"fact_produccion_turno.Filas fact_produccion\"},{\"queryRef\":\"fact_produccion_turno.Filas dim_activo\"},{\"queryRef\":\"fact_produccion_turno.Filas dim_turno\"},{\"queryRef\":\"fact_produccion_turno.Filas dim_fecha\"},{\"queryRef\":\"fact_produccion_turno.Claves distintas activo\"},{\"queryRef\":\"fact_produccion_turno.Vacíos activo\"},{\"queryRef\":\"fact_produccion_turno.Claves distintas turno\"},{\"queryRef\":\"fact_produccion_turno.Vacíos turno\"},{\"queryRef\":\"fact_produccion_turno.Claves distintas fecha\"},{\"queryRef\":\"fact_produccion_turno.Vacíos fecha\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"f\",\"Entity\":\"fact_produccion_turno\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"f\"}},\"Property\":\"Filas fact_produccion\"},\"Name\":\"fact_produccion_turno.Filas fact_produccion\",\"NativeReferenceName\":\"Filas fact_produccion\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"f\"}},\"Property\":\"Filas dim_activo\"},\"Name\":\"fact_produccion_turno.Filas dim_activo\",\"NativeReferenceName\":\"Filas dim_activo\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"f\"}},\"Property\":\"Filas dim_turno\"},\"Name\":\"fact_produccion_turno.Filas dim_turno\",\"NativeReferenceName\":\"Filas dim_turno\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"f\"}},\"Property\":\"Filas dim_fecha\"},\"Name\":\"fact_produccion_turno.Filas dim_fecha\",\"NativeReferenceName\":\"Filas dim_fecha\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"f\"}},\"Property\":\"Claves distintas activo\"},\"Name\":\"fact_produccion_turno.Claves distintas activo\",\"NativeReferenceName\":\"Claves distintas activo\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"f\"}},\"Property\":\"Vacíos activo\"},\"Name\":\"fact_produccion_turno.Vacíos activo\",\"NativeReferenceName\":\"Vacíos activo\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"f\"}},\"Property\":\"Claves distintas turno\"},\"Name\":\"fact_produccion_turno.Claves distintas turno\",\"NativeReferenceName\":\"Claves distintas turno\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"f\"}},\"Property\":\"Vacíos turno\"},\"Name\":\"fact_produccion_turno.Vacíos turno\",\"NativeReferenceName\":\"Vacíos turno\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"f\"}},\"Property\":\"Claves distintas fecha\"},\"Name\":\"fact_produccion_turno.Claves distintas fecha\",\"NativeReferenceName\":\"Claves distintas fecha\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"f\"}},\"Property\":\"Vacíos fecha\"},\"Name\":\"fact_produccion_turno.Vacíos fecha\",\"NativeReferenceName\":\"Vacíos fecha\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"f\"}},\"Property\":\"Filas fact_produccion\"}}}]},\"hasDefaultSort\":true}}",
+          "filters": "[]",
+          "height": 65.45,
+          "width": 305.45,
+          "x": 18.18,
+          "y": 294.55,
+          "z": 2000.00
+        },
+        {
+          "config": "{\"name\":\"409532ce58fa5ab47976\",\"layouts\":[{\"id\":0,\"position\":{\"x\":386.6246056782334,\"y\":144.35331230283913,\"z\":1000,\"width\":280,\"height\":280,\"tabOrder\":1000}}],\"singleVisual\":{\"visualType\":\"pivotTable\",\"projections\":{\"Values\":[{\"queryRef\":\"Sum(fact_produccion_turno.toneladas_buenas)\"}],\"Rows\":[{\"queryRef\":\"dim_turno.turno\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"f\",\"Entity\":\"fact_produccion_turno\",\"Type\":0},{\"Name\":\"d\",\"Entity\":\"dim_turno\",\"Type\":0}],\"Select\":[{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"f\"}},\"Property\":\"toneladas_buenas\"}},\"Function\":0},\"Name\":\"Sum(fact_produccion_turno.toneladas_buenas)\",\"NativeReferenceName\":\"toneladas_buenas\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"d\"}},\"Property\":\"turno\"},\"Name\":\"dim_turno.turno\",\"NativeReferenceName\":\"turno\"}]}}}",
+          "filters": "[]",
+          "height": 280.00,
+          "width": 280.00,
+          "x": 386.62,
+          "y": 144.35,
+          "z": 1000.00
+        },
+        {
+          "config": "{\"name\":\"8da166f4b064d911876a\",\"layouts\":[{\"id\":0,\"position\":{\"x\":89.09090909090908,\"y\":144.54545454545453,\"z\":0,\"width\":280,\"height\":97.27272727272727,\"tabOrder\":0}}],\"singleVisual\":{\"visualType\":\"pivotTable\",\"projections\":{\"Rows\":[{\"queryRef\":\"dim_activo.area\",\"active\":true}],\"Values\":[{\"queryRef\":\"Sum(fact_produccion_turno.toneladas_buenas)\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"d\",\"Entity\":\"dim_activo\",\"Type\":0},{\"Name\":\"f\",\"Entity\":\"fact_produccion_turno\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"d\"}},\"Property\":\"area\"},\"Name\":\"dim_activo.area\",\"NativeReferenceName\":\"area\"},{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"f\"}},\"Property\":\"toneladas_buenas\"}},\"Function\":0},\"Name\":\"Sum(fact_produccion_turno.toneladas_buenas)\",\"NativeReferenceName\":\"toneladas_buenas\"}]}}}",
+          "filters": "[]",
+          "height": 97.27,
+          "width": 280.00,
+          "x": 89.09,
+          "y": 144.55,
+          "z": 0.00
+        }
+      ],
+      "width": 1280.00
+    }
+  ]
+}

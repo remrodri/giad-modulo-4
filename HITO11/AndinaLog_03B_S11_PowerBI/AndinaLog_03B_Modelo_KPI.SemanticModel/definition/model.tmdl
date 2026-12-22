@@ -1,0 +1,30 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+	valueFilterBehavior: independent
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 0
+
+annotation PBI_QueryOrder = ["RutaSilver","andinalog_iot_telemetry_silver","andinalog_inventory_tracking_silver","andinalog_productos_silver","andinalog_flota_silver","andinalog_warehouse_costs_silver","Excepciones_sin_correspondencia","dim_centro","usuarios_rls"]
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table andinalog_flota_silver
+ref table andinalog_iot_telemetry_silver
+ref table andinalog_productos_silver
+ref table andinalog_inventory_tracking_silver
+ref table andinalog_warehouse_costs_silver
+ref table dim_centro
+ref table dim_fecha
+ref table 'KPI tendencia S09'
+ref table 'Umbral Variacion'
+ref table usuarios_rls
+
+ref role Seguridad_Centros
+
+ref cultureInfo en-US
+

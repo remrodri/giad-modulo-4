@@ -1,0 +1,50 @@
+relationship AutoDetected_9ef8d4e0-0891-43b4-99cb-1dd159a100a9
+	fromColumn: andinalog_flota_eventos_silver.camion_id
+	toColumn: andinalog_flota_silver.camion_id
+
+relationship AutoDetected_5f51d07b-1fb5-409c-b7e7-2725b91bff31
+	fromColumn: andinalog_iot_telemetry_silver.camion_id
+	toColumn: andinalog_flota_silver.camion_id
+
+relationship AutoDetected_bf87c37d-4a33-4e9a-a051-36f9105333bd
+	fromColumn: andinalog_wms_orders_silver.camion_id
+	toColumn: andinalog_flota_silver.camion_id
+
+relationship AutoDetected_684b083a-da39-4ac0-b42a-8ee6a2bbf892
+	isActive: false
+	fromColumn: andinalog_iot_telemetry_silver.order_id
+	toColumn: andinalog_wms_orders_silver.order_id
+
+relationship AutoDetected_79605c35-a7e6-41f1-a2cd-25815e094de3
+	fromColumn: andinalog_iot_telemetry_silver.producto_id
+	toColumn: andinalog_productos_silver.producto_id
+
+relationship AutoDetected_202bab6d-b08f-4477-a81e-1fd6b3da2f81
+	fromColumn: andinalog_wms_orders_silver.producto_id
+	toColumn: andinalog_productos_silver.producto_id
+
+relationship AutoDetected_4ba4a86d-d0d8-47cb-86d5-520482893c00
+	fromColumn: andinalog_inventory_tracking_silver.producto_id
+	toColumn: andinalog_productos_silver.producto_id
+
+relationship AutoDetected_2e4210dd-d5f2-46c7-8563-d1ecf01340f4
+	isActive: false
+	fromColumn: andinalog_wms_orders_silver.lote_id
+	toColumn: andinalog_inventory_tracking_silver.lote_id
+
+relationship AutoDetected_710fc82c-b5c9-4cfe-86b1-52da3aaa07e2
+	fromColumn: andinalog_wms_orders_silver.centro_distribucion
+	toColumn: dim_centro.centro_distribucion
+
+relationship AutoDetected_27455aa5-cac9-44d3-acdf-081c248481c4
+	fromColumn: andinalog_inventory_tracking_silver.centro_distribucion
+	toColumn: dim_centro.centro_distribucion
+
+relationship 5c5d31a6-8284-7d6d-3474-a2a714436b7c
+	fromColumn: andinalog_wms_orders_silver.FechaDespacho
+	toColumn: dim_fecha.Date
+
+relationship ac8a999b-a6c7-ef79-f4ae-5ef1940590a7
+	fromColumn: andinalog_inventory_tracking_silver.FechaSalida
+	toColumn: dim_fecha.Date
+

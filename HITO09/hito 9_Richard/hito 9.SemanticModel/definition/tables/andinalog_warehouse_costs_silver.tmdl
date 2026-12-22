@@ -1,0 +1,66 @@
+table andinalog_warehouse_costs_silver
+	lineageTag: fa623cee-21f3-42fa-b63b-f61baa37ab98
+
+	column centro_distribucion
+		dataType: string
+		lineageTag: 6461c8be-de5a-492c-aa6a-b83a5a6782d3
+		summarizeBy: none
+		sourceColumn: centro_distribucion
+
+		annotation SummarizationSetBy = Automatic
+
+	column rotacion_stock_dias
+		dataType: double
+		lineageTag: 6bc3b636-ac83-494f-8209-8a7fdcd9843a
+		summarizeBy: sum
+		sourceColumn: rotacion_stock_dias
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column perdida_mermas_bob
+		dataType: double
+		lineageTag: c3deb1fc-d69a-40d0-9818-8d0e82ea0eb3
+		summarizeBy: sum
+		sourceColumn: perdida_mermas_bob
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column periodo_mes
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 5a1dd040-d995-4b27-905b-f7990ea883d5
+		summarizeBy: none
+		sourceColumn: periodo_mes
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column costo_almacenamiento_mensual_bob
+		dataType: double
+		lineageTag: ea15d94c-1619-4285-a6d1-f06d7b17504e
+		summarizeBy: sum
+		sourceColumn: costo_almacenamiento_mensual_bob
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition andinalog_warehouse_costs_silver = m
+		mode: import
+		source =
+				let
+				    Origen = Csv.Document(File.Contents(RutaSilver & "andinalog_warehouse_costs_silver.csv"),[Delimiter=",", Columns=5, Encoding=1252, QuoteStyle=QuoteStyle.None]),
+				    #"Encabezados promovidos" = Table.PromoteHeaders(Origen, [PromoteAllScalars=true]),
+				    #"Tipo cambiado" = Table.TransformColumnTypes(#"Encabezados promovidos",{{"centro_distribucion", type text}, {"rotacion_stock_dias", type number}, {"perdida_mermas_bob", type number}, {"periodo_mes", type date}, {"costo_almacenamiento_mensual_bob", type number}})
+				in
+				    #"Tipo cambiado"
+
+	annotation PBI_NavigationStepName = Navegación
+
+	annotation PBI_ResultType = Table
+
